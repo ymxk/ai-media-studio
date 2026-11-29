@@ -3,7 +3,7 @@
     "date": "2026-11-29",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "11-29 09:57",
+    "updatedAt": "11-29 18:10",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Marvisak/VIctory（★ 14,177）",
+      "title": "Marvisak/VIctory（★ 14,238）",
       "desc": "An attempt at running GTA VI on PC",
       "author": "Marvisak",
       "pubTime": "11-23 21:47",
       "listed": "11-23",
-      "votes": 567,
+      "votes": 570,
       "url": "https://github.com/Marvisak/VIctory",
       "source": "GitHub API"
     },
@@ -2135,12 +2135,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "trustno1-coder/VIctory-NVIDIA（★ 7,062）",
+      "title": "trustno1-coder/VIctory-NVIDIA（★ 7,727）",
       "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "author": "trustno1-coder",
       "pubTime": "11-25 23:35",
       "listed": "11-25",
-      "votes": 282,
+      "votes": 309,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "source": "GitHub API"
     },
@@ -2152,12 +2152,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "fxceless/victory-fork（★ 3,386）",
+      "title": "fxceless/victory-fork（★ 3,391）",
       "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
       "author": "fxceless",
       "pubTime": "11-24 18:02",
       "listed": "11-24",
-      "votes": 135,
+      "votes": 136,
       "url": "https://github.com/fxceless/victory-fork",
       "source": "GitHub API"
     },
@@ -2169,12 +2169,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "ProjectLeonida/mandy（★ 3,283）",
+      "title": "ProjectLeonida/mandy（★ 3,387）",
       "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
       "author": "ProjectLeonida",
       "pubTime": "11-23 23:54",
       "listed": "11-23",
-      "votes": 131,
+      "votes": 135,
       "url": "https://github.com/ProjectLeonida/mandy",
       "source": "GitHub API"
     },
@@ -2186,12 +2186,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "alesha-pro/llm.asm（★ 3,021）",
+      "title": "alesha-pro/llm.asm（★ 3,307）",
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "author": "alesha-pro",
       "pubTime": "11-25 07:28",
       "listed": "11-25",
-      "votes": 121,
+      "votes": 132,
       "url": "https://github.com/alesha-pro/llm.asm",
       "source": "GitHub API"
     },
@@ -2204,12 +2204,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "nexu-io/opengame（★ 2,996）",
+      "title": "nexu-io/opengame（★ 3,173）",
       "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
       "author": "nexu-io",
       "pubTime": "11-25 10:35",
       "listed": "11-25",
-      "votes": 120,
+      "votes": 127,
       "url": "https://github.com/nexu-io/opengame",
       "source": "GitHub API"
     },
@@ -2221,12 +2221,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Reukix/Reloc（★ 2,680）",
-      "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "title": "Reukix/Reloc（★ 2,921）",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "author": "Reukix",
       "pubTime": "11-25 17:29",
       "listed": "11-25",
-      "votes": 107,
+      "votes": 117,
       "url": "https://github.com/Reukix/Reloc",
       "source": "GitHub API"
     },
@@ -2238,12 +2238,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "DeadInternetStudios/100x-engineer-skill（★ 1,800）",
+      "title": "DeadInternetStudios/100x-engineer-skill（★ 2,028）",
       "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "author": "DeadInternetStudios",
       "pubTime": "11-23 11:06",
       "listed": "11-23",
-      "votes": 72,
+      "votes": 81,
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "source": "GitHub API"
     },
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "PocketBase has moved off GitHub",
-      "burst": "爆发 ×2.6",
-      "accountsCount": 68,
-      "views24h": "77万",
-      "postsCount": 95,
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "burst": "爆发 ×4.5",
+      "accountsCount": 74,
+      "views24h": "132万",
+      "postsCount": 104,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（172 分 · 68 条讨论）。点击查看原讨论链接：https://github.com/pocketbase/pocketbase/issues/7872",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "来自 Hacker News 实时热榜（293 分 · 74 条讨论）。点击查看原讨论链接：https://www.attentionshoppers.net/",
+      "url": "https://www.attentionshoppers.net/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Audible removes download option for purchased audiobooks",
-      "burst": "爆发 ×17",
-      "accountsCount": 430,
-      "views24h": "496万",
-      "postsCount": 602,
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 19,
+      "views24h": "28万",
+      "postsCount": 27,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1102 分 · 430 条讨论）。点击查看原讨论链接：https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "summary": "来自 Hacker News 实时热榜（62 分 · 19 条讨论）。点击查看原讨论链接：https://arxiv.org/abs/2609.37693",
+      "url": "https://arxiv.org/abs/2609.37693",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "burst": "爆发 ×4.6",
-      "accountsCount": 100,
-      "views24h": "134万",
-      "postsCount": 140,
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 21,
+      "views24h": "18万",
+      "postsCount": 29,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（298 分 · 100 条讨论）。点击查看原讨论链接：https://tinysfo.com/",
-      "url": "https://tinysfo.com/",
+      "summary": "来自 Hacker News 实时热榜（41 分 · 21 条讨论）。点击查看原讨论链接：https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "The importance of understanding what the fuck is going on",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 26,
-      "views24h": "36万",
-      "postsCount": 36,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（81 分 · 26 条讨论）。点击查看原讨论链接：https://blog.jsbarretto.com/post/understanding",
-      "url": "https://blog.jsbarretto.com/post/understanding",
+      "title": "Optimizing Rustc's next trait solver",
+      "burst": "爆发 ×1.9",
+      "accountsCount": 11,
+      "views24h": "57万",
+      "postsCount": 15,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（126 分 · 11 条讨论）。点击查看原讨论链接：https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
       "source": "Hacker News API"
     },
     {
