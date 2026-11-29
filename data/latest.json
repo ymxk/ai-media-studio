@@ -3,7 +3,7 @@
     "date": "2026-11-29",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "11-29 18:10",
+    "updatedAt": "11-30 03:07",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Marvisak/VIctory（★ 14,238）",
+      "title": "Marvisak/VIctory（★ 14,336）",
       "desc": "An attempt at running GTA VI on PC",
       "author": "Marvisak",
       "pubTime": "11-23 21:47",
       "listed": "11-23",
-      "votes": 570,
+      "votes": 573,
       "url": "https://github.com/Marvisak/VIctory",
       "source": "GitHub API"
     },
@@ -2135,47 +2135,13 @@
       "topics": [
         "效率工具"
       ],
-      "title": "trustno1-coder/VIctory-NVIDIA（★ 7,727）",
+      "title": "trustno1-coder/VIctory-NVIDIA（★ 8,861）",
       "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "author": "trustno1-coder",
       "pubTime": "11-25 23:35",
       "listed": "11-25",
-      "votes": 309,
+      "votes": 354,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1470579726",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "fxceless/victory-fork（★ 3,391）",
-      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "author": "fxceless",
-      "pubTime": "11-24 18:02",
-      "listed": "11-24",
-      "votes": 136,
-      "url": "https://github.com/fxceless/victory-fork",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1469441675",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "ProjectLeonida/mandy（★ 3,387）",
-      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "author": "ProjectLeonida",
-      "pubTime": "11-23 23:54",
-      "listed": "11-23",
-      "votes": 135,
-      "url": "https://github.com/ProjectLeonida/mandy",
       "source": "GitHub API"
     },
     {
@@ -2186,13 +2152,30 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "alesha-pro/llm.asm（★ 3,307）",
+      "title": "alesha-pro/llm.asm（★ 3,579）",
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "author": "alesha-pro",
       "pubTime": "11-25 07:28",
       "listed": "11-25",
-      "votes": 132,
+      "votes": 143,
       "url": "https://github.com/alesha-pro/llm.asm",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1469441675",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "ProjectLeonida/mandy（★ 3,498）",
+      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "author": "ProjectLeonida",
+      "pubTime": "11-23 23:54",
+      "listed": "11-23",
+      "votes": 140,
+      "url": "https://github.com/ProjectLeonida/mandy",
       "source": "GitHub API"
     },
     {
@@ -2204,13 +2187,30 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "nexu-io/opengame（★ 3,173）",
+      "title": "nexu-io/opengame（★ 3,415）",
       "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
       "author": "nexu-io",
       "pubTime": "11-25 10:35",
       "listed": "11-25",
-      "votes": 127,
+      "votes": 137,
       "url": "https://github.com/nexu-io/opengame",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1470579726",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "fxceless/victory-fork（★ 3,401）",
+      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "author": "fxceless",
+      "pubTime": "11-24 18:02",
+      "listed": "11-24",
+      "votes": 136,
+      "url": "https://github.com/fxceless/victory-fork",
       "source": "GitHub API"
     },
     {
@@ -2221,12 +2221,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Reukix/Reloc（★ 2,921）",
+      "title": "Reukix/Reloc（★ 3,184）",
       "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "author": "Reukix",
       "pubTime": "11-25 17:29",
       "listed": "11-25",
-      "votes": 117,
+      "votes": 127,
       "url": "https://github.com/Reukix/Reloc",
       "source": "GitHub API"
     },
@@ -2238,12 +2238,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "DeadInternetStudios/100x-engineer-skill（★ 2,028）",
+      "title": "DeadInternetStudios/100x-engineer-skill（★ 2,229）",
       "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "author": "DeadInternetStudios",
       "pubTime": "11-23 11:06",
       "listed": "11-23",
-      "votes": 81,
+      "votes": 89,
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "source": "GitHub API"
     },
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "burst": "爆发 ×4.5",
-      "accountsCount": 74,
-      "views24h": "132万",
-      "postsCount": 104,
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "burst": "爆发 ×1.7",
+      "accountsCount": 44,
+      "views24h": "50万",
+      "postsCount": 62,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（293 分 · 74 条讨论）。点击查看原讨论链接：https://www.attentionshoppers.net/",
-      "url": "https://www.attentionshoppers.net/",
+      "summary": "来自 Hacker News 实时热榜（111 分 · 44 条讨论）。点击查看原讨论链接：https://arxiv.org/abs/2611.27425",
+      "url": "https://arxiv.org/abs/2611.27425",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "title": "If you want failover to work well, use it often",
       "burst": "爆发 ×1.5",
-      "accountsCount": 19,
-      "views24h": "28万",
-      "postsCount": 27,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（62 分 · 19 条讨论）。点击查看原讨论链接：https://arxiv.org/abs/2609.37693",
-      "url": "https://arxiv.org/abs/2609.37693",
+      "accountsCount": 26,
+      "views24h": "45万",
+      "postsCount": 36,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（100 分 · 26 条讨论）。点击查看原讨论链接：https://bencane.com/posts/2026-11-25-failover-often/",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "burst": "爆发 ×1.5",
-      "accountsCount": 21,
-      "views24h": "18万",
-      "postsCount": 29,
+      "accountsCount": 24,
+      "views24h": "28万",
+      "postsCount": 34,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（41 分 · 21 条讨论）。点击查看原讨论链接：https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "summary": "来自 Hacker News 实时热榜（62 分 · 24 条讨论）。点击查看原讨论链接：https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Optimizing Rustc's next trait solver",
-      "burst": "爆发 ×1.9",
-      "accountsCount": 11,
-      "views24h": "57万",
-      "postsCount": 15,
+      "title": "Why I can't sell you a €1 email inbox",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 1,
+      "views24h": "12万",
+      "postsCount": 5,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（126 分 · 11 条讨论）。点击查看原讨论链接：https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "summary": "来自 Hacker News 实时热榜（18 分 · 1 条讨论）。点击查看原讨论链接：https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "source": "Hacker News API"
     },
     {
