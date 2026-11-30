@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "11-30 03:07",
+    "updatedAt": "11-30 09:53",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,23 +2111,6 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1469344551",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "Marvisak/VIctory（★ 14,336）",
-      "desc": "An attempt at running GTA VI on PC",
-      "author": "Marvisak",
-      "pubTime": "11-23 21:47",
-      "listed": "11-23",
-      "votes": 573,
-      "url": "https://github.com/Marvisak/VIctory",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1472451283",
       "group": "今天",
       "type": "开源",
@@ -2135,12 +2118,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "trustno1-coder/VIctory-NVIDIA（★ 8,861）",
+      "title": "trustno1-coder/VIctory-NVIDIA（★ 9,497）",
       "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "author": "trustno1-coder",
       "pubTime": "11-25 23:35",
       "listed": "11-25",
-      "votes": 354,
+      "votes": 380,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "source": "GitHub API"
     },
@@ -2152,30 +2135,13 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "alesha-pro/llm.asm（★ 3,579）",
+      "title": "alesha-pro/llm.asm（★ 3,730）",
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "author": "alesha-pro",
       "pubTime": "11-25 07:28",
       "listed": "11-25",
-      "votes": 143,
+      "votes": 149,
       "url": "https://github.com/alesha-pro/llm.asm",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1469441675",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "ProjectLeonida/mandy（★ 3,498）",
-      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "author": "ProjectLeonida",
-      "pubTime": "11-23 23:54",
-      "listed": "11-23",
-      "votes": 140,
-      "url": "https://github.com/ProjectLeonida/mandy",
       "source": "GitHub API"
     },
     {
@@ -2187,12 +2153,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "nexu-io/opengame（★ 3,415）",
+      "title": "nexu-io/opengame（★ 3,607）",
       "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
       "author": "nexu-io",
       "pubTime": "11-25 10:35",
       "listed": "11-25",
-      "votes": 137,
+      "votes": 144,
       "url": "https://github.com/nexu-io/opengame",
       "source": "GitHub API"
     },
@@ -2204,7 +2170,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "fxceless/victory-fork（★ 3,401）",
+      "title": "fxceless/victory-fork（★ 3,399）",
       "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
       "author": "fxceless",
       "pubTime": "11-24 18:02",
@@ -2215,36 +2181,71 @@
     },
     {
       "id": "gh-1472124387",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "Reukix/Reloc（★ 3,386）",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "author": "Reukix",
+      "pubTime": "11-25 17:29",
+      "listed": "11-25",
+      "votes": 135,
+      "url": "https://github.com/Reukix/Reloc",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1473500322",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "效率工具"
+      ],
+      "title": "gary23w/f-ck_data_brokers（★ 2,009）",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "author": "gary23w",
+      "pubTime": "11-26 17:53",
+      "listed": "11-26",
+      "votes": 80,
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1474596017",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "Reukix/Reloc（★ 3,184）",
-      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "author": "Reukix",
-      "pubTime": "11-25 17:29",
-      "listed": "11-25",
-      "votes": 127,
-      "url": "https://github.com/Reukix/Reloc",
+      "title": "Leaf82770/windows-mica-backdrop-customizer（★ 1,844）",
+      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "author": "Leaf82770",
+      "pubTime": "11-27 15:24",
+      "listed": "11-27",
+      "votes": 74,
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1468649172",
+      "id": "gh-1474578991",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "Agent"
+        "效率工具"
       ],
-      "title": "DeadInternetStudios/100x-engineer-skill（★ 2,229）",
-      "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "author": "DeadInternetStudios",
-      "pubTime": "11-23 11:06",
-      "listed": "11-23",
-      "votes": 89,
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "title": "quartzdev666/windows-pdf-editor（★ 1,811）",
+      "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "author": "quartzdev666",
+      "pubTime": "11-27 15:09",
+      "listed": "11-27",
+      "votes": 72,
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "burst": "爆发 ×1.7",
-      "accountsCount": 44,
-      "views24h": "50万",
-      "postsCount": 62,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（111 分 · 44 条讨论）。点击查看原讨论链接：https://arxiv.org/abs/2611.27425",
-      "url": "https://arxiv.org/abs/2611.27425",
+      "title": "Claude and I found a dwarf planet candidate",
+      "burst": "爆发 ×1.8",
+      "accountsCount": 53,
+      "views24h": "52万",
+      "postsCount": 74,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（115 分 · 53 条讨论）。点击查看原讨论链接：https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "If you want failover to work well, use it often",
+      "title": "Post-Quantum Encryption Adoption",
       "burst": "爆发 ×1.5",
-      "accountsCount": 26,
-      "views24h": "45万",
-      "postsCount": 36,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（100 分 · 26 条讨论）。点击查看原讨论链接：https://bencane.com/posts/2026-11-25-failover-often/",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "accountsCount": 9,
+      "views24h": "30万",
+      "postsCount": 13,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（66 分 · 9 条讨论）。点击查看原讨论链接：https://radar.cloudflare.com/post-quantum",
+      "url": "https://radar.cloudflare.com/post-quantum",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
       "burst": "爆发 ×1.5",
-      "accountsCount": 24,
-      "views24h": "28万",
-      "postsCount": 34,
+      "accountsCount": 7,
+      "views24h": "19万",
+      "postsCount": 10,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（62 分 · 24 条讨论）。点击查看原讨论链接：https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "summary": "来自 Hacker News 实时热榜（42 分 · 7 条讨论）。点击查看原讨论链接：https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Why I can't sell you a €1 email inbox",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 1,
-      "views24h": "12万",
-      "postsCount": 5,
+      "title": "If you want failover to work well, use it often",
+      "burst": "爆发 ×4.6",
+      "accountsCount": 77,
+      "views24h": "133万",
+      "postsCount": 108,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（18 分 · 1 条讨论）。点击查看原讨论链接：https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "summary": "来自 Hacker News 实时热榜（296 分 · 77 条讨论）。点击查看原讨论链接：https://bencane.com/posts/2026-11-25-failover-often/",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News API"
     },
     {
