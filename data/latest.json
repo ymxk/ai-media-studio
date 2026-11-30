@@ -3,7 +3,7 @@
     "date": "2026-11-30",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "11-30 09:53",
+    "updatedAt": "11-30 19:26",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,30 +2118,13 @@
       "topics": [
         "效率工具"
       ],
-      "title": "trustno1-coder/VIctory-NVIDIA（★ 9,497）",
+      "title": "trustno1-coder/VIctory-NVIDIA（★ 10,131）",
       "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "author": "trustno1-coder",
       "pubTime": "11-25 23:35",
       "listed": "11-25",
-      "votes": 380,
+      "votes": 405,
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1471422729",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "alesha-pro/llm.asm（★ 3,730）",
-      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "author": "alesha-pro",
-      "pubTime": "11-25 07:28",
-      "listed": "11-25",
-      "votes": 149,
-      "url": "https://github.com/alesha-pro/llm.asm",
       "source": "GitHub API"
     },
     {
@@ -2153,30 +2136,30 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "nexu-io/opengame（★ 3,607）",
-      "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "title": "nexu-io/opengame（★ 3,945）",
+      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "author": "nexu-io",
       "pubTime": "11-25 10:35",
       "listed": "11-25",
-      "votes": 144,
+      "votes": 158,
       "url": "https://github.com/nexu-io/opengame",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1470579726",
+      "id": "gh-1471422729",
       "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "开源工具"
+        "AI 模型"
       ],
-      "title": "fxceless/victory-fork（★ 3,399）",
-      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "author": "fxceless",
-      "pubTime": "11-24 18:02",
-      "listed": "11-24",
-      "votes": 136,
-      "url": "https://github.com/fxceless/victory-fork",
+      "title": "alesha-pro/llm.asm（★ 3,928）",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "author": "alesha-pro",
+      "pubTime": "11-25 07:28",
+      "listed": "11-25",
+      "votes": 157,
+      "url": "https://github.com/alesha-pro/llm.asm",
       "source": "GitHub API"
     },
     {
@@ -2187,13 +2170,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Reukix/Reloc（★ 3,386）",
+      "title": "Reukix/Reloc（★ 3,801）",
       "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "author": "Reukix",
       "pubTime": "11-25 17:29",
       "listed": "11-25",
-      "votes": 135,
+      "votes": 152,
       "url": "https://github.com/Reukix/Reloc",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1470579726",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "fxceless/victory-fork（★ 3,398）",
+      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "author": "fxceless",
+      "pubTime": "11-24 18:02",
+      "listed": "11-24",
+      "votes": 136,
+      "url": "https://github.com/fxceless/victory-fork",
       "source": "GitHub API"
     },
     {
@@ -2205,12 +2205,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "gary23w/f-ck_data_brokers（★ 2,009）",
+      "title": "gary23w/f-ck_data_brokers（★ 2,793）",
       "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "author": "gary23w",
       "pubTime": "11-26 17:53",
       "listed": "11-26",
-      "votes": 80,
+      "votes": 112,
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "source": "GitHub API"
     },
@@ -2222,12 +2222,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Leaf82770/windows-mica-backdrop-customizer（★ 1,844）",
+      "title": "Leaf82770/windows-mica-backdrop-customizer（★ 1,909）",
       "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
       "author": "Leaf82770",
       "pubTime": "11-27 15:24",
       "listed": "11-27",
-      "votes": 74,
+      "votes": 76,
       "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
       "source": "GitHub API"
     },
@@ -2239,12 +2239,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "quartzdev666/windows-pdf-editor（★ 1,811）",
+      "title": "quartzdev666/windows-pdf-editor（★ 1,869）",
       "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
       "author": "quartzdev666",
       "pubTime": "11-27 15:09",
       "listed": "11-27",
-      "votes": 72,
+      "votes": 75,
       "url": "https://github.com/quartzdev666/windows-pdf-editor",
       "source": "GitHub API"
     },
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Claude and I found a dwarf planet candidate",
-      "burst": "爆发 ×1.8",
-      "accountsCount": 53,
-      "views24h": "52万",
-      "postsCount": 74,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（115 分 · 53 条讨论）。点击查看原讨论链接：https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "Sudoku's Hidden Rule",
+      "burst": "爆发 ×4.2",
+      "accountsCount": 125,
+      "views24h": "123万",
+      "postsCount": 175,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（273 分 · 125 条讨论）。点击查看原讨论链接：https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Post-Quantum Encryption Adoption",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 9,
-      "views24h": "30万",
-      "postsCount": 13,
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "burst": "爆发 ×1.8",
+      "accountsCount": 38,
+      "views24h": "54万",
+      "postsCount": 53,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（66 分 · 9 条讨论）。点击查看原讨论链接：https://radar.cloudflare.com/post-quantum",
-      "url": "https://radar.cloudflare.com/post-quantum",
+      "summary": "来自 Hacker News 实时热榜（119 分 · 38 条讨论）。点击查看原讨论链接：https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 7,
-      "views24h": "19万",
-      "postsCount": 10,
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "burst": "爆发 ×3",
+      "accountsCount": 80,
+      "views24h": "89万",
+      "postsCount": 112,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（42 分 · 7 条讨论）。点击查看原讨论链接：https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "summary": "来自 Hacker News 实时热榜（197 分 · 80 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50697631",
+      "url": "https://news.ycombinator.com/item?id=50697631",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "If you want failover to work well, use it often",
+      "title": "Post-quantum encryption adoption",
       "burst": "爆发 ×4.6",
-      "accountsCount": 77,
-      "views24h": "133万",
-      "postsCount": 108,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（296 分 · 77 条讨论）。点击查看原讨论链接：https://bencane.com/posts/2026-11-25-failover-often/",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "accountsCount": 157,
+      "views24h": "135万",
+      "postsCount": 220,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（300 分 · 157 条讨论）。点击查看原讨论链接：https://radar.cloudflare.com/post-quantum",
+      "url": "https://radar.cloudflare.com/post-quantum",
       "source": "Hacker News API"
     },
     {
