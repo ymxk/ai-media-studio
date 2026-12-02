@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-02 03:03",
+    "updatedAt": "12-02 23:35",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,58 +2111,6 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1471422729",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "alesha-pro/llm.asm（★ 4,521）",
-      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "author": "alesha-pro",
-      "pubTime": "11-25 07:28",
-      "listed": "11-25",
-      "votes": 181,
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1471624301",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "AI 模型"
-      ],
-      "title": "nexu-io/opengame（★ 4,485）",
-      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "author": "nexu-io",
-      "pubTime": "11-25 10:35",
-      "listed": "11-25",
-      "votes": 179,
-      "url": "https://github.com/nexu-io/opengame",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1472124387",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "Reukix/Reloc（★ 4,457）",
-      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "author": "Reukix",
-      "pubTime": "11-25 17:29",
-      "listed": "11-25",
-      "votes": 178,
-      "url": "https://github.com/Reukix/Reloc",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1474889702",
       "group": "今天",
       "type": "开源",
@@ -2170,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "QuixiAI/nvdriver（★ 3,536）",
+      "title": "QuixiAI/nvdriver（★ 5,215）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "QuixiAI",
       "pubTime": "11-27 20:42",
       "listed": "11-27",
-      "votes": 141,
+      "votes": 209,
       "url": "https://github.com/QuixiAI/nvdriver",
       "source": "GitHub API"
     },
@@ -2188,12 +2136,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "gary23w/f-ck_data_brokers（★ 3,509）",
+      "title": "gary23w/f-ck_data_brokers（★ 3,947）",
       "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "author": "gary23w",
       "pubTime": "11-26 17:53",
       "listed": "11-26",
-      "votes": 140,
+      "votes": 158,
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "source": "GitHub API"
     },
@@ -2205,48 +2153,99 @@
       "topics": [
         "开源工具"
       ],
-      "title": "readmet3xt-lab/foxhound（★ 2,594）",
-      "desc": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+      "title": "readmet3xt-lab/foxhound（★ 3,149）",
+      "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
       "author": "readmet3xt-lab",
       "pubTime": "11-26 21:26",
       "listed": "11-26",
-      "votes": 104,
+      "votes": 126,
       "url": "https://github.com/readmet3xt-lab/foxhound",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1474611005",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "视频生成"
-      ],
-      "title": "nocta1554/windows-video-downloader-gui（★ 1,711）",
-      "desc": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
-      "author": "nocta1554",
-      "pubTime": "11-27 15:39",
-      "listed": "11-27",
-      "votes": 68,
-      "url": "https://github.com/nocta1554/windows-video-downloader-gui",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1473475459",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent",
         "视频生成"
       ],
-      "title": "sol1560/Captae（★ 1,652）",
+      "title": "sol1560/Captae（★ 1,755）",
       "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
       "author": "sol1560",
       "pubTime": "11-26 17:28",
       "listed": "11-26",
-      "votes": 66,
+      "votes": 70,
       "url": "https://github.com/sol1560/Captae",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1475466497",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "Nwflower/Reims-Go（★ 1,718）",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "author": "Nwflower",
+      "pubTime": "11-28 10:38",
+      "listed": "11-28",
+      "votes": 69,
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1473445698",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "效率工具"
+      ],
+      "title": "beautifulrem/tdl-next（★ 1,691）",
+      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "author": "beautifulrem",
+      "pubTime": "11-26 17:00",
+      "listed": "11-26",
+      "votes": 68,
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1475098914",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "lobomfz/VIctory-xmem（★ 1,354）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "lobomfz",
+      "pubTime": "11-28 02:16",
+      "listed": "11-28",
+      "votes": 54,
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1472898329",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "DoubleGhosty/cool_fox（★ 1,263）",
+      "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+      "author": "DoubleGhosty",
+      "pubTime": "11-26 08:48",
+      "listed": "11-26",
+      "votes": 51,
+      "url": "https://github.com/DoubleGhosty/cool_fox",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Advent of Code 2026",
-      "burst": "爆发 ×10.6",
-      "accountsCount": 307,
-      "views24h": "310万",
-      "postsCount": 430,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（689 分 · 307 条讨论）。点击查看原讨论链接：https://adventofcode.com/2026",
-      "url": "https://adventofcode.com/2026",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "burst": "爆发 ×6.2",
+      "accountsCount": 86,
+      "views24h": "181万",
+      "postsCount": 120,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（402 分 · 86 条讨论）。点击查看原讨论链接：https://deepmind.google/models/gemma/cellgemma/",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Claude's 5-minute timer is 23% of your coding bill",
-      "burst": "爆发 ×2.3",
-      "accountsCount": 52,
-      "views24h": "68万",
-      "postsCount": 73,
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 23,
+      "views24h": "17万",
+      "postsCount": 32,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（152 分 · 52 条讨论）。点击查看原讨论链接：https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "来自 Hacker News 实时热榜（38 分 · 23 条讨论）。点击查看原讨论链接：https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Ty 1.0: an extremely fast Python type checker and language server",
-      "burst": "爆发 ×1.9",
-      "accountsCount": 22,
-      "views24h": "56万",
-      "postsCount": 31,
+      "title": "Don't Trust People Who Talk Like This",
+      "burst": "爆发 ×6.1",
+      "accountsCount": 173,
+      "views24h": "179万",
+      "postsCount": 242,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（124 分 · 22 条讨论）。点击查看原讨论链接：https://astral.sh/blog/ty-1.0",
-      "url": "https://astral.sh/blog/ty-1.0",
+      "summary": "来自 Hacker News 实时热榜（397 分 · 173 条讨论）。点击查看原讨论链接：https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "burst": "爆发 ×5.3",
-      "accountsCount": 149,
-      "views24h": "154万",
-      "postsCount": 209,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（343 分 · 149 条讨论）。点击查看原讨论链接：https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "title": "Objections to \"AI\"",
+      "burst": "爆发 ×3.3",
+      "accountsCount": 232,
+      "views24h": "96万",
+      "postsCount": 325,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（213 分 · 232 条讨论）。点击查看原讨论链接：https://eugenrochko.com/robots",
+      "url": "https://eugenrochko.com/robots",
       "source": "Hacker News API"
     },
     {
