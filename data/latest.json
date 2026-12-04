@@ -3,7 +3,7 @@
     "date": "2026-12-04",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-04 17:36",
+    "updatedAt": "12-05 02:55",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/forma（★ 6,319）",
+      "title": "wrong-nebula/forma（★ 7,357）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 253,
+      "votes": 294,
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "mxhm11cr/WSM（★ 2,575）",
+      "title": "mxhm11cr/WSM（★ 3,046）",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "author": "mxhm11cr",
       "pubTime": "12-02 08:36",
       "listed": "12-02",
-      "votes": 103,
+      "votes": 122,
       "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Nwflower/Reims-Go（★ 2,164）",
+      "title": "Nwflower/Reims-Go（★ 2,273）",
       "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "author": "Nwflower",
       "pubTime": "11-28 10:38",
       "listed": "11-28",
-      "votes": 87,
+      "votes": 91,
       "url": "https://github.com/Nwflower/Reims-Go",
       "source": "GitHub API"
     },
@@ -2170,13 +2170,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "lobomfz/VIctory-xmem（★ 1,946）",
+      "title": "lobomfz/VIctory-xmem（★ 2,048）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "lobomfz",
       "pubTime": "11-28 02:16",
       "listed": "11-28",
-      "votes": 78,
+      "votes": 82,
       "url": "https://github.com/lobomfz/VIctory-xmem",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1481287807",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "luka0x12/Lyra（★ 1,309）",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "author": "luka0x12",
+      "pubTime": "12-02 20:52",
+      "listed": "12-02",
+      "votes": 52,
+      "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
     {
@@ -2187,24 +2204,24 @@
       "topics": [
         "开源工具"
       ],
-      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,168）",
+      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,208）",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "author": "paipiange",
       "pubTime": "12-01 11:45",
       "listed": "12-01",
-      "votes": 47,
+      "votes": 48,
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "source": "GitHub API"
     },
     {
       "id": "gh-1478103803",
-      "group": "今天",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "效率工具"
       ],
-      "title": "Wangdev0/ebti（★ 1,159）",
+      "title": "Wangdev0/ebti（★ 1,160）",
       "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "author": "Wangdev0",
       "pubTime": "11-30 16:12",
@@ -2221,30 +2238,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "EchoStretch/kstuff-ng（★ 1,072）",
+      "title": "EchoStretch/kstuff-ng（★ 1,093）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "EchoStretch",
       "pubTime": "11-30 01:52",
       "listed": "11-30",
-      "votes": 43,
+      "votes": 44,
       "url": "https://github.com/EchoStretch/kstuff-ng",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1481287807",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "luka0x12/Lyra（★ 971）",
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "author": "luka0x12",
-      "pubTime": "12-02 20:52",
-      "listed": "12-02",
-      "votes": 39,
-      "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Intellectual Debt After Generative AI",
-      "burst": "爆发 ×2",
-      "accountsCount": 87,
-      "views24h": "57万",
-      "postsCount": 122,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "burst": "爆发 ×5.8",
+      "accountsCount": 244,
+      "views24h": "169万",
+      "postsCount": 342,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（127 分 · 87 条讨论）。点击查看原讨论链接：https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "summary": "来自 Hacker News 实时热榜（375 分 · 244 条讨论）。点击查看原讨论链接：https://an.dywa.ng/ecc.html",
+      "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "burst": "爆发 ×3.4",
-      "accountsCount": 107,
-      "views24h": "99万",
-      "postsCount": 150,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（219 分 · 107 条讨论）。点击查看原讨论链接：https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 22,
+      "views24h": "31万",
+      "postsCount": 31,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（68 分 · 22 条讨论）。点击查看原讨论链接：https://spectrum.ieee.org/anthropic-ipo-security",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Future of Software Is Open Source",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 34,
-      "views24h": "30万",
-      "postsCount": 48,
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "burst": "爆发 ×2.7",
+      "accountsCount": 78,
+      "views24h": "79万",
+      "postsCount": 109,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（66 分 · 34 条讨论）。点击查看原讨论链接：https://bexx.io/post/future-of-software-is-open-source/",
-      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "summary": "来自 Hacker News 实时热榜（176 分 · 78 条讨论）。点击查看原讨论链接：https://cleanyour.tv",
+      "url": "https://cleanyour.tv",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "I quit big tech to build with AI",
-      "burst": "爆发 ×8.9",
-      "accountsCount": 278,
-      "views24h": "259万",
-      "postsCount": 389,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（576 分 · 278 条讨论）。点击查看原讨论链接：https://drawsolve.com/blog/building-with-ai",
-      "url": "https://drawsolve.com/blog/building-with-ai",
+      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 2,
+      "views24h": "20万",
+      "postsCount": 5,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（45 分 · 2 条讨论）。点击查看原讨论链接：https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
       "source": "Hacker News API"
     },
     {
