@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-04 02:00",
+    "updatedAt": "12-04 17:36",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,23 +2111,6 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1474889702",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "QuixiAI/nvdriver（★ 6,181）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "QuixiAI",
-      "pubTime": "11-27 20:42",
-      "listed": "11-27",
-      "votes": 247,
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1481116531",
       "group": "今天",
       "type": "开源",
@@ -2136,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/forma（★ 3,982）",
+      "title": "wrong-nebula/forma（★ 6,319）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 159,
+      "votes": 253,
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub API"
     },
@@ -2153,12 +2136,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "mxhm11cr/WSM（★ 2,010）",
+      "title": "mxhm11cr/WSM（★ 2,575）",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "author": "mxhm11cr",
       "pubTime": "12-02 08:36",
       "listed": "12-02",
-      "votes": 80,
+      "votes": 103,
       "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
@@ -2170,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Nwflower/Reims-Go（★ 2,007）",
+      "title": "Nwflower/Reims-Go（★ 2,164）",
       "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "author": "Nwflower",
       "pubTime": "11-28 10:38",
       "listed": "11-28",
-      "votes": 80,
+      "votes": 87,
       "url": "https://github.com/Nwflower/Reims-Go",
       "source": "GitHub API"
     },
@@ -2187,13 +2170,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "lobomfz/VIctory-xmem（★ 1,771）",
+      "title": "lobomfz/VIctory-xmem（★ 1,946）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "lobomfz",
       "pubTime": "11-28 02:16",
       "listed": "11-28",
-      "votes": 71,
+      "votes": 78,
       "url": "https://github.com/lobomfz/VIctory-xmem",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1479234983",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,168）",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "author": "paipiange",
+      "pubTime": "12-01 11:45",
+      "listed": "12-01",
+      "votes": 47,
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "source": "GitHub API"
     },
     {
@@ -2214,37 +2214,37 @@
       "source": "GitHub API"
     },
     {
-      "id": "gh-1474216799",
+      "id": "gh-1477246405",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "gokayfem/glsl-studies（★ 1,151）",
-      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-      "author": "gokayfem",
-      "pubTime": "11-27 09:15",
-      "listed": "11-27",
-      "votes": 46,
-      "url": "https://github.com/gokayfem/glsl-studies",
+      "title": "EchoStretch/kstuff-ng（★ 1,072）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "EchoStretch",
+      "pubTime": "11-30 01:52",
+      "listed": "11-30",
+      "votes": 43,
+      "url": "https://github.com/EchoStretch/kstuff-ng",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1473898691",
+      "id": "gh-1481287807",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "开源工具"
+        "AI 模型"
       ],
-      "title": "ZiZc3/VI-Patch（★ 1,146）",
-      "desc": "VI patches for PS5",
-      "author": "ZiZc3",
-      "pubTime": "11-27 02:41",
-      "listed": "11-27",
-      "votes": 46,
-      "url": "https://github.com/ZiZc3/VI-Patch",
+      "title": "luka0x12/Lyra（★ 971）",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "author": "luka0x12",
+      "pubTime": "12-02 20:52",
+      "listed": "12-02",
+      "votes": 39,
+      "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Laravel for COBOL",
-      "burst": "爆发 ×2.2",
-      "accountsCount": 45,
-      "views24h": "65万",
-      "postsCount": 63,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（144 分 · 45 条讨论）。点击查看原讨论链接：https://github.com/pihedy/laravel-cobol",
-      "url": "https://github.com/pihedy/laravel-cobol",
+      "title": "Intellectual Debt After Generative AI",
+      "burst": "爆发 ×2",
+      "accountsCount": 87,
+      "views24h": "57万",
+      "postsCount": 122,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（127 分 · 87 条讨论）。点击查看原讨论链接：https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "burst": "爆发 ×8.5",
-      "accountsCount": 279,
-      "views24h": "250万",
-      "postsCount": 391,
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "burst": "爆发 ×3.4",
+      "accountsCount": 107,
+      "views24h": "99万",
+      "postsCount": 150,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（555 分 · 279 条讨论）。点击查看原讨论链接：https://blog.cloudflare.com/project-quantum-leap/",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "summary": "来自 Hacker News 实时热榜（219 分 · 107 条讨论）。点击查看原讨论链接：https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "How Far Behind Are Open-Weight Models?",
-      "burst": "爆发 ×2",
-      "accountsCount": 88,
-      "views24h": "58万",
-      "postsCount": 123,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（128 分 · 88 条讨论）。点击查看原讨论链接：https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title": "Future of Software Is Open Source",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 34,
+      "views24h": "30万",
+      "postsCount": 48,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（66 分 · 34 条讨论）。点击查看原讨论链接：https://bexx.io/post/future-of-software-is-open-source/",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Prelude 9B open European model",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 2,
-      "views24h": "19万",
-      "postsCount": 5,
+      "title": "I quit big tech to build with AI",
+      "burst": "爆发 ×8.9",
+      "accountsCount": 278,
+      "views24h": "259万",
+      "postsCount": 389,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（43 分 · 2 条讨论）。点击查看原讨论链接：https://openeurollm.eu/blog/prelude-announcement",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "summary": "来自 Hacker News 实时热榜（576 分 · 278 条讨论）。点击查看原讨论链接：https://drawsolve.com/blog/building-with-ai",
+      "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News API"
     },
     {
