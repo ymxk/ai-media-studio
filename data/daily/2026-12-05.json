@@ -3,7 +3,7 @@
     "date": "2026-12-05",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-05 09:41",
+    "updatedAt": "12-05 18:29",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/forma（★ 7,784）",
+      "title": "wrong-nebula/forma（★ 8,422）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 311,
+      "votes": 337,
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "mxhm11cr/WSM（★ 3,202）",
+      "title": "mxhm11cr/WSM（★ 3,447）",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "author": "mxhm11cr",
       "pubTime": "12-02 08:36",
       "listed": "12-02",
-      "votes": 128,
+      "votes": 138,
       "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "luka0x12/Lyra（★ 1,415）",
+      "title": "luka0x12/Lyra（★ 1,546）",
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "author": "luka0x12",
       "pubTime": "12-02 20:52",
       "listed": "12-02",
-      "votes": 57,
+      "votes": 62,
       "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
@@ -2170,7 +2170,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,218）",
+      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,237）",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "author": "paipiange",
       "pubTime": "12-01 11:45",
@@ -2187,7 +2187,7 @@
       "topics": [
         "效率工具"
       ],
-      "title": "Wangdev0/ebti（★ 1,161）",
+      "title": "Wangdev0/ebti（★ 1,162）",
       "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "author": "Wangdev0",
       "pubTime": "11-30 16:12",
@@ -2204,12 +2204,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "EchoStretch/kstuff-ng（★ 1,109）",
+      "title": "EchoStretch/kstuff-ng（★ 1,132）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "EchoStretch",
       "pubTime": "11-30 01:52",
       "listed": "11-30",
-      "votes": 44,
+      "votes": 45,
       "url": "https://github.com/EchoStretch/kstuff-ng",
       "source": "GitHub API"
     },
@@ -2221,30 +2221,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Futureppo/fuck_baidunetdisk（★ 954）",
+      "title": "Futureppo/fuck_baidunetdisk（★ 1,015）",
       "desc": "去你妈的限速，百度网盘不限速下载！",
       "author": "Futureppo",
       "pubTime": "11-30 11:52",
       "listed": "11-30",
-      "votes": 38,
+      "votes": 41,
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1476982138",
+      "id": "gh-1481773725",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "wespreadjam/openaeo（★ 912）",
+      "title": "MiniMax-AI/MiniMax-M4（★ 972）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "wespreadjam",
-      "pubTime": "11-29 19:24",
-      "listed": "11-29",
-      "votes": 36,
-      "url": "https://github.com/wespreadjam/openaeo",
+      "author": "MiniMax-AI",
+      "pubTime": "12-03 07:05",
+      "listed": "12-03",
+      "votes": 39,
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 14,
-      "views24h": "36万",
-      "postsCount": 20,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（80 分 · 14 条讨论）。点击查看原讨论链接：https://echo.ls/dots-cwc/",
-      "url": "https://echo.ls/dots-cwc/",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "burst": "爆发 ×3.3",
+      "accountsCount": 55,
+      "views24h": "95万",
+      "postsCount": 77,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（212 分 · 55 条讨论）。点击查看原讨论链接：https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "burst": "爆发 ×11.7",
-      "accountsCount": 544,
-      "views24h": "343万",
-      "postsCount": 762,
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "burst": "爆发 ×9.2",
+      "accountsCount": 282,
+      "views24h": "270万",
+      "postsCount": 395,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（763 分 · 544 条讨论）。点击查看原讨论链接：https://an.dywa.ng/ecc.html",
-      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "来自 Hacker News 实时热榜（600 分 · 282 条讨论）。点击查看原讨论链接：https://echo.ls/dots-cwc/",
+      "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 43,
-      "views24h": "44万",
-      "postsCount": 60,
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "burst": "爆发 ×1.7",
+      "accountsCount": 33,
+      "views24h": "50万",
+      "postsCount": 46,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（98 分 · 43 条讨论）。点击查看原讨论链接：https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "summary": "来自 Hacker News 实时热榜（111 分 · 33 条讨论）。点击查看原讨论链接：https://bspicesim.com/",
+      "url": "https://bspicesim.com/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Claude still falls for old jailbreak exploits",
-      "burst": "爆发 ×4.7",
-      "accountsCount": 172,
-      "views24h": "136万",
-      "postsCount": 241,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（303 分 · 172 条讨论）。点击查看原讨论链接：https://spectrum.ieee.org/anthropic-ipo-security",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "burst": "爆发 ×1.8",
+      "accountsCount": 45,
+      "views24h": "53万",
+      "postsCount": 63,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（117 分 · 45 条讨论）。点击查看原讨论链接：https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
       "source": "Hacker News API"
     },
     {
