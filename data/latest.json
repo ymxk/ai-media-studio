@@ -3,7 +3,7 @@
     "date": "2026-12-05",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-05 18:29",
+    "updatedAt": "12-06 03:11",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/forma（★ 8,422）",
+      "title": "wrong-nebula/forma（★ 9,382）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 337,
+      "votes": 375,
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "mxhm11cr/WSM（★ 3,447）",
+      "title": "mxhm11cr/WSM（★ 3,640）",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "author": "mxhm11cr",
       "pubTime": "12-02 08:36",
       "listed": "12-02",
-      "votes": 138,
+      "votes": 146,
       "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "luka0x12/Lyra（★ 1,546）",
+      "title": "luka0x12/Lyra（★ 1,625）",
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "author": "luka0x12",
       "pubTime": "12-02 20:52",
       "listed": "12-02",
-      "votes": 62,
+      "votes": 65,
       "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
@@ -2170,13 +2170,31 @@
       "topics": [
         "开源工具"
       ],
-      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,237）",
+      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,252）",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "author": "paipiange",
       "pubTime": "12-01 11:45",
       "listed": "12-01",
-      "votes": 49,
+      "votes": 50,
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1479971891",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "效率工具"
+      ],
+      "title": "openai/mcpfs（★ 1,204）",
+      "desc": "MCP Filesystem Tools",
+      "author": "openai",
+      "pubTime": "12-01 22:52",
+      "listed": "12-01",
+      "votes": 48,
+      "url": "https://github.com/openai/mcpfs",
       "source": "GitHub API"
     },
     {
@@ -2198,18 +2216,18 @@
     },
     {
       "id": "gh-1477246405",
-      "group": "今天",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "EchoStretch/kstuff-ng（★ 1,132）",
+      "title": "EchoStretch/kstuff-ng（★ 1,155）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "EchoStretch",
       "pubTime": "11-30 01:52",
       "listed": "11-30",
-      "votes": 45,
+      "votes": 46,
       "url": "https://github.com/EchoStretch/kstuff-ng",
       "source": "GitHub API"
     },
@@ -2221,30 +2239,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "Futureppo/fuck_baidunetdisk（★ 1,015）",
+      "title": "Futureppo/fuck_baidunetdisk（★ 1,095）",
       "desc": "去你妈的限速，百度网盘不限速下载！",
       "author": "Futureppo",
       "pubTime": "11-30 11:52",
       "listed": "11-30",
-      "votes": 41,
+      "votes": 44,
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1481773725",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "MiniMax-AI/MiniMax-M4（★ 972）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "MiniMax-AI",
-      "pubTime": "12-03 07:05",
-      "listed": "12-03",
-      "votes": 39,
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "burst": "爆发 ×3.3",
-      "accountsCount": 55,
-      "views24h": "95万",
-      "postsCount": 77,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（212 分 · 55 条讨论）。点击查看原讨论链接：https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "burst": "爆发 ×4.8",
+      "accountsCount": 264,
+      "views24h": "140万",
+      "postsCount": 370,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（311 分 · 264 条讨论）。点击查看原讨论链接：https://www.anthropic.com/news/joint-statement-cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "burst": "爆发 ×9.2",
-      "accountsCount": 282,
-      "views24h": "270万",
-      "postsCount": 395,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（600 分 · 282 条讨论）。点击查看原讨论链接：https://echo.ls/dots-cwc/",
-      "url": "https://echo.ls/dots-cwc/",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "burst": "爆发 ×6.1",
+      "accountsCount": 185,
+      "views24h": "178万",
+      "postsCount": 259,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（396 分 · 185 条讨论）。点击查看原讨论链接：https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "burst": "爆发 ×1.7",
-      "accountsCount": 33,
-      "views24h": "50万",
-      "postsCount": 46,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（111 分 · 33 条讨论）。点击查看原讨论链接：https://bspicesim.com/",
-      "url": "https://bspicesim.com/",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "burst": "爆发 ×2.2",
+      "accountsCount": 50,
+      "views24h": "64万",
+      "postsCount": 70,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（143 分 · 50 条讨论）。点击查看原讨论链接：https://mistral.ai/products/vibe/",
+      "url": "https://mistral.ai/products/vibe/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "burst": "爆发 ×1.8",
-      "accountsCount": 45,
-      "views24h": "53万",
-      "postsCount": 63,
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "burst": "爆发 ×10",
+      "accountsCount": 296,
+      "views24h": "293万",
+      "postsCount": 414,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（117 分 · 45 条讨论）。点击查看原讨论链接：https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "summary": "来自 Hacker News 实时热榜（652 分 · 296 条讨论）。点击查看原讨论链接：https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "source": "Hacker News API"
     },
     {
