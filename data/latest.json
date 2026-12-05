@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-05 02:55",
+    "updatedAt": "12-05 09:41",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/forma（★ 7,357）",
+      "title": "wrong-nebula/forma（★ 7,784）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 294,
+      "votes": 311,
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub API"
     },
@@ -2136,47 +2136,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "mxhm11cr/WSM（★ 3,046）",
+      "title": "mxhm11cr/WSM（★ 3,202）",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "author": "mxhm11cr",
       "pubTime": "12-02 08:36",
       "listed": "12-02",
-      "votes": 122,
+      "votes": 128,
       "url": "https://github.com/mxhm11cr/WSM",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1475466497",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "Nwflower/Reims-Go（★ 2,273）",
-      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "author": "Nwflower",
-      "pubTime": "11-28 10:38",
-      "listed": "11-28",
-      "votes": 91,
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1475098914",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "lobomfz/VIctory-xmem（★ 2,048）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "lobomfz",
-      "pubTime": "11-28 02:16",
-      "listed": "11-28",
-      "votes": 82,
-      "url": "https://github.com/lobomfz/VIctory-xmem",
       "source": "GitHub API"
     },
     {
@@ -2187,12 +2153,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "luka0x12/Lyra（★ 1,309）",
+      "title": "luka0x12/Lyra（★ 1,415）",
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "author": "luka0x12",
       "pubTime": "12-02 20:52",
       "listed": "12-02",
-      "votes": 52,
+      "votes": 57,
       "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
@@ -2204,24 +2170,24 @@
       "topics": [
         "开源工具"
       ],
-      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,208）",
+      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,218）",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "author": "paipiange",
       "pubTime": "12-01 11:45",
       "listed": "12-01",
-      "votes": 48,
+      "votes": 49,
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "source": "GitHub API"
     },
     {
       "id": "gh-1478103803",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "效率工具"
       ],
-      "title": "Wangdev0/ebti（★ 1,160）",
+      "title": "Wangdev0/ebti（★ 1,161）",
       "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "author": "Wangdev0",
       "pubTime": "11-30 16:12",
@@ -2232,19 +2198,53 @@
     },
     {
       "id": "gh-1477246405",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "EchoStretch/kstuff-ng（★ 1,093）",
+      "title": "EchoStretch/kstuff-ng（★ 1,109）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "EchoStretch",
       "pubTime": "11-30 01:52",
       "listed": "11-30",
       "votes": 44,
       "url": "https://github.com/EchoStretch/kstuff-ng",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1477787589",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "Futureppo/fuck_baidunetdisk（★ 954）",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "author": "Futureppo",
+      "pubTime": "11-30 11:52",
+      "listed": "11-30",
+      "votes": 38,
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1476982138",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "wespreadjam/openaeo（★ 912）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "wespreadjam",
+      "pubTime": "11-29 19:24",
+      "listed": "11-29",
+      "votes": 36,
+      "url": "https://github.com/wespreadjam/openaeo",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "burst": "爆发 ×5.8",
-      "accountsCount": 244,
-      "views24h": "169万",
-      "postsCount": 342,
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 14,
+      "views24h": "36万",
+      "postsCount": 20,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（375 分 · 244 条讨论）。点击查看原讨论链接：https://an.dywa.ng/ecc.html",
-      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "来自 Hacker News 实时热榜（80 分 · 14 条讨论）。点击查看原讨论链接：https://echo.ls/dots-cwc/",
+      "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 22,
-      "views24h": "31万",
-      "postsCount": 31,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "burst": "爆发 ×11.7",
+      "accountsCount": 544,
+      "views24h": "343万",
+      "postsCount": 762,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（68 分 · 22 条讨论）。点击查看原讨论链接：https://spectrum.ieee.org/anthropic-ipo-security",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "summary": "来自 Hacker News 实时热榜（763 分 · 544 条讨论）。点击查看原讨论链接：https://an.dywa.ng/ecc.html",
+      "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "burst": "爆发 ×2.7",
-      "accountsCount": 78,
-      "views24h": "79万",
-      "postsCount": 109,
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 43,
+      "views24h": "44万",
+      "postsCount": 60,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（176 分 · 78 条讨论）。点击查看原讨论链接：https://cleanyour.tv",
-      "url": "https://cleanyour.tv",
+      "summary": "来自 Hacker News 实时热榜（98 分 · 43 条讨论）。点击查看原讨论链接：https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 2,
-      "views24h": "20万",
-      "postsCount": 5,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（45 分 · 2 条讨论）。点击查看原讨论链接：https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "title": "Claude still falls for old jailbreak exploits",
+      "burst": "爆发 ×4.7",
+      "accountsCount": 172,
+      "views24h": "136万",
+      "postsCount": 241,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（303 分 · 172 条讨论）。点击查看原讨论链接：https://spectrum.ieee.org/anthropic-ipo-security",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "Hacker News API"
     },
     {
