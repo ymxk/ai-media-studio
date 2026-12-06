@@ -3,7 +3,7 @@
     "date": "2026-12-06",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-06 18:13",
+    "updatedAt": "12-07 03:10",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,30 +2119,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/forma（★ 10,527）",
+      "title": "wrong-nebula/forma（★ 11,012）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 421,
+      "votes": 440,
       "url": "https://github.com/wrong-nebula/forma",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1480450111",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "mxhm11cr/WSM（★ 3,955）",
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "author": "mxhm11cr",
-      "pubTime": "12-02 08:36",
-      "listed": "12-02",
-      "votes": 158,
-      "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
     {
@@ -2153,13 +2136,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "gamingwithhomie/larp（★ 3,516）",
+      "title": "gamingwithhomie/larp（★ 5,049）",
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "author": "gamingwithhomie",
       "pubTime": "12-05 11:09",
       "listed": "12-05",
-      "votes": 141,
+      "votes": 202,
       "url": "https://github.com/gamingwithhomie/larp",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1480450111",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "mxhm11cr/WSM（★ 4,304）",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "author": "mxhm11cr",
+      "pubTime": "12-02 08:36",
+      "listed": "12-02",
+      "votes": 172,
+      "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
     {
@@ -2171,12 +2171,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "openai/mcpfs（★ 2,122）",
+      "title": "openai/mcpfs（★ 2,438）",
       "desc": "MCP Filesystem Tools",
       "author": "openai",
       "pubTime": "12-01 22:52",
       "listed": "12-01",
-      "votes": 85,
+      "votes": 98,
       "url": "https://github.com/openai/mcpfs",
       "source": "GitHub API"
     },
@@ -2188,17 +2188,17 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "luka0x12/Lyra（★ 1,669）",
+      "title": "luka0x12/Lyra（★ 1,704）",
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "author": "luka0x12",
       "pubTime": "12-02 20:52",
       "listed": "12-02",
-      "votes": 67,
+      "votes": 68,
       "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1483645702",
+      "id": "gh-1483664307",
       "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
@@ -2206,13 +2206,30 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "rinbayconra1977/mit-institute-free-ai-api（★ 1,281）",
-      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "author": "rinbayconra1977",
-      "pubTime": "12-04 15:01",
+      "title": "okimesem1983/blender-ai-mcp-addon（★ 1,577）",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "author": "okimesem1983",
+      "pubTime": "12-04 15:18",
       "listed": "12-04",
-      "votes": 51,
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "votes": 63,
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1477558518",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent"
+      ],
+      "title": "ibelick/skills（★ 1,530）",
+      "desc": "Making things with agents.",
+      "author": "ibelick",
+      "pubTime": "11-30 08:15",
+      "listed": "11-30",
+      "votes": 61,
+      "url": "https://github.com/ibelick/skills",
       "source": "GitHub API"
     },
     {
@@ -2223,31 +2240,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,275）",
+      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,286）",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "author": "paipiange",
       "pubTime": "12-01 11:45",
       "listed": "12-01",
       "votes": 51,
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1483664307",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "AI 模型"
-      ],
-      "title": "okimesem1983/blender-ai-mcp-addon（★ 1,265）",
-      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "author": "okimesem1983",
-      "pubTime": "12-04 15:18",
-      "listed": "12-04",
-      "votes": 51,
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
       "source": "GitHub API"
     },
     {
@@ -2438,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "burst": "爆发 ×2.5",
-      "accountsCount": 29,
-      "views24h": "72万",
-      "postsCount": 41,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（161 分 · 29 条讨论）。点击查看原讨论链接：https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "burst": "爆发 ×8.1",
+      "accountsCount": 175,
+      "views24h": "238万",
+      "postsCount": 245,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（528 分 · 175 条讨论）。点击查看原讨论链接：https://hy.tencent.ai/research/hymath?langVersion=en",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 28,
-      "views24h": "27万",
-      "postsCount": 39,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（61 分 · 28 条讨论）。点击查看原讨论链接：https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "burst": "爆发 ×2.9",
+      "accountsCount": 27,
+      "views24h": "86万",
+      "postsCount": 38,
+      "cat": "财经",
+      "summary": "来自 Hacker News 实时热榜（191 分 · 27 条讨论）。点击查看原讨论链接：https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "burst": "爆发 ×3.4",
-      "accountsCount": 63,
-      "views24h": "100万",
-      "postsCount": 88,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（223 分 · 63 条讨论）。点击查看原讨论链接：https://microsoft.ai/news/mai-transcribe-2-5/",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "title": "How fast can you break an elliptic curve?",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 16,
+      "views24h": "32万",
+      "postsCount": 22,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（72 分 · 16 条讨论）。点击查看原讨论链接：https://ecdlp.live/",
+      "url": "https://ecdlp.live/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "burst": "爆发 ×17",
-      "accountsCount": 740,
-      "views24h": "498万",
-      "postsCount": 1036,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（1106 分 · 740 条讨论）。点击查看原讨论链接：https://www.anthropic.com/news/joint-statement-cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "I Randomly Started Caring About Coconut Water",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 47,
+      "views24h": "37万",
+      "postsCount": 66,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（82 分 · 47 条讨论）。点击查看原讨论链接：https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
       "source": "Hacker News API"
     },
     {
