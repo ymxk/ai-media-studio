@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-06 03:11",
+    "updatedAt": "12-06 09:36",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/forma（★ 9,382）",
+      "title": "wrong-nebula/forma（★ 9,846）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 375,
+      "votes": 394,
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub API"
     },
@@ -2136,47 +2136,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "mxhm11cr/WSM（★ 3,640）",
+      "title": "mxhm11cr/WSM（★ 3,763）",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "author": "mxhm11cr",
       "pubTime": "12-02 08:36",
       "listed": "12-02",
-      "votes": 146,
+      "votes": 151,
       "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1481287807",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "luka0x12/Lyra（★ 1,625）",
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "author": "luka0x12",
-      "pubTime": "12-02 20:52",
-      "listed": "12-02",
-      "votes": 65,
-      "url": "https://github.com/luka0x12/Lyra",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1479234983",
+      "id": "gh-1484590534",
       "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,252）",
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "author": "paipiange",
-      "pubTime": "12-01 11:45",
-      "listed": "12-01",
-      "votes": 50,
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "title": "gamingwithhomie/larp（★ 2,188）",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "author": "gamingwithhomie",
+      "pubTime": "12-05 11:09",
+      "listed": "12-05",
+      "votes": 88,
+      "url": "https://github.com/gamingwithhomie/larp",
       "source": "GitHub API"
     },
     {
@@ -2188,18 +2171,69 @@
         "Agent",
         "效率工具"
       ],
-      "title": "openai/mcpfs（★ 1,204）",
+      "title": "openai/mcpfs（★ 1,714）",
       "desc": "MCP Filesystem Tools",
       "author": "openai",
       "pubTime": "12-01 22:52",
       "listed": "12-01",
-      "votes": 48,
+      "votes": 69,
       "url": "https://github.com/openai/mcpfs",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1478103803",
+      "id": "gh-1481287807",
       "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "luka0x12/Lyra（★ 1,643）",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "author": "luka0x12",
+      "pubTime": "12-02 20:52",
+      "listed": "12-02",
+      "votes": 66,
+      "url": "https://github.com/luka0x12/Lyra",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1479234983",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,261）",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "author": "paipiange",
+      "pubTime": "12-01 11:45",
+      "listed": "12-01",
+      "votes": 50,
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1477246405",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "EchoStretch/kstuff-ng（★ 1,170）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "EchoStretch",
+      "pubTime": "11-30 01:52",
+      "listed": "11-30",
+      "votes": 47,
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1478103803",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
@@ -2212,40 +2246,6 @@
       "listed": "11-30",
       "votes": 46,
       "url": "https://github.com/Wangdev0/ebti",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1477246405",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "EchoStretch/kstuff-ng（★ 1,155）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "EchoStretch",
-      "pubTime": "11-30 01:52",
-      "listed": "11-30",
-      "votes": 46,
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1477787589",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "Futureppo/fuck_baidunetdisk（★ 1,095）",
-      "desc": "去你妈的限速，百度网盘不限速下载！",
-      "author": "Futureppo",
-      "pubTime": "11-30 11:52",
-      "listed": "11-30",
-      "votes": 44,
-      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
       "source": "GitHub API"
     },
     {
@@ -2437,49 +2437,49 @@
     {
       "rank": 1,
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "burst": "爆发 ×4.8",
-      "accountsCount": 264,
-      "views24h": "140万",
-      "postsCount": 370,
+      "burst": "爆发 ×13.6",
+      "accountsCount": 651,
+      "views24h": "398万",
+      "postsCount": 911,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（311 分 · 264 条讨论）。点击查看原讨论链接：https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "来自 Hacker News 实时热榜（884 分 · 651 条讨论）。点击查看原讨论链接：https://www.anthropic.com/news/joint-statement-cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "burst": "爆发 ×6.1",
-      "accountsCount": 185,
-      "views24h": "178万",
-      "postsCount": 259,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（396 分 · 185 条讨论）。点击查看原讨论链接：https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "title": "The bitter lesson for agent memory",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 17,
+      "views24h": "33万",
+      "postsCount": 24,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（74 分 · 17 条讨论）。点击查看原讨论链接：https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "burst": "爆发 ×2.2",
-      "accountsCount": 50,
-      "views24h": "64万",
-      "postsCount": 70,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（143 分 · 50 条讨论）。点击查看原讨论链接：https://mistral.ai/products/vibe/",
-      "url": "https://mistral.ai/products/vibe/",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "burst": "爆发 ×2.8",
+      "accountsCount": 33,
+      "views24h": "82万",
+      "postsCount": 46,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（183 分 · 33 条讨论）。点击查看原讨论链接：https://www.openbridge.no",
+      "url": "https://www.openbridge.no",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "burst": "爆发 ×10",
-      "accountsCount": 296,
-      "views24h": "293万",
-      "postsCount": 414,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（652 分 · 296 条讨论）。点击查看原讨论链接：https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 1,
+      "views24h": "12万",
+      "postsCount": 5,
+      "cat": "财经",
+      "summary": "来自 Hacker News 实时热榜（15 分 · 1 条讨论）。点击查看原讨论链接：https://github.com/ActionRetro/nugget-linux",
+      "url": "https://github.com/ActionRetro/nugget-linux",
       "source": "Hacker News API"
     },
     {
