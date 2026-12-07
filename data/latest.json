@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-07 03:10",
+    "updatedAt": "12-07 09:49",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/forma（★ 11,012）",
+      "title": "wrong-nebula/forma（★ 11,304）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 440,
+      "votes": 452,
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub API"
     },
@@ -2136,13 +2136,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "gamingwithhomie/larp（★ 5,049）",
+      "title": "larpcity/larp（★ 5,975）",
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "author": "gamingwithhomie",
+      "author": "larpcity",
       "pubTime": "12-05 11:09",
       "listed": "12-05",
-      "votes": 202,
-      "url": "https://github.com/gamingwithhomie/larp",
+      "votes": 239,
+      "url": "https://github.com/larpcity/larp",
       "source": "GitHub API"
     },
     {
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "mxhm11cr/WSM（★ 4,304）",
+      "title": "mxhm11cr/WSM（★ 4,491）",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "author": "mxhm11cr",
       "pubTime": "12-02 08:36",
       "listed": "12-02",
-      "votes": 172,
+      "votes": 180,
       "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
@@ -2171,12 +2171,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "openai/mcpfs（★ 2,438）",
+      "title": "openai/mcpfs（★ 2,580）",
       "desc": "MCP Filesystem Tools",
       "author": "openai",
       "pubTime": "12-01 22:52",
       "listed": "12-01",
-      "votes": 98,
+      "votes": 103,
       "url": "https://github.com/openai/mcpfs",
       "source": "GitHub API"
     },
@@ -2188,12 +2188,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "luka0x12/Lyra（★ 1,704）",
+      "title": "luka0x12/Lyra（★ 1,723）",
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "author": "luka0x12",
       "pubTime": "12-02 20:52",
       "listed": "12-02",
-      "votes": 68,
+      "votes": 69,
       "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
@@ -2206,30 +2206,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "okimesem1983/blender-ai-mcp-addon（★ 1,577）",
+      "title": "okimesem1983/blender-ai-mcp-addon（★ 1,576）",
       "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
       "author": "okimesem1983",
       "pubTime": "12-04 15:18",
       "listed": "12-04",
       "votes": 63,
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1477558518",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent"
-      ],
-      "title": "ibelick/skills（★ 1,530）",
-      "desc": "Making things with agents.",
-      "author": "ibelick",
-      "pubTime": "11-30 08:15",
-      "listed": "11-30",
-      "votes": 61,
-      "url": "https://github.com/ibelick/skills",
       "source": "GitHub API"
     },
     {
@@ -2240,13 +2223,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,286）",
+      "title": "paipiange/uncensored-nsfw-ai-zh（★ 1,292）",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "author": "paipiange",
       "pubTime": "12-01 11:45",
       "listed": "12-01",
-      "votes": 51,
+      "votes": 52,
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1479797392",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "seeARMS/keystone（★ 1,203）",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "author": "seeARMS",
+      "pubTime": "12-01 19:40",
+      "listed": "12-01",
+      "votes": 48,
+      "url": "https://github.com/seeARMS/keystone",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-      "burst": "爆发 ×8.1",
-      "accountsCount": 175,
-      "views24h": "238万",
-      "postsCount": 245,
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "burst": "爆发 ×12",
+      "accountsCount": 290,
+      "views24h": "351万",
+      "postsCount": 406,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（528 分 · 175 条讨论）。点击查看原讨论链接：https://hy.tencent.ai/research/hymath?langVersion=en",
+      "summary": "来自 Hacker News 实时热榜（779 分 · 290 条讨论）。点击查看原讨论链接：https://hy.tencent.ai/research/hymath?langVersion=en",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "burst": "爆发 ×2.9",
-      "accountsCount": 27,
-      "views24h": "86万",
-      "postsCount": 38,
-      "cat": "财经",
-      "summary": "来自 Hacker News 实时热榜（191 分 · 27 条讨论）。点击查看原讨论链接：https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 20,
+      "views24h": "41万",
+      "postsCount": 28,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（91 分 · 20 条讨论）。点击查看原讨论链接：https://github.com/matu6968/open-mt7601u-fw",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "How fast can you break an elliptic curve?",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 16,
-      "views24h": "32万",
-      "postsCount": 22,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（72 分 · 16 条讨论）。点击查看原讨论链接：https://ecdlp.live/",
-      "url": "https://ecdlp.live/",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "burst": "爆发 ×6.6",
+      "accountsCount": 69,
+      "views24h": "193万",
+      "postsCount": 97,
+      "cat": "财经",
+      "summary": "来自 Hacker News 实时热榜（429 分 · 69 条讨论）。点击查看原讨论链接：https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "I Randomly Started Caring About Coconut Water",
+      "title": "Show HN: German Enigma Machine Walkthrough",
       "burst": "爆发 ×1.5",
-      "accountsCount": 47,
-      "views24h": "37万",
-      "postsCount": 66,
+      "accountsCount": 7,
+      "views24h": "33万",
+      "postsCount": 10,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（82 分 · 47 条讨论）。点击查看原讨论链接：https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "summary": "来自 Hacker News 实时热榜（73 分 · 7 条讨论）。点击查看原讨论链接：https://raemond.com/enigma/",
+      "url": "https://raemond.com/enigma/",
       "source": "Hacker News API"
     },
     {
