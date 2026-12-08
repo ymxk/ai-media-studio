@@ -3,7 +3,7 @@
     "date": "2026-12-08",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-08 09:48",
+    "updatedAt": "12-08 21:03",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "wrong-nebula/sculta（★ 12,786）",
+      "title": "wrong-nebula/sculta（★ 13,465）",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "author": "wrong-nebula",
       "pubTime": "12-02 18:09",
       "listed": "12-02",
-      "votes": 511,
+      "votes": 539,
       "url": "https://github.com/wrong-nebula/sculta",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "larpcity/larp（★ 9,422）",
+      "title": "larpcity/larp（★ 10,747）",
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "author": "larpcity",
       "pubTime": "12-05 11:09",
       "listed": "12-05",
-      "votes": 377,
+      "votes": 430,
       "url": "https://github.com/larpcity/larp",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "mxhm11cr/WSM（★ 5,112）",
+      "title": "mxhm11cr/WSM（★ 5,504）",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "author": "mxhm11cr",
       "pubTime": "12-02 08:36",
       "listed": "12-02",
-      "votes": 204,
+      "votes": 220,
       "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
@@ -2171,30 +2171,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "HKUDS/Game-Anything（★ 2,462）",
+      "title": "HKUDS/Game-Anything（★ 3,245）",
       "desc": "Game-Anything: Play Games. Learn Anything",
       "author": "HKUDS",
       "pubTime": "12-06 05:12",
       "listed": "12-06",
-      "votes": 98,
+      "votes": 130,
       "url": "https://github.com/HKUDS/Game-Anything",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1481287807",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "luka0x12/Lyra（★ 1,820）",
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "author": "luka0x12",
-      "pubTime": "12-02 20:52",
-      "listed": "12-02",
-      "votes": 73,
-      "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
     {
@@ -2205,13 +2188,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "MiniMax-AI/MFlashKV（★ 1,595）",
+      "title": "MiniMax-AI/MFlashKV（★ 2,155）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "MiniMax-AI",
       "pubTime": "12-05 06:13",
       "listed": "12-05",
-      "votes": 64,
+      "votes": 86,
       "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1481287807",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "luka0x12/Lyra（★ 1,855）",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "author": "luka0x12",
+      "pubTime": "12-02 20:52",
+      "listed": "12-02",
+      "votes": 74,
+      "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub API"
     },
     {
@@ -2222,12 +2222,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "xikhar/pixelcore（★ 1,493）",
+      "title": "xikhar/pixelcore（★ 1,771）",
       "desc": "An Agent Skill for making pixel art games and animations",
       "author": "xikhar",
       "pubTime": "12-04 00:52",
       "listed": "12-04",
-      "votes": 60,
+      "votes": 71,
       "url": "https://github.com/xikhar/pixelcore",
       "source": "GitHub API"
     },
@@ -2239,12 +2239,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "google-deepmind/formal-papers（★ 1,284）",
+      "title": "google-deepmind/formal-papers（★ 1,364）",
       "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
       "author": "google-deepmind",
       "pubTime": "12-04 17:14",
       "listed": "12-04",
-      "votes": 51,
+      "votes": 55,
       "url": "https://github.com/google-deepmind/formal-papers",
       "source": "GitHub API"
     },
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "burst": "爆发 ×5.9",
-      "accountsCount": 83,
-      "views24h": "171万",
-      "postsCount": 116,
+      "title": "HashiCorp Has Been Breached",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 1,
+      "views24h": "12万",
+      "postsCount": 5,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（381 分 · 83 条讨论）。点击查看原讨论链接：https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": "来自 Hacker News 实时热榜（25 分 · 1 条讨论）。点击查看原讨论链接：https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Thank You HN: Six Years of Mathematics",
-      "burst": "爆发 ×10",
-      "accountsCount": 78,
-      "views24h": "293万",
-      "postsCount": 109,
+      "title": "Ten years ago I asked HN for help",
+      "burst": "爆发 ×9.6",
+      "accountsCount": 96,
+      "views24h": "282万",
+      "postsCount": 134,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（651 分 · 78 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50798828",
-      "url": "https://news.ycombinator.com/item?id=50798828",
+      "summary": "来自 Hacker News 实时热榜（626 分 · 96 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50805617",
+      "url": "https://news.ycombinator.com/item?id=50805617",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "burst": "爆发 ×2.3",
-      "accountsCount": 34,
-      "views24h": "68万",
-      "postsCount": 48,
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 7,
+      "views24h": "12万",
+      "postsCount": 10,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（151 分 · 34 条讨论）。点击查看原讨论链接：https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "summary": "来自 Hacker News 实时热榜（23 分 · 7 条讨论）。点击查看原讨论链接：https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "burst": "爆发 ×3.8",
-      "accountsCount": 84,
-      "views24h": "111万",
-      "postsCount": 118,
+      "title": "Thank You HN: Six Years of Mathematics",
+      "burst": "爆发 ×17.3",
+      "accountsCount": 130,
+      "views24h": "505万",
+      "postsCount": 182,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（246 分 · 84 条讨论）。点击查看原讨论链接：https://cohere.com/blog/transcribe-2",
-      "url": "https://cohere.com/blog/transcribe-2",
+      "summary": "来自 Hacker News 实时热榜（1122 分 · 130 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50798828",
+      "url": "https://news.ycombinator.com/item?id=50798828",
       "source": "Hacker News API"
     },
     {
