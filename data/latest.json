@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-08 21:03",
+    "updatedAt": "12-09 08:01",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,24 +2111,6 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1481116531",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "AI 模型"
-      ],
-      "title": "wrong-nebula/sculta（★ 13,465）",
-      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "author": "wrong-nebula",
-      "pubTime": "12-02 18:09",
-      "listed": "12-02",
-      "votes": 539,
-      "url": "https://github.com/wrong-nebula/sculta",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1484590534",
       "group": "今天",
       "type": "开源",
@@ -2136,30 +2118,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "larpcity/larp（★ 10,747）",
+      "title": "larpcity/larp（★ 11,973）",
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "author": "larpcity",
       "pubTime": "12-05 11:09",
       "listed": "12-05",
-      "votes": 430,
+      "votes": 479,
       "url": "https://github.com/larpcity/larp",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1480450111",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "mxhm11cr/WSM（★ 5,504）",
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "author": "mxhm11cr",
-      "pubTime": "12-02 08:36",
-      "listed": "12-02",
-      "votes": 220,
-      "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub API"
     },
     {
@@ -2171,12 +2136,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "HKUDS/Game-Anything（★ 3,245）",
+      "title": "HKUDS/Game-Anything（★ 3,553）",
       "desc": "Game-Anything: Play Games. Learn Anything",
       "author": "HKUDS",
       "pubTime": "12-06 05:12",
       "listed": "12-06",
-      "votes": 130,
+      "votes": 142,
       "url": "https://github.com/HKUDS/Game-Anything",
       "source": "GitHub API"
     },
@@ -2188,64 +2153,98 @@
       "topics": [
         "开源工具"
       ],
-      "title": "MiniMax-AI/MFlashKV（★ 2,155）",
+      "title": "MiniMax-AI/MFlashKV（★ 2,358）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "MiniMax-AI",
       "pubTime": "12-05 06:13",
       "listed": "12-05",
-      "votes": 86,
+      "votes": 94,
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1481287807",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "luka0x12/Lyra（★ 1,855）",
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "author": "luka0x12",
-      "pubTime": "12-02 20:52",
-      "listed": "12-02",
-      "votes": 74,
-      "url": "https://github.com/luka0x12/Lyra",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1482853152",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent"
       ],
-      "title": "xikhar/pixelcore（★ 1,771）",
+      "title": "xikhar/pixelcore（★ 1,939）",
       "desc": "An Agent Skill for making pixel art games and animations",
       "author": "xikhar",
       "pubTime": "12-04 00:52",
       "listed": "12-04",
-      "votes": 71,
+      "votes": 78,
       "url": "https://github.com/xikhar/pixelcore",
       "source": "GitHub API"
     },
     {
       "id": "gh-1483794163",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "google-deepmind/formal-papers（★ 1,402）",
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "author": "google-deepmind",
+      "pubTime": "12-04 17:14",
+      "listed": "12-04",
+      "votes": 56,
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1485318130",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "atomsprout/vphone-windows（★ 1,284）",
+      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "author": "atomsprout",
+      "pubTime": "12-06 02:37",
+      "listed": "12-06",
+      "votes": 51,
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1484743156",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "google-deepmind/formal-papers（★ 1,364）",
-      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "author": "google-deepmind",
-      "pubTime": "12-04 17:14",
-      "listed": "12-04",
-      "votes": 55,
-      "url": "https://github.com/google-deepmind/formal-papers",
+      "title": "Covex-Code/covex-neuron（★ 1,259）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "Covex-Code",
+      "pubTime": "12-05 14:06",
+      "listed": "12-05",
+      "votes": 50,
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1486665636",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent"
+      ],
+      "title": "sai2fast/zword（★ 1,254）",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "author": "sai2fast",
+      "pubTime": "12-07 06:58",
+      "listed": "12-07",
+      "votes": 50,
+      "url": "https://github.com/sai2fast/zword",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "HashiCorp Has Been Breached",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 1,
-      "views24h": "12万",
-      "postsCount": 5,
+      "title": "After the Lead Detonation in Iowa",
+      "burst": "爆发 ×3.5",
+      "accountsCount": 123,
+      "views24h": "104万",
+      "postsCount": 172,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（25 分 · 1 条讨论）。点击查看原讨论链接：https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "summary": "来自 Hacker News 实时热榜（230 分 · 123 条讨论）。点击查看原讨论链接：https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Ten years ago I asked HN for help",
-      "burst": "爆发 ×9.6",
-      "accountsCount": 96,
-      "views24h": "282万",
-      "postsCount": 134,
+      "title": "Nano Banana 3",
+      "burst": "爆发 ×11.9",
+      "accountsCount": 385,
+      "views24h": "348万",
+      "postsCount": 539,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（626 分 · 96 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50805617",
-      "url": "https://news.ycombinator.com/item?id=50805617",
+      "summary": "来自 Hacker News 实时热榜（773 分 · 385 条讨论）。点击查看原讨论链接：https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 7,
-      "views24h": "12万",
-      "postsCount": 10,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（23 分 · 7 条讨论）。点击查看原讨论链接：https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "burst": "爆发 ×2.1",
+      "accountsCount": 42,
+      "views24h": "61万",
+      "postsCount": 59,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（136 分 · 42 条讨论）。点击查看原讨论链接：https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Thank You HN: Six Years of Mathematics",
-      "burst": "爆发 ×17.3",
-      "accountsCount": 130,
-      "views24h": "505万",
-      "postsCount": 182,
+      "title": "Vega",
+      "burst": "爆发 ×3.8",
+      "accountsCount": 55,
+      "views24h": "110万",
+      "postsCount": 77,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1122 分 · 130 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50798828",
-      "url": "https://news.ycombinator.com/item?id=50798828",
+      "summary": "来自 Hacker News 实时热榜（245 分 · 55 条讨论）。点击查看原讨论链接：https://www.nianticspatial.com/blog/vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
       "source": "Hacker News API"
     },
     {
