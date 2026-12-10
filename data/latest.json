@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-09 19:03",
+    "updatedAt": "12-10 09:26",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "larpcity/larp（★ 13,077）",
+      "title": "larpcity/larp（★ 14,208）",
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "author": "larpcity",
       "pubTime": "12-05 11:09",
       "listed": "12-05",
-      "votes": 523,
+      "votes": 568,
       "url": "https://github.com/larpcity/larp",
       "source": "GitHub API"
     },
@@ -2136,30 +2136,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "HKUDS/Game-Anything（★ 3,880）",
+      "title": "HKUDS/Game-Anything（★ 4,748）",
       "desc": "Game-Anything: Play Games. Learn Anything",
       "author": "HKUDS",
       "pubTime": "12-06 05:12",
       "listed": "12-06",
-      "votes": 155,
+      "votes": 190,
       "url": "https://github.com/HKUDS/Game-Anything",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1484365786",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "MiniMax-AI/MFlashKV（★ 2,518）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "MiniMax-AI",
-      "pubTime": "12-05 06:13",
-      "listed": "12-05",
-      "votes": 101,
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
       "source": "GitHub API"
     },
     {
@@ -2170,13 +2153,47 @@
       "topics": [
         "Agent"
       ],
-      "title": "RitOnchain/awesome-claude-trading（★ 2,260）",
+      "title": "RitOnchain/awesome-claude-trading（★ 3,690）",
       "desc": "Curated list of awesome Claude trading resources.",
       "author": "RitOnchain",
       "pubTime": "12-08 10:52",
       "listed": "12-08",
-      "votes": 90,
+      "votes": 148,
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1484365786",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "MiniMax-AI/MFlashKV（★ 2,657）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "MiniMax-AI",
+      "pubTime": "12-05 06:13",
+      "listed": "12-05",
+      "votes": 106,
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1484743156",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "Covex-Code/covex-neuron（★ 2,394）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "Covex-Code",
+      "pubTime": "12-05 14:06",
+      "listed": "12-05",
+      "votes": 96,
+      "url": "https://github.com/Covex-Code/covex-neuron",
       "source": "GitHub API"
     },
     {
@@ -2187,64 +2204,48 @@
       "topics": [
         "Agent"
       ],
-      "title": "xikhar/pixelcore（★ 2,130）",
+      "title": "xikhar/pixelcore（★ 2,263）",
       "desc": "An Agent Skill for making pixel art games and animations",
       "author": "xikhar",
       "pubTime": "12-04 00:52",
       "listed": "12-04",
-      "votes": 85,
+      "votes": 91,
       "url": "https://github.com/xikhar/pixelcore",
       "source": "GitHub API"
     },
     {
       "id": "gh-1486665636",
-      "group": "今天",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent"
       ],
-      "title": "sai2fast/zword（★ 1,617）",
+      "title": "sai2fast/zword（★ 1,831）",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "author": "sai2fast",
       "pubTime": "12-07 06:58",
       "listed": "12-07",
-      "votes": 65,
+      "votes": 73,
       "url": "https://github.com/sai2fast/zword",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1485318130",
+      "id": "gh-1485631459",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "开源工具"
+        "Agent",
+        "效率工具"
       ],
-      "title": "atomsprout/vphone-windows（★ 1,431）",
-      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "author": "atomsprout",
-      "pubTime": "12-06 02:37",
+      "title": "QwinkleTee/fastsh（★ 1,611）",
+      "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "author": "QwinkleTee",
+      "pubTime": "12-06 10:15",
       "listed": "12-06",
-      "votes": 57,
-      "url": "https://github.com/atomsprout/vphone-windows",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1483794163",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "google-deepmind/formal-papers（★ 1,430）",
-      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "author": "google-deepmind",
-      "pubTime": "12-04 17:14",
-      "listed": "12-04",
-      "votes": 57,
-      "url": "https://github.com/google-deepmind/formal-papers",
+      "votes": 64,
+      "url": "https://github.com/QwinkleTee/fastsh",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "burst": "爆发 ×5.6",
-      "accountsCount": 113,
-      "views24h": "162万",
-      "postsCount": 158,
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "burst": "爆发 ×11",
+      "accountsCount": 250,
+      "views24h": "321万",
+      "postsCount": 350,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（361 分 · 113 条讨论）。点击查看原讨论链接：https://github.com/google/anneal",
-      "url": "https://github.com/google/anneal",
+      "summary": "来自 Hacker News 实时热榜（713 分 · 250 条讨论）。点击查看原讨论链接：https://soghoian.net/blog/internet-needs-new-locks/",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "burst": "爆发 ×2.2",
-      "accountsCount": 70,
-      "views24h": "64万",
-      "postsCount": 98,
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "burst": "爆发 ×3.1",
+      "accountsCount": 118,
+      "views24h": "90万",
+      "postsCount": 165,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（143 分 · 70 条讨论）。点击查看原讨论链接：https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "summary": "来自 Hacker News 实时热榜（200 分 · 118 条讨论）。点击查看原讨论链接：https://olo-desktop.com/",
+      "url": "https://olo-desktop.com/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Nano Banana 3",
-      "burst": "爆发 ×16.8",
-      "accountsCount": 513,
-      "views24h": "491万",
-      "postsCount": 718,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1090 分 · 513 条讨论）。点击查看原讨论链接：https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 9,
+      "views24h": "18万",
+      "postsCount": 13,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（40 分 · 9 条讨论）。点击查看原讨论链接：https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "The 10 Levels of Shader Math",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 11,
-      "views24h": "38万",
-      "postsCount": 15,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（84 分 · 11 条讨论）。点击查看原讨论链接：https://fragcoord.xyz/t/tf1bv2g5",
-      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "burst": "爆发 ×5",
+      "accountsCount": 175,
+      "views24h": "148万",
+      "postsCount": 245,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（328 分 · 175 条讨论）。点击查看原讨论链接：https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "source": "Hacker News API"
     },
     {
