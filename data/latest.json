@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-11 00:44",
+    "updatedAt": "12-11 16:27",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,13 +2118,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "larpcity/larp（★ 15,380）",
-      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "title": "larpcity/larp（★ 15,771）",
+      "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
       "author": "larpcity",
       "pubTime": "12-05 11:09",
       "listed": "12-05",
-      "votes": 615,
+      "votes": 631,
       "url": "https://github.com/larpcity/larp",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1489890511",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "tiann/iDroid（★ 6,013）",
+      "desc": "Open an app. You're in iOS.",
+      "author": "tiann",
+      "pubTime": "12-09 12:52",
+      "listed": "12-09",
+      "votes": 241,
+      "url": "https://github.com/tiann/iDroid",
       "source": "GitHub API"
     },
     {
@@ -2136,30 +2153,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "HKUDS/Game-Anything（★ 5,672）",
+      "title": "HKUDS/Game-Anything（★ 5,985）",
       "desc": "Game-Anything: Play Games. Learn Anything",
       "author": "HKUDS",
       "pubTime": "12-06 05:12",
       "listed": "12-06",
-      "votes": 227,
+      "votes": 239,
       "url": "https://github.com/HKUDS/Game-Anything",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1489890511",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "tiann/iDroid（★ 4,157）",
-      "desc": "Open an app. You're in iOS.",
-      "author": "tiann",
-      "pubTime": "12-09 12:52",
-      "listed": "12-09",
-      "votes": 166,
-      "url": "https://github.com/tiann/iDroid",
       "source": "GitHub API"
     },
     {
@@ -2170,13 +2170,30 @@
       "topics": [
         "Agent"
       ],
-      "title": "RitOnchain/awesome-claude-trading（★ 4,155）",
+      "title": "RitOnchain/awesome-claude-trading（★ 4,256）",
       "desc": "Curated list of awesome Claude trading resources.",
       "author": "RitOnchain",
       "pubTime": "12-08 10:52",
       "listed": "12-08",
-      "votes": 166,
+      "votes": 170,
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1490501084",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "51bodila/quant-trading-math（★ 3,101）",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "author": "51bodila",
+      "pubTime": "12-09 22:03",
+      "listed": "12-09",
+      "votes": 124,
+      "url": "https://github.com/51bodila/quant-trading-math",
       "source": "GitHub API"
     },
     {
@@ -2185,66 +2202,50 @@
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "开源工具"
+        "AI 模型"
       ],
-      "title": "Covex-Code/covex-neuron（★ 2,864）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "title": "Covex-Code/covex-neuron（★ 3,005）",
+      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
       "author": "Covex-Code",
       "pubTime": "12-05 14:06",
       "listed": "12-05",
-      "votes": 115,
+      "votes": 120,
       "url": "https://github.com/Covex-Code/covex-neuron",
       "source": "GitHub API"
     },
     {
       "id": "gh-1484365786",
-      "group": "今天",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "MiniMax-AI/MFlashKV（★ 2,825）",
+      "title": "MiniMax-AI/MFlashKV（★ 2,931）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "MiniMax-AI",
       "pubTime": "12-05 06:13",
       "listed": "12-05",
-      "votes": 113,
+      "votes": 117,
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1490501084",
+      "id": "gh-1491559010",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "开源工具"
+        "AI 模型",
+        "效率工具"
       ],
-      "title": "51bodila/quant-trading-math（★ 2,468）",
-      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "title": "51bodila/all-uncensored-ai（★ 2,610）",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "author": "51bodila",
-      "pubTime": "12-09 22:03",
-      "listed": "12-09",
-      "votes": 99,
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1482853152",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent"
-      ],
-      "title": "xikhar/pixelcore（★ 2,377）",
-      "desc": "An Agent Skill for making pixel art games and animations",
-      "author": "xikhar",
-      "pubTime": "12-04 00:52",
-      "listed": "12-04",
-      "votes": 95,
-      "url": "https://github.com/xikhar/pixelcore",
+      "pubTime": "12-10 16:25",
+      "listed": "12-10",
+      "votes": 104,
+      "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "burst": "爆发 ×29.9",
-      "accountsCount": 417,
-      "views24h": "876万",
-      "postsCount": 584,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1946 分 · 417 条讨论）。点击查看原讨论链接：https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "title": "Is your son an open source AI hacker?",
+      "burst": "爆发 ×4.7",
+      "accountsCount": 55,
+      "views24h": "137万",
+      "postsCount": 77,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（304 分 · 55 条讨论）。点击查看原讨论链接：https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "burst": "爆发 ×8.6",
-      "accountsCount": 256,
-      "views24h": "250万",
-      "postsCount": 358,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（556 分 · 256 条讨论）。点击查看原讨论链接：https://maccus.fr/en/theta-danish-social-network/",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 18,
+      "views24h": "30万",
+      "postsCount": 25,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（66 分 · 18 条讨论）。点击查看原讨论链接：https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Qwen-SVG",
-      "burst": "爆发 ×5",
-      "accountsCount": 53,
-      "views24h": "148万",
-      "postsCount": 74,
+      "title": "GitLab pushes a prompt injection to every instance",
+      "burst": "爆发 ×9.1",
+      "accountsCount": 322,
+      "views24h": "266万",
+      "postsCount": 451,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（328 分 · 53 条讨论）。点击查看原讨论链接：https://github.com/QwenLM/Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "summary": "来自 Hacker News 实时热榜（592 分 · 322 条讨论）。点击查看原讨论链接：https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "burst": "爆发 ×2",
-      "accountsCount": 12,
-      "views24h": "57万",
-      "postsCount": 17,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（127 分 · 12 条讨论）。点击查看原讨论链接：https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "title": "Pretraining data can play a large role in misalignment",
+      "burst": "爆发 ×2.4",
+      "accountsCount": 110,
+      "views24h": "69万",
+      "postsCount": 154,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（153 分 · 110 条讨论）。点击查看原讨论链接：https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "source": "Hacker News API"
     },
     {
