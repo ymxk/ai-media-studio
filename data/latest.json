@@ -3,7 +3,7 @@
     "date": "2026-12-12",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-12 10:22",
+    "updatedAt": "12-13 01:57",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "tiann/iDroid（★ 8,221）",
+      "title": "tiann/iDroid（★ 9,781）",
       "desc": "Open an app. You're in iOS.",
       "author": "tiann",
       "pubTime": "12-09 12:52",
       "listed": "12-09",
-      "votes": 329,
+      "votes": 391,
       "url": "https://github.com/tiann/iDroid",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "HKUDS/Game-Anything（★ 6,235）",
+      "title": "HKUDS/Game-Anything（★ 6,443）",
       "desc": "Game-Anything: Play Games. Learn Anything",
       "author": "HKUDS",
       "pubTime": "12-06 05:12",
       "listed": "12-06",
-      "votes": 249,
+      "votes": 258,
       "url": "https://github.com/HKUDS/Game-Anything",
       "source": "GitHub API"
     },
@@ -2154,30 +2154,13 @@
         "AI 模型",
         "效率工具"
       ],
-      "title": "51bodila/all-uncensored-ai（★ 5,047）",
+      "title": "51bodila/all-uncensored-ai（★ 5,620）",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "author": "51bodila",
       "pubTime": "12-10 16:25",
       "listed": "12-10",
-      "votes": 202,
+      "votes": 225,
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1488329923",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent"
-      ],
-      "title": "RitOnchain/awesome-claude-trading（★ 4,357）",
-      "desc": "Curated list of awesome Claude trading resources.",
-      "author": "RitOnchain",
-      "pubTime": "12-08 10:52",
-      "listed": "12-08",
-      "votes": 174,
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "source": "GitHub API"
     },
     {
@@ -2188,13 +2171,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "skuza-oss/vodka（★ 3,631）",
+      "title": "skuza-oss/vodka（★ 5,170）",
       "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "author": "skuza-oss",
       "pubTime": "12-06 21:12",
       "listed": "12-06",
-      "votes": 145,
+      "votes": 207,
       "url": "https://github.com/skuza-oss/vodka",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1488329923",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent"
+      ],
+      "title": "RitOnchain/awesome-claude-trading（★ 4,410）",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "author": "RitOnchain",
+      "pubTime": "12-08 10:52",
+      "listed": "12-08",
+      "votes": 176,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "source": "GitHub API"
     },
     {
@@ -2205,12 +2205,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "51bodila/quant-trading-math（★ 3,466）",
+      "title": "51bodila/quant-trading-math（★ 3,637）",
       "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "author": "51bodila",
       "pubTime": "12-09 22:03",
       "listed": "12-09",
-      "votes": 139,
+      "votes": 145,
       "url": "https://github.com/51bodila/quant-trading-math",
       "source": "GitHub API"
     },
@@ -2223,12 +2223,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "Misakago/langcore-live2d-studio（★ 2,654）",
+      "title": "Misakago/langcore-live2d-studio（★ 2,860）",
       "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "author": "Misakago",
       "pubTime": "12-09 12:17",
       "listed": "12-09",
-      "votes": 106,
+      "votes": 114,
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "source": "GitHub API"
     },
@@ -2240,12 +2240,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "QwenLM/Qwen-SVG（★ 2,633）",
+      "title": "QwenLM/Qwen-SVG（★ 2,858）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "QwenLM",
       "pubTime": "12-08 14:10",
       "listed": "12-08",
-      "votes": 105,
+      "votes": 114,
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "GitHub API"
     },
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "GPT-6.3 Astra",
-      "burst": "爆发 ×17.5",
-      "accountsCount": 652,
-      "views24h": "512万",
-      "postsCount": 913,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（1137 分 · 652 条讨论）。点击查看原讨论链接：https://openai.com/index/introducing-gpt-6-3-astra/",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "burst": "爆发 ×5.7",
+      "accountsCount": 184,
+      "views24h": "166万",
+      "postsCount": 258,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（368 分 · 184 条讨论）。点击查看原讨论链接：https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Cosmopolitan v5.0",
-      "burst": "爆发 ×1.8",
-      "accountsCount": 29,
-      "views24h": "53万",
-      "postsCount": 41,
+      "title": "A critical Home Assistant bug",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 31,
+      "views24h": "14万",
+      "postsCount": 43,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（117 分 · 29 条讨论）。点击查看原讨论链接：https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "summary": "来自 Hacker News 实时热榜（31 分 · 31 条讨论）。点击查看原讨论链接：https://lwn.net/Articles/1113166/",
+      "url": "https://lwn.net/Articles/1113166/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Portable Markdown – A PDF Alternative",
-      "burst": "爆发 ×3.3",
-      "accountsCount": 111,
-      "views24h": "95万",
-      "postsCount": 155,
+      "title": "Southern Ocean nears ominous shell-dissolving threshold",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 37,
+      "views24h": "24万",
+      "postsCount": 52,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（212 分 · 111 条讨论）。点击查看原讨论链接：https://portablemarkdown.com",
-      "url": "https://portablemarkdown.com",
+      "summary": "来自 Hacker News 实时热榜（53 分 · 37 条讨论）。点击查看原讨论链接：https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Show HN: I built a retro game console for my kids",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "burst": "爆发 ×1.5",
-      "accountsCount": 23,
-      "views24h": "43万",
-      "postsCount": 32,
+      "accountsCount": 20,
+      "views24h": "12万",
+      "postsCount": 28,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（96 分 · 23 条讨论）。点击查看原讨论链接：https://simedw.com/2026/12/10/skiva-retro-console/",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "summary": "来自 Hacker News 实时热榜（21 分 · 20 条讨论）。点击查看原讨论链接：https://github.com/McFredward/TableTop-Beamer",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
       "source": "Hacker News API"
     },
     {
