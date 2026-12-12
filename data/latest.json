@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-11 16:27",
+    "updatedAt": "12-12 10:22",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,23 +2111,6 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1484590534",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "larpcity/larp（★ 15,771）",
-      "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-      "author": "larpcity",
-      "pubTime": "12-05 11:09",
-      "listed": "12-05",
-      "votes": 631,
-      "url": "https://github.com/larpcity/larp",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1489890511",
       "group": "今天",
       "type": "开源",
@@ -2135,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "tiann/iDroid（★ 6,013）",
+      "title": "tiann/iDroid（★ 8,221）",
       "desc": "Open an app. You're in iOS.",
       "author": "tiann",
       "pubTime": "12-09 12:52",
       "listed": "12-09",
-      "votes": 241,
+      "votes": 329,
       "url": "https://github.com/tiann/iDroid",
       "source": "GitHub API"
     },
@@ -2153,13 +2136,31 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "HKUDS/Game-Anything（★ 5,985）",
+      "title": "HKUDS/Game-Anything（★ 6,235）",
       "desc": "Game-Anything: Play Games. Learn Anything",
       "author": "HKUDS",
       "pubTime": "12-06 05:12",
       "listed": "12-06",
-      "votes": 239,
+      "votes": 249,
       "url": "https://github.com/HKUDS/Game-Anything",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1491559010",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型",
+        "效率工具"
+      ],
+      "title": "51bodila/all-uncensored-ai（★ 5,047）",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "author": "51bodila",
+      "pubTime": "12-10 16:25",
+      "listed": "12-10",
+      "votes": 202,
+      "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub API"
     },
     {
@@ -2170,13 +2171,30 @@
       "topics": [
         "Agent"
       ],
-      "title": "RitOnchain/awesome-claude-trading（★ 4,256）",
+      "title": "RitOnchain/awesome-claude-trading（★ 4,357）",
       "desc": "Curated list of awesome Claude trading resources.",
       "author": "RitOnchain",
       "pubTime": "12-08 10:52",
       "listed": "12-08",
-      "votes": 170,
+      "votes": 174,
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1486230957",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "skuza-oss/vodka（★ 3,631）",
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "author": "skuza-oss",
+      "pubTime": "12-06 21:12",
+      "listed": "12-06",
+      "votes": 145,
+      "url": "https://github.com/skuza-oss/vodka",
       "source": "GitHub API"
     },
     {
@@ -2187,65 +2205,48 @@
       "topics": [
         "开源工具"
       ],
-      "title": "51bodila/quant-trading-math（★ 3,101）",
+      "title": "51bodila/quant-trading-math（★ 3,466）",
       "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "author": "51bodila",
       "pubTime": "12-09 22:03",
       "listed": "12-09",
-      "votes": 124,
+      "votes": 139,
       "url": "https://github.com/51bodila/quant-trading-math",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1484743156",
-      "group": "今天",
+      "id": "gh-1489850156",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "AI 模型"
+      ],
+      "title": "Misakago/langcore-live2d-studio（★ 2,654）",
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "author": "Misakago",
+      "pubTime": "12-09 12:17",
+      "listed": "12-09",
+      "votes": 106,
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1488556006",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "AI 模型"
       ],
-      "title": "Covex-Code/covex-neuron（★ 3,005）",
-      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "author": "Covex-Code",
-      "pubTime": "12-05 14:06",
-      "listed": "12-05",
-      "votes": 120,
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1484365786",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "MiniMax-AI/MFlashKV（★ 2,931）",
+      "title": "QwenLM/Qwen-SVG（★ 2,633）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "MiniMax-AI",
-      "pubTime": "12-05 06:13",
-      "listed": "12-05",
-      "votes": 117,
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1491559010",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型",
-        "效率工具"
-      ],
-      "title": "51bodila/all-uncensored-ai（★ 2,610）",
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "author": "51bodila",
-      "pubTime": "12-10 16:25",
-      "listed": "12-10",
-      "votes": 104,
-      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "author": "QwenLM",
+      "pubTime": "12-08 14:10",
+      "listed": "12-08",
+      "votes": 105,
+      "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Is your son an open source AI hacker?",
-      "burst": "爆发 ×4.7",
-      "accountsCount": 55,
-      "views24h": "137万",
-      "postsCount": 77,
+      "title": "GPT-6.3 Astra",
+      "burst": "爆发 ×17.5",
+      "accountsCount": 652,
+      "views24h": "512万",
+      "postsCount": 913,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（304 分 · 55 条讨论）。点击查看原讨论链接：https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "来自 Hacker News 实时热榜（1137 分 · 652 条讨论）。点击查看原讨论链接：https://openai.com/index/introducing-gpt-6-3-astra/",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "How to Make Real Pixel Art Games with AI",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 18,
-      "views24h": "30万",
-      "postsCount": 25,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（66 分 · 18 条讨论）。点击查看原讨论链接：https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "title": "Cosmopolitan v5.0",
+      "burst": "爆发 ×1.8",
+      "accountsCount": 29,
+      "views24h": "53万",
+      "postsCount": 41,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（117 分 · 29 条讨论）。点击查看原讨论链接：https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "GitLab pushes a prompt injection to every instance",
-      "burst": "爆发 ×9.1",
-      "accountsCount": 322,
-      "views24h": "266万",
-      "postsCount": 451,
+      "title": "Portable Markdown – A PDF Alternative",
+      "burst": "爆发 ×3.3",
+      "accountsCount": 111,
+      "views24h": "95万",
+      "postsCount": 155,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（592 分 · 322 条讨论）。点击查看原讨论链接：https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "summary": "来自 Hacker News 实时热榜（212 分 · 111 条讨论）。点击查看原讨论链接：https://portablemarkdown.com",
+      "url": "https://portablemarkdown.com",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Pretraining data can play a large role in misalignment",
-      "burst": "爆发 ×2.4",
-      "accountsCount": 110,
-      "views24h": "69万",
-      "postsCount": 154,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（153 分 · 110 条讨论）。点击查看原讨论链接：https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "title": "Show HN: I built a retro game console for my kids",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 23,
+      "views24h": "43万",
+      "postsCount": 32,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（96 分 · 23 条讨论）。点击查看原讨论链接：https://simedw.com/2026/12/10/skiva-retro-console/",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "source": "Hacker News API"
     },
     {
