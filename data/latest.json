@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-13 01:57",
+    "updatedAt": "12-13 15:29",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,31 +2118,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "tiann/iDroid（★ 9,781）",
+      "title": "tiann/iDroid（★ 10,556）",
       "desc": "Open an app. You're in iOS.",
       "author": "tiann",
       "pubTime": "12-09 12:52",
       "listed": "12-09",
-      "votes": 391,
+      "votes": 422,
       "url": "https://github.com/tiann/iDroid",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1485412935",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "AI 模型"
-      ],
-      "title": "HKUDS/Game-Anything（★ 6,443）",
-      "desc": "Game-Anything: Play Games. Learn Anything",
-      "author": "HKUDS",
-      "pubTime": "12-06 05:12",
-      "listed": "12-06",
-      "votes": 258,
-      "url": "https://github.com/HKUDS/Game-Anything",
       "source": "GitHub API"
     },
     {
@@ -2154,30 +2136,13 @@
         "AI 模型",
         "效率工具"
       ],
-      "title": "51bodila/all-uncensored-ai（★ 5,620）",
+      "title": "51bodila/all-uncensored-ai（★ 5,942）",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "author": "51bodila",
       "pubTime": "12-10 16:25",
       "listed": "12-10",
-      "votes": 225,
+      "votes": 238,
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1486230957",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "skuza-oss/vodka（★ 5,170）",
-      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "author": "skuza-oss",
-      "pubTime": "12-06 21:12",
-      "listed": "12-06",
-      "votes": 207,
-      "url": "https://github.com/skuza-oss/vodka",
       "source": "GitHub API"
     },
     {
@@ -2188,12 +2153,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "RitOnchain/awesome-claude-trading（★ 4,410）",
+      "title": "RitOnchain/awesome-claude-trading（★ 4,470）",
       "desc": "Curated list of awesome Claude trading resources.",
       "author": "RitOnchain",
       "pubTime": "12-08 10:52",
       "listed": "12-08",
-      "votes": 176,
+      "votes": 179,
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "source": "GitHub API"
     },
@@ -2205,48 +2170,82 @@
       "topics": [
         "开源工具"
       ],
-      "title": "51bodila/quant-trading-math（★ 3,637）",
+      "title": "51bodila/quant-trading-math（★ 3,681）",
       "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "author": "51bodila",
       "pubTime": "12-09 22:03",
       "listed": "12-09",
-      "votes": 145,
+      "votes": 147,
       "url": "https://github.com/51bodila/quant-trading-math",
       "source": "GitHub API"
     },
     {
+      "id": "gh-1488556006",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "QwenLM/Qwen-SVG（★ 2,986）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "QwenLM",
+      "pubTime": "12-08 14:10",
+      "listed": "12-08",
+      "votes": 119,
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "source": "GitHub API"
+    },
+    {
       "id": "gh-1489850156",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent",
         "AI 模型"
       ],
-      "title": "Misakago/langcore-live2d-studio（★ 2,860）",
+      "title": "Misakago/langcore-live2d-studio（★ 2,981）",
       "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "author": "Misakago",
       "pubTime": "12-09 12:17",
       "listed": "12-09",
-      "votes": 114,
+      "votes": 119,
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1488556006",
+      "id": "gh-1488390077",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "AI 模型"
+        "效率工具"
       ],
-      "title": "QwenLM/Qwen-SVG（★ 2,858）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "QwenLM",
-      "pubTime": "12-08 14:10",
+      "title": "anshpay/simbox（★ 2,958）",
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "author": "anshpay",
+      "pubTime": "12-08 11:49",
       "listed": "12-08",
-      "votes": 114,
-      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "votes": 118,
+      "url": "https://github.com/anshpay/simbox",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1486665636",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent"
+      ],
+      "title": "sai2fast/zword（★ 2,711）",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "author": "sai2fast",
+      "pubTime": "12-07 06:58",
+      "listed": "12-07",
+      "votes": 108,
+      "url": "https://github.com/sai2fast/zword",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "burst": "爆发 ×5.7",
-      "accountsCount": 184,
-      "views24h": "166万",
-      "postsCount": 258,
+      "title": "Memory safe C and C++, checked at compile time",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 16,
+      "views24h": "26万",
+      "postsCount": 22,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（368 分 · 184 条讨论）。点击查看原讨论链接：https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "summary": "来自 Hacker News 实时热榜（58 分 · 16 条讨论）。点击查看原讨论链接：https://safe-c-project.github.io/",
+      "url": "https://safe-c-project.github.io/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "A critical Home Assistant bug",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 31,
-      "views24h": "14万",
-      "postsCount": 43,
+      "title": "I found re-used images in Alzheimer's papers",
+      "burst": "爆发 ×7.3",
+      "accountsCount": 219,
+      "views24h": "213万",
+      "postsCount": 307,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（31 分 · 31 条讨论）。点击查看原讨论链接：https://lwn.net/Articles/1113166/",
-      "url": "https://lwn.net/Articles/1113166/",
+      "summary": "来自 Hacker News 实时热榜（474 分 · 219 条讨论）。点击查看原讨论链接：https://science.caseyhandmer.com/alzheimers/",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Southern Ocean nears ominous shell-dissolving threshold",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 37,
-      "views24h": "24万",
-      "postsCount": 52,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（53 分 · 37 条讨论）。点击查看原讨论链接：https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "burst": "爆发 ×4.9",
+      "accountsCount": 171,
+      "views24h": "144万",
+      "postsCount": 239,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（320 分 · 171 条讨论）。点击查看原讨论链接：https://math.mit.edu/~drew/erh/",
+      "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
       "burst": "爆发 ×1.5",
-      "accountsCount": 20,
-      "views24h": "12万",
-      "postsCount": 28,
+      "accountsCount": 3,
+      "views24h": "22万",
+      "postsCount": 5,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（21 分 · 20 条讨论）。点击查看原讨论链接：https://github.com/McFredward/TableTop-Beamer",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "summary": "来自 Hacker News 实时热榜（49 分 · 3 条讨论）。点击查看原讨论链接：https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
       "source": "Hacker News API"
     },
     {
