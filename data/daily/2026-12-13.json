@@ -3,7 +3,7 @@
     "date": "2026-12-13",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-13 15:29",
+    "updatedAt": "12-14 07:42",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "tiann/iDroid（★ 10,556）",
+      "title": "tiann/iDroid（★ 11,478）",
       "desc": "Open an app. You're in iOS.",
       "author": "tiann",
       "pubTime": "12-09 12:52",
       "listed": "12-09",
-      "votes": 422,
+      "votes": 459,
       "url": "https://github.com/tiann/iDroid",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "AI 模型",
         "效率工具"
       ],
-      "title": "51bodila/all-uncensored-ai（★ 5,942）",
+      "title": "51bodila/all-uncensored-ai（★ 6,195）",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "author": "51bodila",
       "pubTime": "12-10 16:25",
       "listed": "12-10",
-      "votes": 238,
+      "votes": 248,
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "RitOnchain/awesome-claude-trading（★ 4,470）",
+      "title": "RitOnchain/awesome-claude-trading（★ 4,509）",
       "desc": "Curated list of awesome Claude trading resources.",
       "author": "RitOnchain",
       "pubTime": "12-08 10:52",
       "listed": "12-08",
-      "votes": 179,
+      "votes": 180,
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "source": "GitHub API"
     },
@@ -2170,13 +2170,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "51bodila/quant-trading-math（★ 3,681）",
+      "title": "51bodila/quant-trading-math（★ 3,773）",
       "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "author": "51bodila",
       "pubTime": "12-09 22:03",
       "listed": "12-09",
-      "votes": 147,
+      "votes": 151,
       "url": "https://github.com/51bodila/quant-trading-math",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1488390077",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "效率工具"
+      ],
+      "title": "anshpay/simbox（★ 3,123）",
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "author": "anshpay",
+      "pubTime": "12-08 11:49",
+      "listed": "12-08",
+      "votes": 125,
+      "url": "https://github.com/anshpay/simbox",
       "source": "GitHub API"
     },
     {
@@ -2187,48 +2204,31 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "QwenLM/Qwen-SVG（★ 2,986）",
+      "title": "QwenLM/Qwen-SVG（★ 3,098）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "QwenLM",
       "pubTime": "12-08 14:10",
       "listed": "12-08",
-      "votes": 119,
+      "votes": 124,
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "GitHub API"
     },
     {
       "id": "gh-1489850156",
-      "group": "今天",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent",
         "AI 模型"
       ],
-      "title": "Misakago/langcore-live2d-studio（★ 2,981）",
+      "title": "Misakago/langcore-live2d-studio（★ 3,088）",
       "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "author": "Misakago",
       "pubTime": "12-09 12:17",
       "listed": "12-09",
-      "votes": 119,
+      "votes": 124,
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1488390077",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "效率工具"
-      ],
-      "title": "anshpay/simbox（★ 2,958）",
-      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-      "author": "anshpay",
-      "pubTime": "12-08 11:49",
-      "listed": "12-08",
-      "votes": 118,
-      "url": "https://github.com/anshpay/simbox",
       "source": "GitHub API"
     },
     {
@@ -2239,12 +2239,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "sai2fast/zword（★ 2,711）",
+      "title": "sai2fast/zword（★ 2,793）",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "author": "sai2fast",
       "pubTime": "12-07 06:58",
       "listed": "12-07",
-      "votes": 108,
+      "votes": 112,
       "url": "https://github.com/sai2fast/zword",
       "source": "GitHub API"
     },
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Memory safe C and C++, checked at compile time",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 16,
-      "views24h": "26万",
-      "postsCount": 22,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "burst": "爆发 ×4.2",
+      "accountsCount": 125,
+      "views24h": "124万",
+      "postsCount": 175,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（58 分 · 16 条讨论）。点击查看原讨论链接：https://safe-c-project.github.io/",
-      "url": "https://safe-c-project.github.io/",
+      "summary": "来自 Hacker News 实时热榜（276 分 · 125 条讨论）。点击查看原讨论链接：https://gravitylinux.org/blog/m4-release/",
+      "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "I found re-used images in Alzheimer's papers",
-      "burst": "爆发 ×7.3",
-      "accountsCount": 219,
-      "views24h": "213万",
-      "postsCount": 307,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "burst": "爆发 ×1.7",
+      "accountsCount": 394,
+      "views24h": "50万",
+      "postsCount": 552,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（474 分 · 219 条讨论）。点击查看原讨论链接：https://science.caseyhandmer.com/alzheimers/",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "summary": "来自 Hacker News 实时热榜（112 分 · 394 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50880426",
+      "url": "https://news.ycombinator.com/item?id=50880426",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "burst": "爆发 ×4.9",
-      "accountsCount": 171,
-      "views24h": "144万",
-      "postsCount": 239,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（320 分 · 171 条讨论）。点击查看原讨论链接：https://math.mit.edu/~drew/erh/",
-      "url": "https://math.mit.edu/~drew/erh/",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 29,
+      "views24h": "32万",
+      "postsCount": 41,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（71 分 · 29 条讨论）。点击查看原讨论链接：https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
       "burst": "爆发 ×1.5",
-      "accountsCount": 3,
-      "views24h": "22万",
-      "postsCount": 5,
+      "accountsCount": 9,
+      "views24h": "20万",
+      "postsCount": 13,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（49 分 · 3 条讨论）。点击查看原讨论链接：https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "summary": "来自 Hacker News 实时热榜（44 分 · 9 条讨论）。点击查看原讨论链接：https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
       "source": "Hacker News API"
     },
     {
