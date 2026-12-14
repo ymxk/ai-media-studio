@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-14 07:42",
+    "updatedAt": "12-14 21:50",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "tiann/iDroid（★ 11,478）",
+      "title": "tiann/iDroid（★ 12,531）",
       "desc": "Open an app. You're in iOS.",
       "author": "tiann",
       "pubTime": "12-09 12:52",
       "listed": "12-09",
-      "votes": 459,
+      "votes": 501,
       "url": "https://github.com/tiann/iDroid",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "AI 模型",
         "效率工具"
       ],
-      "title": "51bodila/all-uncensored-ai（★ 6,195）",
+      "title": "51bodila/all-uncensored-ai（★ 6,538）",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "author": "51bodila",
       "pubTime": "12-10 16:25",
       "listed": "12-10",
-      "votes": 248,
+      "votes": 262,
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "RitOnchain/awesome-claude-trading（★ 4,509）",
+      "title": "RitOnchain/awesome-claude-trading（★ 4,549）",
       "desc": "Curated list of awesome Claude trading resources.",
       "author": "RitOnchain",
       "pubTime": "12-08 10:52",
       "listed": "12-08",
-      "votes": 180,
+      "votes": 182,
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "source": "GitHub API"
     },
@@ -2170,12 +2170,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "51bodila/quant-trading-math（★ 3,773）",
+      "title": "51bodila/quant-trading-math（★ 3,866）",
       "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "author": "51bodila",
       "pubTime": "12-09 22:03",
       "listed": "12-09",
-      "votes": 151,
+      "votes": 155,
       "url": "https://github.com/51bodila/quant-trading-math",
       "source": "GitHub API"
     },
@@ -2187,65 +2187,65 @@
       "topics": [
         "效率工具"
       ],
-      "title": "anshpay/simbox（★ 3,123）",
+      "title": "anshpay/simbox（★ 3,278）",
       "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "author": "anshpay",
       "pubTime": "12-08 11:49",
       "listed": "12-08",
-      "votes": 125,
+      "votes": 131,
       "url": "https://github.com/anshpay/simbox",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1488556006",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "QwenLM/Qwen-SVG（★ 3,098）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "QwenLM",
-      "pubTime": "12-08 14:10",
-      "listed": "12-08",
-      "votes": 124,
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1489850156",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent",
         "AI 模型"
       ],
-      "title": "Misakago/langcore-live2d-studio（★ 3,088）",
-      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "title": "Misakago/langcore-live2d-studio（★ 3,224）",
+      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "author": "Misakago",
       "pubTime": "12-09 12:17",
       "listed": "12-09",
-      "votes": 124,
+      "votes": 129,
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1486665636",
+      "id": "gh-1488556006",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "Agent"
+        "AI 模型"
       ],
-      "title": "sai2fast/zword（★ 2,793）",
-      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "author": "sai2fast",
-      "pubTime": "12-07 06:58",
-      "listed": "12-07",
+      "title": "QwenLM/Qwen-SVG（★ 3,198）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "QwenLM",
+      "pubTime": "12-08 14:10",
+      "listed": "12-08",
+      "votes": 128,
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1491482026",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "RitOnchain/awesome-free-ai-apis（★ 2,801）",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "author": "RitOnchain",
+      "pubTime": "12-10 15:21",
+      "listed": "12-10",
       "votes": 112,
-      "url": "https://github.com/sai2fast/zword",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "burst": "爆发 ×4.2",
-      "accountsCount": 125,
-      "views24h": "124万",
-      "postsCount": 175,
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "burst": "爆发 ×5.6",
+      "accountsCount": 142,
+      "views24h": "162万",
+      "postsCount": 199,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（276 分 · 125 条讨论）。点击查看原讨论链接：https://gravitylinux.org/blog/m4-release/",
-      "url": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "来自 Hacker News 实时热榜（361 分 · 142 条讨论）。点击查看原讨论链接：https://api-docs.deepseek.com/zh-cn/updates/",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "burst": "爆发 ×1.7",
-      "accountsCount": 394,
-      "views24h": "50万",
-      "postsCount": 552,
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "burst": "爆发 ×8.5",
+      "accountsCount": 73,
+      "views24h": "248万",
+      "postsCount": 102,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（112 分 · 394 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50880426",
-      "url": "https://news.ycombinator.com/item?id=50880426",
+      "summary": "来自 Hacker News 实时热榜（551 分 · 73 条讨论）。点击查看原讨论链接：https://tadhglewis.dev/github-sponsors-not-paid/",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 29,
-      "views24h": "32万",
-      "postsCount": 41,
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "burst": "爆发 ×2.3",
+      "accountsCount": 77,
+      "views24h": "67万",
+      "postsCount": 108,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（71 分 · 29 条讨论）。点击查看原讨论链接：https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "summary": "来自 Hacker News 实时热榜（148 分 · 77 条讨论）。点击查看原讨论链接：https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "title": "Advent of NT4",
       "burst": "爆发 ×1.5",
-      "accountsCount": 9,
-      "views24h": "20万",
-      "postsCount": 13,
+      "accountsCount": 12,
+      "views24h": "23万",
+      "postsCount": 17,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（44 分 · 9 条讨论）。点击查看原讨论链接：https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "summary": "来自 Hacker News 实时热榜（52 分 · 12 条讨论）。点击查看原讨论链接：https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
       "source": "Hacker News API"
     },
     {
