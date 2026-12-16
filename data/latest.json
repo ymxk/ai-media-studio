@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-15 19:20",
+    "updatedAt": "12-16 13:51",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,20 +2111,21 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1489890511",
+      "id": "gh-1497050842",
       "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "开源工具"
+        "Agent",
+        "AI 模型"
       ],
-      "title": "tiann/iDroid（★ 13,544）",
-      "desc": "Open an app. You're in iOS.",
-      "author": "tiann",
-      "pubTime": "12-09 12:52",
-      "listed": "12-09",
-      "votes": 542,
-      "url": "https://github.com/tiann/iDroid",
+      "title": "walidboulanouar/freefall（★ 9,661）",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "author": "walidboulanouar",
+      "pubTime": "12-15 00:03",
+      "listed": "12-15",
+      "votes": 386,
+      "url": "https://github.com/walidboulanouar/freefall",
       "source": "GitHub API"
     },
     {
@@ -2136,48 +2137,13 @@
         "AI 模型",
         "效率工具"
       ],
-      "title": "51bodila/all-uncensored-ai（★ 6,835）",
+      "title": "51bodila/all-uncensored-ai（★ 7,033）",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "author": "51bodila",
       "pubTime": "12-10 16:25",
       "listed": "12-10",
-      "votes": 273,
+      "votes": 281,
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1490501084",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "51bodila/quant-trading-math（★ 3,939）",
-      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "author": "51bodila",
-      "pubTime": "12-09 22:03",
-      "listed": "12-09",
-      "votes": 158,
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1489850156",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "AI 模型"
-      ],
-      "title": "Misakago/langcore-live2d-studio（★ 3,388）",
-      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-      "author": "Misakago",
-      "pubTime": "12-09 12:17",
-      "listed": "12-09",
-      "votes": 136,
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
       "source": "GitHub API"
     },
     {
@@ -2188,12 +2154,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "RitOnchain/awesome-free-ai-apis（★ 2,902）",
+      "title": "RitOnchain/awesome-free-ai-apis（★ 3,001）",
       "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "author": "RitOnchain",
       "pubTime": "12-10 15:21",
       "listed": "12-10",
-      "votes": 116,
+      "votes": 120,
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "source": "GitHub API"
     },
@@ -2205,30 +2171,47 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "ACE-Music/ACE-Music-V1-Flash（★ 2,557）",
+      "title": "ACE-Music/ACE-Music-V1-Flash（★ 2,756）",
       "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "author": "ACE-Music",
       "pubTime": "12-11 04:21",
       "listed": "12-11",
-      "votes": 102,
+      "votes": 110,
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub API"
     },
     {
       "id": "gh-1493371032",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "效率工具"
       ],
-      "title": "anomalyco/blood（★ 1,959）",
+      "title": "anomalyco/blood（★ 2,125）",
       "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "author": "anomalyco",
       "pubTime": "12-12 01:26",
       "listed": "12-12",
-      "votes": 78,
+      "votes": 85,
       "url": "https://github.com/anomalyco/blood",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1492916537",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "petergpt/cpp-3d-styles（★ 2,000）",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "author": "petergpt",
+      "pubTime": "12-11 16:31",
+      "listed": "12-11",
+      "votes": 80,
+      "url": "https://github.com/petergpt/cpp-3d-styles",
       "source": "GitHub API"
     },
     {
@@ -2239,13 +2222,30 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "anomalyco/tear（★ 1,860）",
+      "title": "anomalyco/tear（★ 1,913）",
       "desc": "Deterministic simulation and model-based testing. Verify your code.",
       "author": "anomalyco",
       "pubTime": "12-10 17:27",
       "listed": "12-10",
-      "votes": 74,
+      "votes": 77,
       "url": "https://github.com/anomalyco/tear",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1493178280",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "lostfnm/hotd0g（★ 1,376）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "lostfnm",
+      "pubTime": "12-11 20:58",
+      "listed": "12-11",
+      "votes": 55,
+      "url": "https://github.com/lostfnm/hotd0g",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "burst": "爆发 ×10.1",
-      "accountsCount": 294,
-      "views24h": "295万",
-      "postsCount": 412,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（656 分 · 294 条讨论）。点击查看原讨论链接：https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "burst": "爆发 ×6.6",
+      "accountsCount": 90,
+      "views24h": "194万",
+      "postsCount": 126,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（431 分 · 90 条讨论）。点击查看原讨论链接：https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Skydive",
-      "burst": "爆发 ×22.3",
-      "accountsCount": 1232,
-      "views24h": "653万",
-      "postsCount": 1725,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "burst": "爆发 ×30.5",
+      "accountsCount": 1026,
+      "views24h": "891万",
+      "postsCount": 1436,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1451 分 · 1232 条讨论）。点击查看原讨论链接：https://openai.com/index/meet-skydive/",
-      "url": "https://openai.com/index/meet-skydive/",
+      "summary": "来自 Hacker News 实时热榜（1981 分 · 1026 条讨论）。点击查看原讨论链接：https://github.com/lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "burst": "爆发 ×33.7",
-      "accountsCount": 921,
-      "views24h": "985万",
-      "postsCount": 1289,
+      "title": "OpenPilot 1.0",
+      "burst": "爆发 ×11.2",
+      "accountsCount": 277,
+      "views24h": "329万",
+      "postsCount": 388,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（2189 分 · 921 条讨论）。点击查看原讨论链接：https://api-docs.deepseek.com/zh-cn/updates/",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "summary": "来自 Hacker News 实时热榜（730 分 · 277 条讨论）。点击查看原讨论链接：https://blog.comma.ai/openpilot1.0/",
+      "url": "https://blog.comma.ai/openpilot1.0/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "How to get P-384 certificates from Let's Encrypt",
-      "burst": "爆发 ×2.5",
-      "accountsCount": 62,
-      "views24h": "72万",
-      "postsCount": 87,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（160 分 · 62 条讨论）。点击查看原讨论链接：https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 54,
+      "views24h": "41万",
+      "postsCount": 76,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（90 分 · 54 条讨论）。点击查看原讨论链接：https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Hacker News API"
     },
     {
