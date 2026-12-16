@@ -3,7 +3,7 @@
     "date": "2026-12-16",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-16 13:51",
+    "updatedAt": "12-17 01:00",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 9,661）",
+      "title": "walidboulanouar/freefall（★ 16,087）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
       "listed": "12-15",
-      "votes": 386,
+      "votes": 643,
       "url": "https://github.com/walidboulanouar/freefall",
       "source": "GitHub API"
     },
@@ -2137,12 +2137,12 @@
         "AI 模型",
         "效率工具"
       ],
-      "title": "51bodila/all-uncensored-ai（★ 7,033）",
+      "title": "51bodila/all-uncensored-ai（★ 7,115）",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "author": "51bodila",
       "pubTime": "12-10 16:25",
       "listed": "12-10",
-      "votes": 281,
+      "votes": 285,
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub API"
     },
@@ -2154,12 +2154,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "RitOnchain/awesome-free-ai-apis（★ 3,001）",
+      "title": "RitOnchain/awesome-free-ai-apis（★ 3,030）",
       "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "author": "RitOnchain",
       "pubTime": "12-10 15:21",
       "listed": "12-10",
-      "votes": 120,
+      "votes": 121,
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "source": "GitHub API"
     },
@@ -2171,12 +2171,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "ACE-Music/ACE-Music-V1-Flash（★ 2,756）",
+      "title": "ACE-Music/ACE-Music-V1-Flash（★ 2,874）",
       "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "author": "ACE-Music",
       "pubTime": "12-11 04:21",
       "listed": "12-11",
-      "votes": 110,
+      "votes": 115,
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub API"
     },
@@ -2188,12 +2188,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "anomalyco/blood（★ 2,125）",
+      "title": "anomalyco/blood（★ 2,212）",
       "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "author": "anomalyco",
       "pubTime": "12-12 01:26",
       "listed": "12-12",
-      "votes": 85,
+      "votes": 88,
       "url": "https://github.com/anomalyco/blood",
       "source": "GitHub API"
     },
@@ -2205,13 +2205,31 @@
       "topics": [
         "开源工具"
       ],
-      "title": "petergpt/cpp-3d-styles（★ 2,000）",
+      "title": "petergpt/cpp-3d-styles（★ 2,074）",
       "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "author": "petergpt",
       "pubTime": "12-11 16:31",
       "listed": "12-11",
-      "votes": 80,
+      "votes": 83,
       "url": "https://github.com/petergpt/cpp-3d-styles",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1496974666",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "AI 模型"
+      ],
+      "title": "saadkamal/opensky（★ 2,059）",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "author": "saadkamal",
+      "pubTime": "12-14 22:23",
+      "listed": "12-14",
+      "votes": 82,
+      "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub API"
     },
     {
@@ -2222,30 +2240,13 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "anomalyco/tear（★ 1,913）",
+      "title": "anomalyco/tear（★ 1,946）",
       "desc": "Deterministic simulation and model-based testing. Verify your code.",
       "author": "anomalyco",
       "pubTime": "12-10 17:27",
       "listed": "12-10",
-      "votes": 77,
+      "votes": 78,
       "url": "https://github.com/anomalyco/tear",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1493178280",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "lostfnm/hotd0g（★ 1,376）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "lostfnm",
-      "pubTime": "12-11 20:58",
-      "listed": "12-11",
-      "votes": 55,
-      "url": "https://github.com/lostfnm/hotd0g",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "burst": "爆发 ×6.6",
-      "accountsCount": 90,
-      "views24h": "194万",
-      "postsCount": 126,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（431 分 · 90 条讨论）。点击查看原讨论链接：https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "title": "Gemini Titanium",
+      "burst": "爆发 ×2.7",
+      "accountsCount": 81,
+      "views24h": "79万",
+      "postsCount": 113,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（175 分 · 81 条讨论）。点击查看原讨论链接：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "burst": "爆发 ×30.5",
-      "accountsCount": 1026,
-      "views24h": "891万",
-      "postsCount": 1436,
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "burst": "爆发 ×2.7",
+      "accountsCount": 57,
+      "views24h": "80万",
+      "postsCount": 80,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1981 分 · 1026 条讨论）。点击查看原讨论链接：https://github.com/lostfnm/hotd0g",
-      "url": "https://github.com/lostfnm/hotd0g",
+      "summary": "来自 Hacker News 实时热榜（177 分 · 57 条讨论）。点击查看原讨论链接：https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "OpenPilot 1.0",
-      "burst": "爆发 ×11.2",
-      "accountsCount": 277,
-      "views24h": "329万",
-      "postsCount": 388,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（730 分 · 277 条讨论）。点击查看原讨论链接：https://blog.comma.ai/openpilot1.0/",
-      "url": "https://blog.comma.ai/openpilot1.0/",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "burst": "爆发 ×1.8",
+      "accountsCount": 37,
+      "views24h": "51万",
+      "postsCount": 52,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（114 分 · 37 条讨论）。点击查看原讨论链接：https://github.com/saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "AI attack tools are making margin calls on tech debt",
+      "title": "Allstate has been attacked almost continuously by AI tools",
       "burst": "爆发 ×1.5",
-      "accountsCount": 54,
-      "views24h": "41万",
-      "postsCount": 76,
+      "accountsCount": 10,
+      "views24h": "17万",
+      "postsCount": 14,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（90 分 · 54 条讨论）。点击查看原讨论链接：https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "来自 Hacker News 实时热榜（38 分 · 10 条讨论）。点击查看原讨论链接：https://www.allstate.com/serviceupdate",
+      "url": "https://www.allstate.com/serviceupdate",
       "source": "Hacker News API"
     },
     {
