@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-17 07:24",
+    "updatedAt": "12-17 13:37",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,65 +2119,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 18,052）",
+      "title": "walidboulanouar/freefall（★ 20,417）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
       "listed": "12-15",
-      "votes": 722,
+      "votes": 817,
       "url": "https://github.com/walidboulanouar/freefall",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1491559010",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型",
-        "效率工具"
-      ],
-      "title": "51bodila/all-uncensored-ai（★ 7,158）",
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "author": "51bodila",
-      "pubTime": "12-10 16:25",
-      "listed": "12-10",
-      "votes": 286,
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1491482026",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "RitOnchain/awesome-free-ai-apis（★ 3,041）",
-      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "author": "RitOnchain",
-      "pubTime": "12-10 15:21",
-      "listed": "12-10",
-      "votes": 122,
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1492178819",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "ACE-Music/ACE-Music-V1-Flash（★ 2,932）",
-      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "author": "ACE-Music",
-      "pubTime": "12-11 04:21",
-      "listed": "12-11",
-      "votes": 117,
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub API"
     },
     {
@@ -2189,13 +2137,30 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 2,808）",
+      "title": "saadkamal/opensky（★ 3,430）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 112,
+      "votes": 137,
       "url": "https://github.com/saadkamal/opensky",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1492178819",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "ACE-Music/ACE-Music-V1-Flash（★ 3,334）",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "author": "ACE-Music",
+      "pubTime": "12-11 04:21",
+      "listed": "12-11",
+      "votes": 133,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub API"
     },
     {
@@ -2206,47 +2171,82 @@
       "topics": [
         "效率工具"
       ],
-      "title": "anomalyco/blood（★ 2,260）",
+      "title": "anomalyco/blood（★ 2,281）",
       "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "author": "anomalyco",
       "pubTime": "12-12 01:26",
       "listed": "12-12",
-      "votes": 90,
+      "votes": 91,
       "url": "https://github.com/anomalyco/blood",
       "source": "GitHub API"
     },
     {
       "id": "gh-1492916537",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "petergpt/cpp-3d-styles（★ 2,099）",
+      "title": "petergpt/cpp-3d-styles（★ 2,126）",
       "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "author": "petergpt",
       "pubTime": "12-11 16:31",
       "listed": "12-11",
-      "votes": 84,
+      "votes": 85,
       "url": "https://github.com/petergpt/cpp-3d-styles",
       "source": "GitHub API"
     },
     {
       "id": "gh-1493178280",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "lostfnm/hotd0g（★ 2,125）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "lostfnm",
+      "pubTime": "12-11 20:58",
+      "listed": "12-11",
+      "votes": 85,
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1497571407",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "AI 模型"
+      ],
+      "title": "lymvista/DeskDive（★ 1,413）",
+      "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "author": "lymvista",
+      "pubTime": "12-15 09:45",
+      "listed": "12-15",
+      "votes": 57,
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1493835409",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "lostfnm/hotd0g（★ 1,963）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "lostfnm",
-      "pubTime": "12-11 20:58",
-      "listed": "12-11",
-      "votes": 79,
-      "url": "https://github.com/lostfnm/hotd0g",
+      "title": "huami1314/Facet（★ 1,187）",
+      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "author": "huami1314",
+      "pubTime": "12-12 11:38",
+      "listed": "12-12",
+      "votes": 47,
+      "url": "https://github.com/huami1314/Facet",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "The end of Anna's Archive",
-      "burst": "爆发 ×29.5",
-      "accountsCount": 427,
-      "views24h": "862万",
-      "postsCount": 598,
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "burst": "爆发 ×14.2",
+      "accountsCount": 374,
+      "views24h": "417万",
+      "postsCount": 524,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1916 分 · 427 条讨论）。点击查看原讨论链接：https://annas-archive.gl/",
-      "url": "https://annas-archive.gl/",
+      "summary": "来自 Hacker News 实时热榜（926 分 · 374 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50927980",
+      "url": "https://news.ycombinator.com/item?id=50927980",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Own Your Phone Initiative",
-      "burst": "爆发 ×7.6",
-      "accountsCount": 162,
-      "views24h": "224万",
-      "postsCount": 227,
+      "title": "The end of Anna's Archive",
+      "burst": "爆发 ×41.9",
+      "accountsCount": 666,
+      "views24h": "1225万",
+      "postsCount": 932,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（497 分 · 162 条讨论）。点击查看原讨论链接：https://www.ownyourphone.org/",
-      "url": "https://www.ownyourphone.org/",
+      "summary": "来自 Hacker News 实时热榜（2722 分 · 666 条讨论）。点击查看原讨论链接：https://annas-archive.gl/",
+      "url": "https://annas-archive.gl/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "burst": "爆发 ×2.9",
-      "accountsCount": 76,
-      "views24h": "85万",
-      "postsCount": 106,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（189 分 · 76 条讨论）。点击查看原讨论链接：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Own Your Phone",
+      "burst": "爆发 ×13.9",
+      "accountsCount": 264,
+      "views24h": "406万",
+      "postsCount": 370,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（902 分 · 264 条讨论）。点击查看原讨论链接：https://www.ownyourphone.org/",
+      "url": "https://www.ownyourphone.org/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "burst": "爆发 ×4.1",
-      "accountsCount": 75,
-      "views24h": "121万",
-      "postsCount": 105,
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "burst": "爆发 ×3.9",
+      "accountsCount": 86,
+      "views24h": "114万",
+      "postsCount": 120,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（269 分 · 75 条讨论）。点击查看原讨论链接：https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "summary": "来自 Hacker News 实时热榜（254 分 · 86 条讨论）。点击查看原讨论链接：https://seclists.org/oss-sec/2026/q4/1214",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "source": "Hacker News API"
     },
     {
