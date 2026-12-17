@@ -3,7 +3,7 @@
     "date": "2026-12-17",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-18 02:18",
+    "updatedAt": "12-18 06:43",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,12 +2119,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 24,669）",
+      "title": "walidboulanouar/freefall（★ 25,516）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
       "listed": "12-15",
-      "votes": 987,
+      "votes": 999,
       "url": "https://github.com/walidboulanouar/freefall",
       "source": "GitHub API"
     },
@@ -2137,12 +2137,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 4,549）",
+      "title": "saadkamal/opensky（★ 4,720）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 182,
+      "votes": 189,
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub API"
     },
@@ -2154,12 +2154,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "ACE-Music/ACE-Music-V1-Flash（★ 3,721）",
+      "title": "ACE-Music/ACE-Music-V1-Flash（★ 3,744）",
       "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "author": "ACE-Music",
       "pubTime": "12-11 04:21",
       "listed": "12-11",
-      "votes": 149,
+      "votes": 150,
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub API"
     },
@@ -2171,12 +2171,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "anomalyco/blood（★ 2,355）",
+      "title": "anomalyco/blood（★ 2,382）",
       "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "author": "anomalyco",
       "pubTime": "12-12 01:26",
       "listed": "12-12",
-      "votes": 94,
+      "votes": 95,
       "url": "https://github.com/anomalyco/blood",
       "source": "GitHub API"
     },
@@ -2188,7 +2188,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "lostfnm/hotd0g（★ 2,288）",
+      "title": "lostfnm/hotd0g（★ 2,301）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "lostfnm",
       "pubTime": "12-11 20:58",
@@ -2198,38 +2198,38 @@
       "source": "GitHub API"
     },
     {
-      "id": "gh-1492916537",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "petergpt/cpp-3d-styles（★ 2,185）",
-      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "author": "petergpt",
-      "pubTime": "12-11 16:31",
-      "listed": "12-11",
-      "votes": 87,
-      "url": "https://github.com/petergpt/cpp-3d-styles",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1497571407",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 2,077）",
+      "title": "lymvista/DeskDive（★ 2,203）",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "author": "lymvista",
       "pubTime": "12-15 09:45",
       "listed": "12-15",
-      "votes": 83,
+      "votes": 88,
       "url": "https://github.com/lymvista/DeskDive",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1492916537",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "petergpt/cpp-3d-styles（★ 2,194）",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "author": "petergpt",
+      "pubTime": "12-11 16:31",
+      "listed": "12-11",
+      "votes": 88,
+      "url": "https://github.com/petergpt/cpp-3d-styles",
       "source": "GitHub API"
     },
     {
@@ -2240,12 +2240,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "azakhary/humanoit（★ 1,483）",
+      "title": "azakhary/humanoit（★ 1,563）",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "author": "azakhary",
       "pubTime": "12-15 16:09",
       "listed": "12-15",
-      "votes": 59,
+      "votes": 63,
       "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Bill C-22's passage is a generational mistake",
-      "burst": "爆发 ×11.6",
-      "accountsCount": 183,
-      "views24h": "339万",
-      "postsCount": 256,
+      "title": "Mistral 5 Nano and Flash",
+      "burst": "爆发 ×10.9",
+      "accountsCount": 207,
+      "views24h": "319万",
+      "postsCount": 290,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（754 分 · 183 条讨论）。点击查看原讨论链接：https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "来自 Hacker News 实时热榜（708 分 · 207 条讨论）。点击查看原讨论链接：https://mistral.ai/news/mistral-5/",
+      "url": "https://mistral.ai/news/mistral-5/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "burst": "爆发 ×7.3",
-      "accountsCount": 252,
-      "views24h": "212万",
-      "postsCount": 353,
+      "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
+      "burst": "爆发 ×2.6",
+      "accountsCount": 39,
+      "views24h": "76万",
+      "postsCount": 55,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（472 分 · 252 条讨论）。点击查看原讨论链接：https://opencode.ai/changelog/v2.6.0",
-      "url": "https://opencode.ai/changelog/v2.6.0",
+      "summary": "来自 Hacker News 实时热榜（169 分 · 39 条讨论）。点击查看原讨论链接：https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Mistral 5 Flash and Nano",
-      "burst": "爆发 ×4.1",
-      "accountsCount": 84,
-      "views24h": "119万",
-      "postsCount": 118,
+      "title": "Bill C-22's passage is a generational mistake",
+      "burst": "爆发 ×17.4",
+      "accountsCount": 309,
+      "views24h": "508万",
+      "postsCount": 433,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（265 分 · 84 条讨论）。点击查看原讨论链接：https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "summary": "来自 Hacker News 实时热榜（1129 分 · 309 条讨论）。点击查看原讨论链接：https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "burst": "爆发 ×2.3",
-      "accountsCount": 68,
-      "views24h": "67万",
-      "postsCount": 95,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（148 分 · 68 条讨论）。点击查看原讨论链接：https://canarics.com/blog/google-suspended-our-gcp-project",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "title": "Google Search now forcing login after 30 results",
+      "burst": "爆发 ×3.8",
+      "accountsCount": 146,
+      "views24h": "112万",
+      "postsCount": 204,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（249 分 · 146 条讨论）。点击查看原讨论链接：https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
       "source": "Hacker News API"
     },
     {
