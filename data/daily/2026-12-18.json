@@ -3,7 +3,7 @@
     "date": "2026-12-18",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-18 16:04",
+    "updatedAt": "12-18 22:56",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,7 +2119,7 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 27,550）",
+      "title": "walidboulanouar/freefall（★ 29,161）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
@@ -2137,12 +2137,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 5,133）",
+      "title": "saadkamal/opensky（★ 5,432）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 205,
+      "votes": 217,
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub API"
     },
@@ -2155,12 +2155,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 2,510）",
+      "title": "lymvista/DeskDive（★ 2,884）",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "author": "lymvista",
       "pubTime": "12-15 09:45",
       "listed": "12-15",
-      "votes": 100,
+      "votes": 115,
       "url": "https://github.com/lymvista/DeskDive",
       "source": "GitHub API"
     },
@@ -2172,30 +2172,13 @@
       "topics": [
         "效率工具"
       ],
-      "title": "anomalyco/blood（★ 2,413）",
+      "title": "anomalyco/blood（★ 2,440）",
       "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "author": "anomalyco",
       "pubTime": "12-12 01:26",
       "listed": "12-12",
-      "votes": 97,
+      "votes": 98,
       "url": "https://github.com/anomalyco/blood",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1499319429",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "SirilLM/siri-llm（★ 1,812）",
-      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "author": "SirilLM",
-      "pubTime": "12-16 14:01",
-      "listed": "12-16",
-      "votes": 72,
-      "url": "https://github.com/SirilLM/siri-llm",
       "source": "GitHub API"
     },
     {
@@ -2206,30 +2189,30 @@
       "topics": [
         "效率工具"
       ],
-      "title": "azakhary/humanoit（★ 1,801）",
+      "title": "azakhary/humanoit（★ 1,983）",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "author": "azakhary",
       "pubTime": "12-15 16:09",
       "listed": "12-15",
-      "votes": 72,
+      "votes": 79,
       "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1493835409",
-      "group": "昨天",
+      "id": "gh-1499319429",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "开源工具"
+        "AI 模型"
       ],
-      "title": "huami1314/Facet（★ 1,291）",
-      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-      "author": "huami1314",
-      "pubTime": "12-12 11:38",
-      "listed": "12-12",
-      "votes": 52,
-      "url": "https://github.com/huami1314/Facet",
+      "title": "SirilLM/siri-llm（★ 1,957）",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "author": "SirilLM",
+      "pubTime": "12-16 14:01",
+      "listed": "12-16",
+      "votes": 78,
+      "url": "https://github.com/SirilLM/siri-llm",
       "source": "GitHub API"
     },
     {
@@ -2241,13 +2224,30 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "nexu-io/opentv（★ 1,239）",
+      "title": "nexu-io/opentv（★ 1,373）",
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "author": "nexu-io",
       "pubTime": "12-14 16:35",
       "listed": "12-14",
-      "votes": 50,
+      "votes": 55,
       "url": "https://github.com/nexu-io/opentv",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1493835409",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "huami1314/Facet（★ 1,313）",
+      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "author": "huami1314",
+      "pubTime": "12-12 11:38",
+      "listed": "12-12",
+      "votes": 53,
+      "url": "https://github.com/huami1314/Facet",
       "source": "GitHub API"
     },
     {
@@ -2438,50 +2438,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "The Hacker News community in your city",
-      "burst": "爆发 ×3.8",
-      "accountsCount": 58,
-      "views24h": "110万",
-      "postsCount": 81,
+      "title": "Show HN: Everything Is Shit Now",
+      "burst": "爆发 ×9.2",
+      "accountsCount": 304,
+      "views24h": "269万",
+      "postsCount": 426,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（245 分 · 58 条讨论）。点击查看原讨论链接：https://meet.hn",
-      "url": "https://meet.hn",
+      "summary": "来自 Hacker News 实时热榜（597 分 · 304 条讨论）。点击查看原讨论链接：https://enshittification.peng.ly/",
+      "url": "https://enshittification.peng.ly/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 19,
-      "views24h": "44万",
-      "postsCount": 27,
+      "title": "Long Live Anna's Archive",
+      "burst": "爆发 ×2.5",
+      "accountsCount": 48,
+      "views24h": "72万",
+      "postsCount": 67,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（98 分 · 19 条讨论）。点击查看原讨论链接：https://github.com/jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
+      "summary": "来自 Hacker News 实时热榜（160 分 · 48 条讨论）。点击查看原讨论链接：https://murugappan.com/long-live-annas-archive/",
+      "url": "https://murugappan.com/long-live-annas-archive/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Mistral 5 Nano and Flash",
-      "burst": "爆发 ×19.7",
-      "accountsCount": 330,
-      "views24h": "576万",
-      "postsCount": 462,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1280 分 · 330 条讨论）。点击查看原讨论链接：https://mistral.ai/news/mistral-5/",
-      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "burst": "爆发 ×3.8",
+      "accountsCount": 92,
+      "views24h": "111万",
+      "postsCount": 129,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（246 分 · 92 条讨论）。点击查看原讨论链接：https://hamel.dev/blog/posts/benchmarks/",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 26,
-      "views24h": "27万",
-      "postsCount": 36,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（61 分 · 26 条讨论）。点击查看原讨论链接：https://github.com/web-casa/divemakeup",
-      "url": "https://github.com/web-casa/divemakeup",
+      "title": "IP address retention by ISPs approved in Germany",
+      "burst": "爆发 ×4.4",
+      "accountsCount": 203,
+      "views24h": "127万",
+      "postsCount": 284,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（283 分 · 203 条讨论）。点击查看原讨论链接：https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
       "source": "Hacker News API"
     },
     {
