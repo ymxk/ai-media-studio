@@ -3,7 +3,7 @@
     "date": "2026-12-18",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-19 03:39",
+    "updatedAt": "12-19 07:32",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,13 +2119,30 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 30,054）",
+      "title": "walidboulanouar/freefall（★ 30,514）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
       "listed": "12-15",
       "votes": 999,
       "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1500835946",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "anthropics/rattle（★ 7,670）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "anthropics",
+      "pubTime": "12-17 15:10",
+      "listed": "12-17",
+      "votes": 307,
+      "url": "https://github.com/anthropics/rattle",
       "source": "GitHub API"
     },
     {
@@ -2137,30 +2154,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 5,582）",
+      "title": "saadkamal/opensky（★ 5,664）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 223,
+      "votes": 227,
       "url": "https://github.com/saadkamal/opensky",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1500835946",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "anthropics/rattle（★ 4,325）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "anthropics",
-      "pubTime": "12-17 15:10",
-      "listed": "12-17",
-      "votes": 173,
-      "url": "https://github.com/anthropics/rattle",
       "source": "GitHub API"
     },
     {
@@ -2172,12 +2172,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 3,124）",
+      "title": "lymvista/DeskDive（★ 3,264）",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "author": "lymvista",
       "pubTime": "12-15 09:45",
       "listed": "12-15",
-      "votes": 125,
+      "votes": 131,
       "url": "https://github.com/lymvista/DeskDive",
       "source": "GitHub API"
     },
@@ -2189,7 +2189,7 @@
       "topics": [
         "效率工具"
       ],
-      "title": "anomalyco/blood（★ 2,463）",
+      "title": "anomalyco/blood（★ 2,483）",
       "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "author": "anomalyco",
       "pubTime": "12-12 01:26",
@@ -2199,19 +2199,36 @@
       "source": "GitHub API"
     },
     {
-      "id": "gh-1498030094",
+      "id": "gh-1500399727",
       "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "jonathanmuller/NoModem（★ 2,234）",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "author": "jonathanmuller",
+      "pubTime": "12-17 08:51",
+      "listed": "12-17",
+      "votes": 89,
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1498030094",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "效率工具"
       ],
-      "title": "azakhary/humanoit（★ 2,061）",
+      "title": "azakhary/humanoit（★ 2,153）",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "author": "azakhary",
       "pubTime": "12-15 16:09",
       "listed": "12-15",
-      "votes": 82,
+      "votes": 86,
       "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
@@ -2223,30 +2240,13 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "SirilLM/siri-llm（★ 2,009）",
+      "title": "SirilLM/siri-llm（★ 2,026）",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "author": "SirilLM",
       "pubTime": "12-16 14:01",
       "listed": "12-16",
-      "votes": 80,
+      "votes": 81,
       "url": "https://github.com/SirilLM/siri-llm",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1500399727",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "jonathanmuller/NoModem（★ 1,734）",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "author": "jonathanmuller",
-      "pubTime": "12-17 08:51",
-      "listed": "12-17",
-      "votes": 69,
-      "url": "https://github.com/jonathanmuller/NoModem",
       "source": "GitHub API"
     },
     {
@@ -2438,49 +2438,49 @@
     {
       "rank": 1,
       "title": "Anna's Archive Torrent Swarm Triage",
-      "burst": "爆发 ×5.1",
-      "accountsCount": 126,
-      "views24h": "150万",
-      "postsCount": 176,
+      "burst": "爆发 ×12.1",
+      "accountsCount": 242,
+      "views24h": "353万",
+      "postsCount": 339,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（334 分 · 126 条讨论）。点击查看原讨论链接：https://project-elyx.github.io/ATor/",
+      "summary": "来自 Hacker News 实时热榜（784 分 · 242 条讨论）。点击查看原讨论链接：https://project-elyx.github.io/ATor/",
       "url": "https://project-elyx.github.io/ATor/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 10,
-      "views24h": "29万",
-      "postsCount": 14,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（64 分 · 10 条讨论）。点击查看原讨论链接：https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "title": "Muse Glimmer 1.5",
+      "burst": "爆发 ×2.8",
+      "accountsCount": 55,
+      "views24h": "81万",
+      "postsCount": 77,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（181 分 · 55 条讨论）。点击查看原讨论链接：https://dev.meta.ai/models/muse-glimmer",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "burst": "爆发 ×4.4",
-      "accountsCount": 112,
-      "views24h": "128万",
-      "postsCount": 157,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（284 分 · 112 条讨论）。点击查看原讨论链接：https://openai.com/index/introducing-gpt-live-1-2/",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "burst": "爆发 ×1.9",
+      "accountsCount": 39,
+      "views24h": "56万",
+      "postsCount": 55,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（125 分 · 39 条讨论）。点击查看原讨论链接：https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "burst": "爆发 ×4",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "burst": "爆发 ×2.5",
       "accountsCount": 58,
-      "views24h": "117万",
+      "views24h": "72万",
       "postsCount": 81,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（261 分 · 58 条讨论）。点击查看原讨论链接：https://chalmovsky.com/posts/contabo",
-      "url": "https://chalmovsky.com/posts/contabo",
+      "summary": "来自 Hacker News 实时热榜（160 分 · 58 条讨论）。点击查看原讨论链接：https://github.com/V3sr/chonk.cpp",
+      "url": "https://github.com/V3sr/chonk.cpp",
       "source": "Hacker News API"
     },
     {
