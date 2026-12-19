@@ -3,7 +3,7 @@
     "date": "2026-12-19",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-19 23:48",
+    "updatedAt": "12-20 03:43",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,7 +2119,7 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 32,864）",
+      "title": "walidboulanouar/freefall（★ 33,434）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
@@ -2136,12 +2136,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 17,914）",
+      "title": "anthropics/rattle（★ 19,676）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
       "listed": "12-17",
-      "votes": 717,
+      "votes": 787,
       "url": "https://github.com/anthropics/rattle",
       "source": "GitHub API"
     },
@@ -2154,12 +2154,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 6,050）",
+      "title": "saadkamal/opensky（★ 6,127）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 242,
+      "votes": 245,
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub API"
     },
@@ -2171,13 +2171,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "jonathanmuller/NoModem（★ 4,194）",
+      "title": "jonathanmuller/NoModem（★ 4,882）",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "author": "jonathanmuller",
       "pubTime": "12-17 08:51",
       "listed": "12-17",
-      "votes": 168,
+      "votes": 195,
       "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1498030094",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "效率工具"
+      ],
+      "title": "azakhary/humanoit（★ 3,958）",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "author": "azakhary",
+      "pubTime": "12-15 16:09",
+      "listed": "12-15",
+      "votes": 158,
+      "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
     {
@@ -2189,30 +2206,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 3,833）",
+      "title": "lymvista/DeskDive（★ 3,915）",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "author": "lymvista",
       "pubTime": "12-15 09:45",
       "listed": "12-15",
-      "votes": 153,
+      "votes": 157,
       "url": "https://github.com/lymvista/DeskDive",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1498030094",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "效率工具"
-      ],
-      "title": "azakhary/humanoit（★ 3,675）",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "author": "azakhary",
-      "pubTime": "12-15 16:09",
-      "listed": "12-15",
-      "votes": 147,
-      "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
     {
@@ -2223,12 +2223,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "SirilLM/siri-llm（★ 2,211）",
+      "title": "SirilLM/siri-llm（★ 2,234）",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "author": "SirilLM",
       "pubTime": "12-16 14:01",
       "listed": "12-16",
-      "votes": 88,
+      "votes": 89,
       "url": "https://github.com/SirilLM/siri-llm",
       "source": "GitHub API"
     },
@@ -2241,12 +2241,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "nexu-io/opentv（★ 1,587）",
+      "title": "nexu-io/opentv（★ 1,608）",
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "author": "nexu-io",
       "pubTime": "12-14 16:35",
       "listed": "12-14",
-      "votes": 63,
+      "votes": 64,
       "url": "https://github.com/nexu-io/opentv",
       "source": "GitHub API"
     },
@@ -2438,50 +2438,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "The Wastefulness of Tech",
-      "burst": "爆发 ×3.1",
-      "accountsCount": 114,
-      "views24h": "92万",
-      "postsCount": 160,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（204 分 · 114 条讨论）。点击查看原讨论链接：https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "burst": "爆发 ×15.1",
+      "accountsCount": 276,
+      "views24h": "442万",
+      "postsCount": 386,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（983 分 · 276 条讨论）。点击查看原讨论链接：https://github.com/the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 17,
-      "views24h": "33万",
-      "postsCount": 24,
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "burst": "爆发 ×3.5",
+      "accountsCount": 81,
+      "views24h": "103万",
+      "postsCount": 113,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（73 分 · 17 条讨论）。点击查看原讨论链接：https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "summary": "来自 Hacker News 实时热榜（229 分 · 81 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50968353",
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "burst": "爆发 ×3.3",
-      "accountsCount": 66,
-      "views24h": "98万",
-      "postsCount": 92,
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 10,
+      "views24h": "19万",
+      "postsCount": 14,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（217 分 · 66 条讨论）。点击查看原讨论链接：https://twitter.com/mark_k/status/2134189805395120497",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "来自 Hacker News 实时热榜（43 分 · 10 条讨论）。点击查看原讨论链接：http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "burst": "爆发 ×10",
-      "accountsCount": 199,
-      "views24h": "293万",
-      "postsCount": 279,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（652 分 · 199 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50962809",
-      "url": "https://news.ycombinator.com/item?id=50962809",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "burst": "爆发 ×19",
+      "accountsCount": 492,
+      "views24h": "554万",
+      "postsCount": 689,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（1232 分 · 492 条讨论）。点击查看原讨论链接：https://twitter.com/mark_k/status/2134189805395120497",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News API"
     },
     {
