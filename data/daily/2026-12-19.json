@@ -3,7 +3,7 @@
     "date": "2026-12-19",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-19 18:37",
+    "updatedAt": "12-19 23:48",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,7 +2119,7 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 32,056）",
+      "title": "walidboulanouar/freefall（★ 32,864）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
@@ -2136,12 +2136,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 14,758）",
+      "title": "anthropics/rattle（★ 17,914）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
       "listed": "12-17",
-      "votes": 590,
+      "votes": 717,
       "url": "https://github.com/anthropics/rattle",
       "source": "GitHub API"
     },
@@ -2154,13 +2154,30 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 5,918）",
+      "title": "saadkamal/opensky（★ 6,050）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 237,
+      "votes": 242,
       "url": "https://github.com/saadkamal/opensky",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1500399727",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "jonathanmuller/NoModem（★ 4,194）",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "author": "jonathanmuller",
+      "pubTime": "12-17 08:51",
+      "listed": "12-17",
+      "votes": 168,
+      "url": "https://github.com/jonathanmuller/NoModem",
       "source": "GitHub API"
     },
     {
@@ -2172,30 +2189,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 3,697）",
+      "title": "lymvista/DeskDive（★ 3,833）",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "author": "lymvista",
       "pubTime": "12-15 09:45",
       "listed": "12-15",
-      "votes": 148,
+      "votes": 153,
       "url": "https://github.com/lymvista/DeskDive",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1500399727",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "jonathanmuller/NoModem（★ 3,506）",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "author": "jonathanmuller",
-      "pubTime": "12-17 08:51",
-      "listed": "12-17",
-      "votes": 140,
-      "url": "https://github.com/jonathanmuller/NoModem",
       "source": "GitHub API"
     },
     {
@@ -2206,12 +2206,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "azakhary/humanoit（★ 3,151）",
+      "title": "azakhary/humanoit（★ 3,675）",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "author": "azakhary",
       "pubTime": "12-15 16:09",
       "listed": "12-15",
-      "votes": 126,
+      "votes": 147,
       "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
@@ -2223,12 +2223,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "SirilLM/siri-llm（★ 2,162）",
+      "title": "SirilLM/siri-llm（★ 2,211）",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "author": "SirilLM",
       "pubTime": "12-16 14:01",
       "listed": "12-16",
-      "votes": 86,
+      "votes": 88,
       "url": "https://github.com/SirilLM/siri-llm",
       "source": "GitHub API"
     },
@@ -2241,12 +2241,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "nexu-io/opentv（★ 1,543）",
+      "title": "nexu-io/opentv（★ 1,587）",
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "author": "nexu-io",
       "pubTime": "12-14 16:35",
       "listed": "12-14",
-      "votes": 62,
+      "votes": 63,
       "url": "https://github.com/nexu-io/opentv",
       "source": "GitHub API"
     },
@@ -2438,50 +2438,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "burst": "爆发 ×18.1",
-      "accountsCount": 325,
-      "views24h": "530万",
-      "postsCount": 455,
+      "title": "The Wastefulness of Tech",
+      "burst": "爆发 ×3.1",
+      "accountsCount": 114,
+      "views24h": "92万",
+      "postsCount": 160,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1177 分 · 325 条讨论）。点击查看原讨论链接：https://project-elyx.github.io/ATor/",
-      "url": "https://project-elyx.github.io/ATor/",
+      "summary": "来自 Hacker News 实时热榜（204 分 · 114 条讨论）。点击查看原讨论链接：https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Muse Glimmer 1.5",
-      "burst": "爆发 ×8.5",
-      "accountsCount": 171,
-      "views24h": "248万",
-      "postsCount": 239,
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 17,
+      "views24h": "33万",
+      "postsCount": 24,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（551 分 · 171 条讨论）。点击查看原讨论链接：https://dev.meta.ai/models/muse-glimmer",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "summary": "来自 Hacker News 实时热榜（73 分 · 17 条讨论）。点击查看原讨论链接：https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "burst": "爆发 ×3.8",
-      "accountsCount": 132,
-      "views24h": "110万",
-      "postsCount": 185,
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "burst": "爆发 ×3.3",
+      "accountsCount": 66,
+      "views24h": "98万",
+      "postsCount": 92,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（245 分 · 132 条讨论）。点击查看原讨论链接：https://weirdware.io/aurora/cyberpunk-performance.html",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "来自 Hacker News 实时热榜（217 分 · 66 条讨论）。点击查看原讨论链接：https://twitter.com/mark_k/status/2134189805395120497",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "The Missing IBM Slides",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 4,
-      "views24h": "18万",
-      "postsCount": 6,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（41 分 · 4 条讨论）。点击查看原讨论链接：https://mylesmarino.com/posts/ibm",
-      "url": "https://mylesmarino.com/posts/ibm",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "burst": "爆发 ×10",
+      "accountsCount": 199,
+      "views24h": "293万",
+      "postsCount": 279,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（652 分 · 199 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50962809",
+      "url": "https://news.ycombinator.com/item?id=50962809",
       "source": "Hacker News API"
     },
     {
