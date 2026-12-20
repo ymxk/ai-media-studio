@@ -3,7 +3,7 @@
     "date": "2026-12-20",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-20 09:47",
+    "updatedAt": "12-20 15:53",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,7 +2119,7 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 33,904）",
+      "title": "walidboulanouar/freefall（★ 34,563）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
@@ -2136,12 +2136,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 21,166）",
+      "title": "anthropics/rattle（★ 22,323）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
       "listed": "12-17",
-      "votes": 847,
+      "votes": 893,
       "url": "https://github.com/anthropics/rattle",
       "source": "GitHub API"
     },
@@ -2154,12 +2154,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 6,208）",
+      "title": "saadkamal/opensky（★ 6,324）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 248,
+      "votes": 253,
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub API"
     },
@@ -2171,13 +2171,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "jonathanmuller/NoModem（★ 5,567）",
+      "title": "jonathanmuller/NoModem（★ 6,231）",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "author": "jonathanmuller",
       "pubTime": "12-17 08:51",
       "listed": "12-17",
-      "votes": 223,
+      "votes": 249,
       "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1503277210",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent"
+      ],
+      "title": "the-shop/mitnc（★ 4,666）",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "author": "the-shop",
+      "pubTime": "12-19 13:24",
+      "listed": "12-19",
+      "votes": 187,
+      "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
     {
@@ -2188,30 +2205,30 @@
       "topics": [
         "效率工具"
       ],
-      "title": "azakhary/humanoit（★ 4,188）",
+      "title": "azakhary/humanoit（★ 4,542）",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "author": "azakhary",
       "pubTime": "12-15 16:09",
       "listed": "12-15",
-      "votes": 168,
+      "votes": 182,
       "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
     {
       "id": "gh-1497571407",
-      "group": "今天",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 4,030）",
+      "title": "lymvista/DeskDive（★ 4,147）",
       "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "author": "lymvista",
       "pubTime": "12-15 09:45",
       "listed": "12-15",
-      "votes": 161,
+      "votes": 166,
       "url": "https://github.com/lymvista/DeskDive",
       "source": "GitHub API"
     },
@@ -2223,30 +2240,13 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "SirilLM/siri-llm（★ 2,259）",
+      "title": "SirilLM/siri-llm（★ 2,312）",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "author": "SirilLM",
       "pubTime": "12-16 14:01",
       "listed": "12-16",
-      "votes": 90,
+      "votes": 92,
       "url": "https://github.com/SirilLM/siri-llm",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1503277210",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent"
-      ],
-      "title": "the-shop/mitnc（★ 1,980）",
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "author": "the-shop",
-      "pubTime": "12-19 13:24",
-      "listed": "12-19",
-      "votes": 79,
-      "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Don't pay Claude API rates",
-      "burst": "爆发 ×5.9",
-      "accountsCount": 196,
-      "views24h": "172万",
-      "postsCount": 274,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（383 分 · 196 条讨论）。点击查看原讨论链接：https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "burst": "爆发 ×4.6",
+      "accountsCount": 123,
+      "views24h": "135万",
+      "postsCount": 172,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（300 分 · 123 条讨论）。点击查看原讨论链接：https://compute.cheap/models/deepseek-v4-1-flash",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "burst": "爆发 ×16.4",
-      "accountsCount": 358,
-      "views24h": "480万",
-      "postsCount": 501,
+      "burst": "爆发 ×21.1",
+      "accountsCount": 436,
+      "views24h": "618万",
+      "postsCount": 610,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1066 分 · 358 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50968353",
+      "summary": "来自 Hacker News 实时热榜（1373 分 · 436 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50968353",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "What code looks like when you're blind",
-      "burst": "爆发 ×3.1",
-      "accountsCount": 34,
-      "views24h": "92万",
-      "postsCount": 48,
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "burst": "爆发 ×3.4",
+      "accountsCount": 180,
+      "views24h": "100万",
+      "postsCount": 252,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（204 分 · 34 条讨论）。点击查看原讨论链接：https://quin.fyi/posts/what-code-looks-like.html",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "summary": "来自 Hacker News 实时热榜（222 分 · 180 条讨论）。点击查看原讨论链接：https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "burst": "爆发 ×3",
-      "accountsCount": 106,
-      "views24h": "88万",
-      "postsCount": 148,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（195 分 · 106 条讨论）。点击查看原讨论链接：https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 20,
+      "views24h": "12万",
+      "postsCount": 28,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（11 分 · 20 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50929628",
+      "url": "https://news.ycombinator.com/item?id=50929628",
       "source": "Hacker News API"
     },
     {
