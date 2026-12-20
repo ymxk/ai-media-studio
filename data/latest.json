@@ -3,7 +3,7 @@
     "date": "2026-12-20",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-21 03:14",
+    "updatedAt": "12-21 07:21",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,7 +2119,7 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 35,771）",
+      "title": "walidboulanouar/freefall（★ 36,046）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
@@ -2136,7 +2136,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 24,988）",
+      "title": "anthropics/rattle（★ 25,560）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
@@ -2153,12 +2153,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "the-shop/mitnc（★ 11,015）",
+      "title": "the-shop/mitnc（★ 11,926）",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "author": "the-shop",
       "pubTime": "12-19 13:24",
       "listed": "12-19",
-      "votes": 441,
+      "votes": 477,
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
@@ -2170,12 +2170,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "jonathanmuller/NoModem（★ 7,280）",
+      "title": "jonathanmuller/NoModem（★ 7,543）",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "author": "jonathanmuller",
       "pubTime": "12-17 08:51",
       "listed": "12-17",
-      "votes": 291,
+      "votes": 302,
       "url": "https://github.com/jonathanmuller/NoModem",
       "source": "GitHub API"
     },
@@ -2188,12 +2188,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 6,530）",
+      "title": "saadkamal/opensky（★ 6,585）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 261,
+      "votes": 263,
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub API"
     },
@@ -2205,12 +2205,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "azakhary/humanoit（★ 5,282）",
+      "title": "azakhary/humanoit（★ 5,390）",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "author": "azakhary",
       "pubTime": "12-15 16:09",
       "listed": "12-15",
-      "votes": 211,
+      "votes": 216,
       "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
@@ -2223,12 +2223,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 4,416）",
+      "title": "lymvista/DeskDive（★ 4,493）",
       "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "author": "lymvista",
       "pubTime": "12-15 09:45",
       "listed": "12-15",
-      "votes": 177,
+      "votes": 180,
       "url": "https://github.com/lymvista/DeskDive",
       "source": "GitHub API"
     },
@@ -2240,7 +2240,7 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "SirilLM/siri-llm（★ 2,381）",
+      "title": "SirilLM/siri-llm（★ 2,387）",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "author": "SirilLM",
       "pubTime": "12-16 14:01",
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "3FS: High Performance Distributed Filesystem",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 17,
-      "views24h": "31万",
-      "postsCount": 24,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（68 分 · 17 条讨论）。点击查看原讨论链接：https://github.com/deepseek-ai/3fs",
-      "url": "https://github.com/deepseek-ai/3fs",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "burst": "爆发 ×4",
+      "accountsCount": 71,
+      "views24h": "117万",
+      "postsCount": 99,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（259 分 · 71 条讨论）。点击查看原讨论链接：https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
       "title": "Mistral 5 Architecture Notes",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 2,
-      "views24h": "43万",
-      "postsCount": 5,
+      "burst": "爆发 ×4.4",
+      "accountsCount": 36,
+      "views24h": "127万",
+      "postsCount": 50,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（95 分 · 2 条讨论）。点击查看原讨论链接：https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "summary": "来自 Hacker News 实时热榜（283 分 · 36 条讨论）。点击查看原讨论链接：https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "A 17 year old macOS bug",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 1,
-      "views24h": "12万",
-      "postsCount": 5,
+      "title": "Ask HN: What are your predictions for 2027?",
+      "burst": "爆发 ×4.8",
+      "accountsCount": 737,
+      "views24h": "140万",
+      "postsCount": 1032,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（25 分 · 1 条讨论）。点击查看原讨论链接：https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "summary": "来自 Hacker News 实时热榜（310 分 · 737 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50977627",
+      "url": "https://news.ycombinator.com/item?id=50977627",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Ask HN: What are your predictions for 2027?",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
       "burst": "爆发 ×1.5",
-      "accountsCount": 131,
-      "views24h": "35万",
-      "postsCount": 183,
+      "accountsCount": 27,
+      "views24h": "41万",
+      "postsCount": 38,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（78 分 · 131 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50977627",
-      "url": "https://news.ycombinator.com/item?id=50977627",
+      "summary": "来自 Hacker News 实时热榜（92 分 · 27 条讨论）。点击查看原讨论链接：https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
       "source": "Hacker News API"
     },
     {
