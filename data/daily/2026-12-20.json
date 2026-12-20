@@ -3,7 +3,7 @@
     "date": "2026-12-20",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-20 15:53",
+    "updatedAt": "12-20 22:20",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,7 +2119,7 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 34,563）",
+      "title": "walidboulanouar/freefall（★ 35,315）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
@@ -2136,13 +2136,47 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 22,323）",
+      "title": "anthropics/rattle（★ 23,937）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
       "listed": "12-17",
-      "votes": 893,
+      "votes": 957,
       "url": "https://github.com/anthropics/rattle",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1503277210",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent"
+      ],
+      "title": "the-shop/mitnc（★ 8,547）",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "author": "the-shop",
+      "pubTime": "12-19 13:24",
+      "listed": "12-19",
+      "votes": 342,
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1500399727",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "jonathanmuller/NoModem（★ 6,847）",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "author": "jonathanmuller",
+      "pubTime": "12-17 08:51",
+      "listed": "12-17",
+      "votes": 274,
+      "url": "https://github.com/jonathanmuller/NoModem",
       "source": "GitHub API"
     },
     {
@@ -2154,47 +2188,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "saadkamal/opensky（★ 6,324）",
+      "title": "saadkamal/opensky（★ 6,439）",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "author": "saadkamal",
       "pubTime": "12-14 22:23",
       "listed": "12-14",
-      "votes": 253,
+      "votes": 258,
       "url": "https://github.com/saadkamal/opensky",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1500399727",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "jonathanmuller/NoModem（★ 6,231）",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "author": "jonathanmuller",
-      "pubTime": "12-17 08:51",
-      "listed": "12-17",
-      "votes": 249,
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1503277210",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent"
-      ],
-      "title": "the-shop/mitnc（★ 4,666）",
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "author": "the-shop",
-      "pubTime": "12-19 13:24",
-      "listed": "12-19",
-      "votes": 187,
-      "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
     {
@@ -2205,12 +2205,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "azakhary/humanoit（★ 4,542）",
+      "title": "azakhary/humanoit（★ 5,015）",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "author": "azakhary",
       "pubTime": "12-15 16:09",
       "listed": "12-15",
-      "votes": 182,
+      "votes": 201,
       "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
@@ -2223,12 +2223,12 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 4,147）",
+      "title": "lymvista/DeskDive（★ 4,311）",
       "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "author": "lymvista",
       "pubTime": "12-15 09:45",
       "listed": "12-15",
-      "votes": 166,
+      "votes": 172,
       "url": "https://github.com/lymvista/DeskDive",
       "source": "GitHub API"
     },
@@ -2240,12 +2240,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "SirilLM/siri-llm（★ 2,312）",
+      "title": "SirilLM/siri-llm（★ 2,354）",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "author": "SirilLM",
       "pubTime": "12-16 14:01",
       "listed": "12-16",
-      "votes": 92,
+      "votes": 94,
       "url": "https://github.com/SirilLM/siri-llm",
       "source": "GitHub API"
     },
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "burst": "爆发 ×4.6",
-      "accountsCount": 123,
-      "views24h": "135万",
-      "postsCount": 172,
+      "title": "Block Anthropic traffic from your websites",
+      "burst": "爆发 ×5.6",
+      "accountsCount": 190,
+      "views24h": "164万",
+      "postsCount": 266,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（300 分 · 123 条讨论）。点击查看原讨论链接：https://compute.cheap/models/deepseek-v4-1-flash",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "summary": "来自 Hacker News 实时热榜（364 分 · 190 条讨论）。点击查看原讨论链接：https://github.com/LEXUGE/robotic",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "burst": "爆发 ×21.1",
-      "accountsCount": 436,
-      "views24h": "618万",
-      "postsCount": 610,
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "burst": "爆发 ×2.4",
+      "accountsCount": 80,
+      "views24h": "71万",
+      "postsCount": 112,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1373 分 · 436 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50968353",
-      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "来自 Hacker News 实时热榜（157 分 · 80 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50975131",
+      "url": "https://news.ycombinator.com/item?id=50975131",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "burst": "爆发 ×3.4",
-      "accountsCount": 180,
-      "views24h": "100万",
-      "postsCount": 252,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "burst": "爆发 ×4.4",
+      "accountsCount": 73,
+      "views24h": "129万",
+      "postsCount": 102,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（222 分 · 180 条讨论）。点击查看原讨论链接：https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "来自 Hacker News 实时热榜（286 分 · 73 条讨论）。点击查看原讨论链接：https://colinhacks.com/essays/typescript-content-mappers",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "The reconstructed Simula 1986 standard is now available",
+      "title": "40C3 – Schedule Calendar",
       "burst": "爆发 ×1.5",
-      "accountsCount": 20,
-      "views24h": "12万",
-      "postsCount": 28,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（11 分 · 20 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50929628",
-      "url": "https://news.ycombinator.com/item?id=50929628",
+      "accountsCount": 2,
+      "views24h": "25万",
+      "postsCount": 5,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（55 分 · 2 条讨论）。点击查看原讨论链接：https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
       "source": "Hacker News API"
     },
     {
