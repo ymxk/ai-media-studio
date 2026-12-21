@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-21 07:21",
+    "updatedAt": "12-21 13:14",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,7 +2119,7 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "walidboulanouar/freefall（★ 36,046）",
+      "title": "walidboulanouar/freefall（★ 36,669）",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "author": "walidboulanouar",
       "pubTime": "12-15 00:03",
@@ -2136,7 +2136,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 25,560）",
+      "title": "anthropics/rattle（★ 26,614）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
@@ -2153,12 +2153,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "the-shop/mitnc（★ 11,926）",
+      "title": "the-shop/mitnc（★ 14,611）",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "author": "the-shop",
       "pubTime": "12-19 13:24",
       "listed": "12-19",
-      "votes": 477,
+      "votes": 584,
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
@@ -2170,31 +2170,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "jonathanmuller/NoModem（★ 7,543）",
+      "title": "jonathanmuller/NoModem（★ 7,955）",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "author": "jonathanmuller",
       "pubTime": "12-17 08:51",
       "listed": "12-17",
-      "votes": 302,
+      "votes": 318,
       "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1496974666",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "AI 模型"
-      ],
-      "title": "saadkamal/opensky（★ 6,585）",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "author": "saadkamal",
-      "pubTime": "12-14 22:23",
-      "listed": "12-14",
-      "votes": 263,
-      "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub API"
     },
     {
@@ -2205,17 +2187,52 @@
       "topics": [
         "效率工具"
       ],
-      "title": "azakhary/humanoit（★ 5,390）",
+      "title": "azakhary/humanoit（★ 5,595）",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "author": "azakhary",
       "pubTime": "12-15 16:09",
       "listed": "12-15",
-      "votes": 216,
+      "votes": 224,
       "url": "https://github.com/azakhary/humanoit",
       "source": "GitHub API"
     },
     {
       "id": "gh-1497571407",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "AI 模型"
+      ],
+      "title": "lymvista/DeskDive（★ 4,611）",
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "author": "lymvista",
+      "pubTime": "12-15 09:45",
+      "listed": "12-15",
+      "votes": 184,
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1504742978",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "视频生成"
+      ],
+      "title": "ChipBeeRegister/Lossless-Scaling-2026（★ 2,865）",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "author": "ChipBeeRegister",
+      "pubTime": "12-20 19:19",
+      "listed": "12-20",
+      "votes": 115,
+      "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1502548912",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
@@ -2223,30 +2240,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "lymvista/DeskDive（★ 4,493）",
-      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "author": "lymvista",
-      "pubTime": "12-15 09:45",
-      "listed": "12-15",
-      "votes": 180,
-      "url": "https://github.com/lymvista/DeskDive",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1499319429",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "SirilLM/siri-llm（★ 2,387）",
-      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "author": "SirilLM",
-      "pubTime": "12-16 14:01",
-      "listed": "12-16",
-      "votes": 95,
-      "url": "https://github.com/SirilLM/siri-llm",
+      "title": "Bndrwe/bob（★ 2,488）",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
+      "author": "Bndrwe",
+      "pubTime": "12-18 20:56",
+      "listed": "12-18",
+      "votes": 100,
+      "url": "https://github.com/Bndrwe/bob",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "burst": "爆发 ×4",
-      "accountsCount": 71,
-      "views24h": "117万",
-      "postsCount": 99,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（259 分 · 71 条讨论）。点击查看原讨论链接：https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "Goodbye, Anthropic",
+      "burst": "爆发 ×11.8",
+      "accountsCount": 350,
+      "views24h": "345万",
+      "postsCount": 490,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（767 分 · 350 条讨论）。点击查看原讨论链接：https://verne.sh/goodbye-anthropic/",
+      "url": "https://verne.sh/goodbye-anthropic/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Mistral 5 Architecture Notes",
-      "burst": "爆发 ×4.4",
-      "accountsCount": 36,
-      "views24h": "127万",
-      "postsCount": 50,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（283 分 · 36 条讨论）。点击查看原讨论链接：https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "burst": "爆发 ×5.8",
+      "accountsCount": 115,
+      "views24h": "168万",
+      "postsCount": 161,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（374 分 · 115 条讨论）。点击查看原讨论链接：https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Ask HN: What are your predictions for 2027?",
-      "burst": "爆发 ×4.8",
-      "accountsCount": 737,
-      "views24h": "140万",
-      "postsCount": 1032,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（310 分 · 737 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=50977627",
-      "url": "https://news.ycombinator.com/item?id=50977627",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "burst": "爆发 ×2",
+      "accountsCount": 59,
+      "views24h": "59万",
+      "postsCount": 83,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（131 分 · 59 条讨论）。点击查看原讨论链接：https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
       "burst": "爆发 ×1.5",
-      "accountsCount": 27,
-      "views24h": "41万",
-      "postsCount": 38,
+      "accountsCount": 39,
+      "views24h": "21万",
+      "postsCount": 55,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（92 分 · 27 条讨论）。点击查看原讨论链接：https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "summary": "来自 Hacker News 实时热榜（46 分 · 39 条讨论）。点击查看原讨论链接：https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
       "source": "Hacker News API"
     },
     {
