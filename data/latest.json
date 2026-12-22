@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-22 06:29",
+    "updatedAt": "12-22 11:47",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,24 +2111,6 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1497050842",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "AI 模型"
-      ],
-      "title": "walidboulanouar/freefall（★ 38,436）",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "author": "walidboulanouar",
-      "pubTime": "12-15 00:03",
-      "listed": "12-15",
-      "votes": 999,
-      "url": "https://github.com/walidboulanouar/freefall",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1500835946",
       "group": "今天",
       "type": "开源",
@@ -2136,7 +2118,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 29,454）",
+      "title": "anthropics/rattle（★ 30,022）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
@@ -2153,12 +2135,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "the-shop/mitnc（★ 19,337）",
+      "title": "the-shop/mitnc（★ 19,989）",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "author": "the-shop",
       "pubTime": "12-19 13:24",
       "listed": "12-19",
-      "votes": 773,
+      "votes": 800,
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
@@ -2170,83 +2152,100 @@
       "topics": [
         "开源工具"
       ],
-      "title": "jonathanmuller/NoModem（★ 9,426）",
+      "title": "jonathanmuller/NoModem（★ 9,717）",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "author": "jonathanmuller",
       "pubTime": "12-17 08:51",
       "listed": "12-17",
-      "votes": 377,
+      "votes": 389,
       "url": "https://github.com/jonathanmuller/NoModem",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1498030094",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "效率工具"
-      ],
-      "title": "azakhary/humanoit（★ 6,198）",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "author": "azakhary",
-      "pubTime": "12-15 16:09",
-      "listed": "12-15",
-      "votes": 248,
-      "url": "https://github.com/azakhary/humanoit",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1497571407",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "AI 模型"
-      ],
-      "title": "lymvista/DeskDive（★ 4,954）",
-      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "author": "lymvista",
-      "pubTime": "12-15 09:45",
-      "listed": "12-15",
-      "votes": 198,
-      "url": "https://github.com/lymvista/DeskDive",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1502548912",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent",
         "AI 模型"
       ],
-      "title": "Bndrwe/bob（★ 2,805）",
+      "title": "Bndrwe/bob（★ 2,857）",
       "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
       "author": "Bndrwe",
       "pubTime": "12-18 20:56",
       "listed": "12-18",
-      "votes": 112,
+      "votes": 114,
       "url": "https://github.com/Bndrwe/bob",
       "source": "GitHub API"
     },
     {
       "id": "gh-1499332805",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release（★ 2,853）",
+      "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "author": "GuangYiDing",
+      "pubTime": "12-16 14:12",
+      "listed": "12-16",
+      "votes": 114,
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1499319429",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "SirilLM/siri-llm（★ 2,527）",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "author": "SirilLM",
+      "pubTime": "12-16 14:01",
+      "listed": "12-16",
+      "votes": 101,
+      "url": "https://github.com/SirilLM/siri-llm",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1499823223",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release（★ 2,570）",
-      "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "author": "GuangYiDing",
-      "pubTime": "12-16 14:12",
+      "title": "emberian/swarmholler（★ 2,311）",
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "author": "emberian",
+      "pubTime": "12-16 21:24",
       "listed": "12-16",
-      "votes": 103,
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "votes": 92,
+      "url": "https://github.com/emberian/swarmholler",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1501091344",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型",
+        "视频生成"
+      ],
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator（★ 2,228）",
+      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "author": "julianpatrick73",
+      "pubTime": "12-17 18:51",
+      "listed": "12-17",
+      "votes": 89,
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "burst": "爆发 ×11.3",
-      "accountsCount": 712,
-      "views24h": "330万",
-      "postsCount": 997,
+      "title": "Opus 5.6 can't write a tokenizer",
+      "burst": "爆发 ×16.9",
+      "accountsCount": 339,
+      "views24h": "495万",
+      "postsCount": 475,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（733 分 · 712 条讨论）。点击查看原讨论链接：https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "来自 Hacker News 实时热榜（1100 分 · 339 条讨论）。点击查看原讨论链接：https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "burst": "爆发 ×4.1",
-      "accountsCount": 82,
-      "views24h": "121万",
-      "postsCount": 115,
+      "title": "Kimi K3.2 Flash",
+      "burst": "爆发 ×3",
+      "accountsCount": 60,
+      "views24h": "89万",
+      "postsCount": 84,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（268 分 · 82 条讨论）。点击查看原讨论链接：https://www.jonat.li/writing/share-your-traces",
-      "url": "https://www.jonat.li/writing/share-your-traces",
+      "summary": "来自 Hacker News 实时热榜（197 分 · 60 条讨论）。点击查看原讨论链接：https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Starship Flight 16",
-      "burst": "爆发 ×1.9",
-      "accountsCount": 39,
-      "views24h": "57万",
-      "postsCount": 55,
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "burst": "爆发 ×1.8",
+      "accountsCount": 55,
+      "views24h": "54万",
+      "postsCount": 77,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（126 分 · 39 条讨论）。点击查看原讨论链接：https://www.spacex.com/launches/starship-flight-16",
-      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "summary": "来自 Hacker News 实时热榜（120 分 · 55 条讨论）。点击查看原讨论链接：https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Pi Roam",
-      "burst": "爆发 ×8.9",
-      "accountsCount": 170,
-      "views24h": "261万",
-      "postsCount": 238,
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "burst": "爆发 ×16",
+      "accountsCount": 1201,
+      "views24h": "469万",
+      "postsCount": 1681,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（580 分 · 170 条讨论）。点击查看原讨论链接：https://pi.dev/roam",
-      "url": "https://pi.dev/roam",
+      "summary": "来自 Hacker News 实时热榜（1042 分 · 1201 条讨论）。点击查看原讨论链接：https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News API"
     },
     {
