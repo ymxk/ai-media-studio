@@ -3,7 +3,7 @@
     "date": "2026-12-22",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-22 11:47",
+    "updatedAt": "12-22 19:19",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,7 +2118,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 30,022）",
+      "title": "anthropics/rattle（★ 30,771）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
@@ -2135,12 +2135,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "the-shop/mitnc（★ 19,989）",
+      "title": "the-shop/mitnc（★ 20,991）",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "author": "the-shop",
       "pubTime": "12-19 13:24",
       "listed": "12-19",
-      "votes": 800,
+      "votes": 840,
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
@@ -2152,13 +2152,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "jonathanmuller/NoModem（★ 9,717）",
+      "title": "jonathanmuller/NoModem（★ 10,157）",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "author": "jonathanmuller",
       "pubTime": "12-17 08:51",
       "listed": "12-17",
-      "votes": 389,
+      "votes": 406,
       "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1499332805",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release（★ 3,140）",
+      "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "author": "GuangYiDing",
+      "pubTime": "12-16 14:12",
+      "listed": "12-16",
+      "votes": 126,
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "source": "GitHub API"
     },
     {
@@ -2170,30 +2187,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "Bndrwe/bob（★ 2,857）",
-      "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "title": "Bndrwe/bob（★ 2,933）",
+      "desc": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
       "author": "Bndrwe",
       "pubTime": "12-18 20:56",
       "listed": "12-18",
-      "votes": 114,
+      "votes": 117,
       "url": "https://github.com/Bndrwe/bob",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1499332805",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release（★ 2,853）",
-      "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "author": "GuangYiDing",
-      "pubTime": "12-16 14:12",
-      "listed": "12-16",
-      "votes": 114,
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "source": "GitHub API"
     },
     {
@@ -2204,12 +2204,12 @@
       "topics": [
         "AI 模型"
       ],
-      "title": "SirilLM/siri-llm（★ 2,527）",
+      "title": "SirilLM/siri-llm（★ 2,578）",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "author": "SirilLM",
       "pubTime": "12-16 14:01",
       "listed": "12-16",
-      "votes": 101,
+      "votes": 103,
       "url": "https://github.com/SirilLM/siri-llm",
       "source": "GitHub API"
     },
@@ -2221,12 +2221,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "emberian/swarmholler（★ 2,311）",
+      "title": "emberian/swarmholler（★ 2,351）",
       "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
       "author": "emberian",
       "pubTime": "12-16 21:24",
       "listed": "12-16",
-      "votes": 92,
+      "votes": 94,
       "url": "https://github.com/emberian/swarmholler",
       "source": "GitHub API"
     },
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Opus 5.6 can't write a tokenizer",
-      "burst": "爆发 ×16.9",
-      "accountsCount": 339,
-      "views24h": "495万",
-      "postsCount": 475,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1100 分 · 339 条讨论）。点击查看原讨论链接：https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "burst": "爆发 ×11",
+      "accountsCount": 181,
+      "views24h": "321万",
+      "postsCount": 253,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（713 分 · 181 条讨论）。点击查看原讨论链接：https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Kimi K3.2 Flash",
-      "burst": "爆发 ×3",
-      "accountsCount": 60,
-      "views24h": "89万",
-      "postsCount": 84,
+      "title": "\"I can't give you that tokenizer\"",
+      "burst": "爆发 ×33.8",
+      "accountsCount": 629,
+      "views24h": "987万",
+      "postsCount": 881,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（197 分 · 60 条讨论）。点击查看原讨论链接：https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "summary": "来自 Hacker News 实时热榜（2194 分 · 629 条讨论）。点击查看原讨论链接：https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "burst": "爆发 ×1.8",
-      "accountsCount": 55,
-      "views24h": "54万",
-      "postsCount": 77,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（120 分 · 55 条讨论）。点击查看原讨论链接：https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "burst": "爆发 ×3.6",
+      "accountsCount": 92,
+      "views24h": "105万",
+      "postsCount": 129,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（234 分 · 92 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51004044",
+      "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "burst": "爆发 ×16",
-      "accountsCount": 1201,
-      "views24h": "469万",
-      "postsCount": 1681,
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "burst": "爆发 ×11.4",
+      "accountsCount": 324,
+      "views24h": "335万",
+      "postsCount": 454,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1042 分 · 1201 条讨论）。点击查看原讨论链接：https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "来自 Hacker News 实时热榜（744 分 · 324 条讨论）。点击查看原讨论链接：https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "source": "Hacker News API"
     },
     {
