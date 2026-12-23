@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-23 03:08",
+    "updatedAt": "12-23 08:20",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,7 +2118,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anthropics/rattle（★ 31,315）",
+      "title": "anthropics/rattle（★ 31,502）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "anthropics",
       "pubTime": "12-17 15:10",
@@ -2135,12 +2135,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "the-shop/mitnc（★ 21,694）",
+      "title": "the-shop/mitnc（★ 21,989）",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "author": "the-shop",
       "pubTime": "12-19 13:24",
       "listed": "12-19",
-      "votes": 868,
+      "votes": 880,
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
@@ -2152,30 +2152,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "jonathanmuller/NoModem（★ 10,458）",
+      "title": "jonathanmuller/NoModem（★ 10,582）",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "author": "jonathanmuller",
       "pubTime": "12-17 08:51",
       "listed": "12-17",
-      "votes": 418,
+      "votes": 423,
       "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1499332805",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release（★ 3,264）",
-      "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "author": "GuangYiDing",
-      "pubTime": "12-16 14:12",
-      "listed": "12-16",
-      "votes": 131,
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "source": "GitHub API"
     },
     {
@@ -2187,64 +2170,83 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "Bndrwe/bob（★ 3,006）",
+      "title": "Bndrwe/bob（★ 3,049）",
       "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "author": "Bndrwe",
       "pubTime": "12-18 20:56",
       "listed": "12-18",
-      "votes": 120,
+      "votes": 122,
       "url": "https://github.com/Bndrwe/bob",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1499319429",
+      "id": "gh-1505220364",
       "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "AI 模型"
-      ],
-      "title": "SirilLM/siri-llm（★ 2,619）",
-      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "author": "SirilLM",
-      "pubTime": "12-16 14:01",
-      "listed": "12-16",
-      "votes": 105,
-      "url": "https://github.com/SirilLM/siri-llm",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1499823223",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
         "开源工具"
       ],
-      "title": "emberian/swarmholler（★ 2,400）",
-      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "author": "emberian",
-      "pubTime": "12-16 21:24",
-      "listed": "12-16",
-      "votes": 96,
-      "url": "https://github.com/emberian/swarmholler",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1505220364",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "21ar/open-ui（★ 2,366）",
+      "title": "21ar/open-ui（★ 2,687）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "21ar",
       "pubTime": "12-21 06:15",
       "listed": "12-21",
-      "votes": 95,
+      "votes": 107,
       "url": "https://github.com/21ar/open-ui",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1501091344",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型",
+        "视频生成"
+      ],
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator（★ 2,234）",
+      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "author": "julianpatrick73",
+      "pubTime": "12-17 18:51",
+      "listed": "12-17",
+      "votes": 89,
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1503106147",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "效率工具"
+      ],
+      "title": "khanhduytran0/3uFPSync（★ 2,040）",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "author": "khanhduytran0",
+      "pubTime": "12-19 10:07",
+      "listed": "12-19",
+      "votes": 82,
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1503702522",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "AI 模型"
+      ],
+      "title": "Sudhendra/pretrain-index（★ 1,732）",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "author": "Sudhendra",
+      "pubTime": "12-19 21:14",
+      "listed": "12-19",
+      "votes": 69,
+      "url": "https://github.com/Sudhendra/pretrain-index",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "burst": "爆发 ×11.2",
-      "accountsCount": 141,
-      "views24h": "326万",
-      "postsCount": 197,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（725 分 · 141 条讨论）。点击查看原讨论链接：https://mistral.ai/news/mistral-discovery/",
-      "url": "https://mistral.ai/news/mistral-discovery/",
+      "title": "Starship Caught",
+      "burst": "爆发 ×13.6",
+      "accountsCount": 495,
+      "views24h": "397万",
+      "postsCount": 693,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（883 分 · 495 条讨论）。点击查看原讨论链接：https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "burst": "爆发 ×2.2",
-      "accountsCount": 58,
-      "views24h": "66万",
-      "postsCount": 81,
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "burst": "爆发 ×4.8",
+      "accountsCount": 124,
+      "views24h": "140万",
+      "postsCount": 174,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（146 分 · 58 条讨论）。点击查看原讨论链接：https://www.garygitton.com/notes/rattle-lineage-audit",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "summary": "来自 Hacker News 实时热榜（311 分 · 124 条讨论）。点击查看原讨论链接：https://openrouter.ai/blog/announcements/verified-zdr/",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 10,
-      "views24h": "21万",
-      "postsCount": 14,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（47 分 · 10 条讨论）。点击查看原讨论链接：https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
-      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "burst": "爆发 ×19.2",
+      "accountsCount": 254,
+      "views24h": "563万",
+      "postsCount": 356,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（1251 分 · 254 条讨论）。点击查看原讨论链接：https://mistral.ai/news/mistral-discovery/",
+      "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "burst": "爆发 ×5.9",
-      "accountsCount": 106,
-      "views24h": "172万",
-      "postsCount": 148,
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "burst": "爆发 ×5.7",
+      "accountsCount": 45,
+      "views24h": "166万",
+      "postsCount": 63,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（383 分 · 106 条讨论）。点击查看原讨论链接：https://www.intechopen.com/chapters/1241764",
-      "url": "https://www.intechopen.com/chapters/1241764",
+      "summary": "来自 Hacker News 实时热榜（369 分 · 45 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51008888",
+      "url": "https://news.ycombinator.com/item?id=51008888",
       "source": "Hacker News API"
     },
     {
