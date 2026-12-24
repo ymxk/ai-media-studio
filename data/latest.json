@@ -3,7 +3,7 @@
     "date": "2026-12-24",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-25 00:20",
+    "updatedAt": "12-25 05:55",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "the-shop/mitnc（★ 23,977）",
+      "title": "the-shop/mitnc（★ 24,065）",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "author": "the-shop",
       "pubTime": "12-19 13:24",
       "listed": "12-19",
-      "votes": 959,
+      "votes": 963,
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
@@ -2135,12 +2135,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "21ar/open-ui（★ 4,076）",
+      "title": "21ar/open-ui（★ 4,187）",
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "author": "21ar",
       "pubTime": "12-21 06:15",
       "listed": "12-21",
-      "votes": 163,
+      "votes": 167,
       "url": "https://github.com/21ar/open-ui",
       "source": "GitHub API"
     },
@@ -2153,30 +2153,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "Bndrwe/bob（★ 3,765）",
+      "title": "Bndrwe/bob（★ 3,812）",
       "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "author": "Bndrwe",
       "pubTime": "12-18 20:56",
       "listed": "12-18",
-      "votes": 151,
+      "votes": 152,
       "url": "https://github.com/Bndrwe/bob",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1502197773",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "AI 模型"
-      ],
-      "title": "Taichu-AI/ZDTaichu5.1-4B（★ 2,521）",
-      "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-      "author": "Taichu-AI",
-      "pubTime": "12-18 15:11",
-      "listed": "12-18",
-      "votes": 101,
-      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
       "source": "GitHub API"
     },
     {
@@ -2187,13 +2170,30 @@
       "topics": [
         "Agent"
       ],
-      "title": "PycKamil/skyfall（★ 2,507）",
+      "title": "PycKamil/skyfall（★ 2,623）",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "author": "PycKamil",
       "pubTime": "12-19 22:45",
       "listed": "12-19",
-      "votes": 100,
+      "votes": 105,
       "url": "https://github.com/PycKamil/skyfall",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1502197773",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "AI 模型"
+      ],
+      "title": "Taichu-AI/ZDTaichu5.1-4B（★ 2,517）",
+      "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "author": "Taichu-AI",
+      "pubTime": "12-18 15:11",
+      "listed": "12-18",
+      "votes": 101,
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
       "source": "GitHub API"
     },
     {
@@ -2204,13 +2204,30 @@
       "topics": [
         "效率工具"
       ],
-      "title": "khanhduytran0/3uFPSync（★ 2,136）",
+      "title": "khanhduytran0/3uFPSync（★ 2,150）",
       "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "author": "khanhduytran0",
       "pubTime": "12-19 10:07",
       "listed": "12-19",
-      "votes": 85,
+      "votes": 86,
       "url": "https://github.com/khanhduytran0/3uFPSync",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1509831685",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "视频生成"
+      ],
+      "title": "cvhris144/uncensored-ai-photo-video-generators（★ 1,974）",
+      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "author": "cvhris144",
+      "pubTime": "12-24 08:25",
+      "listed": "12-24",
+      "votes": 79,
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
       "source": "GitHub API"
     },
     {
@@ -2222,30 +2239,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "Sudhendra/pretrain-index（★ 1,792）",
+      "title": "Sudhendra/pretrain-index（★ 1,794）",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "author": "Sudhendra",
       "pubTime": "12-19 21:14",
       "listed": "12-19",
       "votes": 72,
       "url": "https://github.com/Sudhendra/pretrain-index",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1509831685",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "视频生成"
-      ],
-      "title": "cvhris144/uncensored-ai-photo-video-generators（★ 1,712）",
-      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-      "author": "cvhris144",
-      "pubTime": "12-24 08:25",
-      "listed": "12-24",
-      "votes": 68,
-      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "burst": "爆发 ×15.3",
-      "accountsCount": 510,
-      "views24h": "449万",
-      "postsCount": 714,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（997 分 · 510 条讨论）。点击查看原讨论链接：https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "burst": "爆发 ×3.6",
+      "accountsCount": 69,
+      "views24h": "104万",
+      "postsCount": 97,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（231 分 · 69 条讨论）。点击查看原讨论链接：https://github.com/openai/codex/issues/70477",
+      "url": "https://github.com/openai/codex/issues/70477",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "burst": "爆发 ×9.4",
-      "accountsCount": 378,
-      "views24h": "274万",
-      "postsCount": 529,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "burst": "爆发 ×9.8",
+      "accountsCount": 259,
+      "views24h": "287万",
+      "postsCount": 363,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（609 分 · 378 条讨论）。点击查看原讨论链接：https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "来自 Hacker News 实时热榜（637 分 · 259 条讨论）。点击查看原讨论链接：https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "The Hackintosh Is Back",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 10,
-      "views24h": "29万",
-      "postsCount": 14,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（64 分 · 10 条讨论）。点击查看原讨论链接：https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "title": "Getting Started with Open Models",
+      "burst": "爆发 ×5.3",
+      "accountsCount": 45,
+      "views24h": "155万",
+      "postsCount": 63,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（344 分 · 45 条讨论）。点击查看原讨论链接：https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Meta Glasses Banned in the Netherlands",
-      "burst": "爆发 ×7.8",
-      "accountsCount": 89,
-      "views24h": "227万",
-      "postsCount": 125,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "burst": "爆发 ×5.3",
+      "accountsCount": 163,
+      "views24h": "156万",
+      "postsCount": 228,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（505 分 · 89 条讨论）。点击查看原讨论链接：https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "summary": "来自 Hacker News 实时热榜（346 分 · 163 条讨论）。点击查看原讨论链接：https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News API"
     },
     {
