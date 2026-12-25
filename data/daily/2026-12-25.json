@@ -3,7 +3,7 @@
     "date": "2026-12-25",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-26 01:37",
+    "updatedAt": "12-26 06:44",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "the-shop/mitnc（★ 24,634）",
+      "title": "the-shop/mitnc（★ 24,684）",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "author": "the-shop",
       "pubTime": "12-19 13:24",
       "listed": "12-19",
-      "votes": 985,
+      "votes": 987,
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "yetone/alma（★ 4,532）",
+      "title": "yetone/alma（★ 4,764）",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "author": "yetone",
       "pubTime": "12-24 12:09",
       "listed": "12-24",
-      "votes": 181,
+      "votes": 191,
       "url": "https://github.com/yetone/alma",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "21ar/open-ui（★ 4,531）",
+      "title": "21ar/open-ui（★ 4,589）",
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "author": "21ar",
       "pubTime": "12-21 06:15",
       "listed": "12-21",
-      "votes": 181,
+      "votes": 184,
       "url": "https://github.com/21ar/open-ui",
       "source": "GitHub API"
     },
@@ -2170,12 +2170,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "PycKamil/skyfall（★ 2,870）",
+      "title": "PycKamil/skyfall（★ 2,911）",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "author": "PycKamil",
       "pubTime": "12-19 22:45",
       "listed": "12-19",
-      "votes": 115,
+      "votes": 116,
       "url": "https://github.com/PycKamil/skyfall",
       "source": "GitHub API"
     },
@@ -2187,24 +2187,41 @@
       "topics": [
         "视频生成"
       ],
-      "title": "cvhris144/uncensored-ai-photo-video-generators（★ 2,466）",
+      "title": "cvhris144/uncensored-ai-photo-video-generators（★ 2,552）",
       "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
       "author": "cvhris144",
       "pubTime": "12-24 08:25",
       "listed": "12-24",
-      "votes": 99,
+      "votes": 102,
       "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1503106147",
+      "id": "gh-1510691550",
       "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "效率工具"
       ],
-      "title": "khanhduytran0/3uFPSync（★ 2,178）",
+      "title": "fursonek/smooth（★ 2,516）",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "author": "fursonek",
+      "pubTime": "12-24 22:29",
+      "listed": "12-24",
+      "votes": 101,
+      "url": "https://github.com/fursonek/smooth",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1503106147",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "效率工具"
+      ],
+      "title": "khanhduytran0/3uFPSync（★ 2,180）",
       "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "author": "khanhduytran0",
       "pubTime": "12-19 10:07",
@@ -2222,30 +2239,13 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "Sudhendra/pretrain-index（★ 1,806）",
+      "title": "Sudhendra/pretrain-index（★ 1,809）",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "author": "Sudhendra",
       "pubTime": "12-19 21:14",
       "listed": "12-19",
       "votes": 72,
       "url": "https://github.com/Sudhendra/pretrain-index",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1503565304",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "RitOnchain/opentick（★ 1,583）",
-      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-      "author": "RitOnchain",
-      "pubTime": "12-19 18:23",
-      "listed": "12-19",
-      "votes": 63,
-      "url": "https://github.com/RitOnchain/opentick",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Found a backdoor on my NixOS laptop",
-      "burst": "爆发 ×4",
-      "accountsCount": 148,
-      "views24h": "118万",
-      "postsCount": 207,
+      "title": "Freenet 1.0",
+      "burst": "爆发 ×7.7",
+      "accountsCount": 165,
+      "views24h": "225万",
+      "postsCount": 231,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（263 分 · 148 条讨论）。点击查看原讨论链接：https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "summary": "来自 Hacker News 实时热榜（501 分 · 165 条讨论）。点击查看原讨论链接：https://freenet.org/about/news/freenet-1-0/",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "The Grug Brained Developer (2022)",
-      "burst": "爆发 ×5.9",
-      "accountsCount": 130,
-      "views24h": "172万",
-      "postsCount": 182,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（382 分 · 130 条讨论）。点击查看原讨论链接：https://grugbrain.dev/",
-      "url": "https://grugbrain.dev/",
+      "title": "I Built a Ruby Compiler",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 43,
+      "views24h": "28万",
+      "postsCount": 60,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（63 分 · 43 条讨论）。点击查看原讨论链接：https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Inference Cooperative is AI under users' control",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 11,
-      "views24h": "28万",
-      "postsCount": 15,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（62 分 · 11 条讨论）。点击查看原讨论链接：https://docs.inference.coop/",
+      "title": "Inference Cooperative",
+      "burst": "爆发 ×3.8",
+      "accountsCount": 92,
+      "views24h": "110万",
+      "postsCount": 129,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（245 分 · 92 条讨论）。点击查看原讨论链接：https://docs.inference.coop/",
       "url": "https://docs.inference.coop/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "burst": "爆发 ×1.5",
-      "accountsCount": 66,
-      "views24h": "41万",
-      "postsCount": 92,
+      "accountsCount": 13,
+      "views24h": "27万",
+      "postsCount": 18,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（91 分 · 66 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51050528",
-      "url": "https://news.ycombinator.com/item?id=51050528",
+      "summary": "来自 Hacker News 实时热榜（60 分 · 13 条讨论）。点击查看原讨论链接：https://github.com/daedlock/hyperbox",
+      "url": "https://github.com/daedlock/hyperbox",
       "source": "Hacker News API"
     },
     {
