@@ -3,7 +3,7 @@
     "date": "2026-12-26",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-26 17:42",
+    "updatedAt": "12-27 00:13",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2119,30 +2119,13 @@
         "Agent",
         "效率工具"
       ],
-      "title": "yetone/alma（★ 5,628）",
+      "title": "yetone/alma（★ 6,014）",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "author": "yetone",
       "pubTime": "12-24 12:09",
       "listed": "12-24",
-      "votes": 225,
+      "votes": 241,
       "url": "https://github.com/yetone/alma",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1505220364",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "21ar/open-ui（★ 4,786）",
-      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "author": "21ar",
-      "pubTime": "12-21 06:15",
-      "listed": "12-21",
-      "votes": 191,
-      "url": "https://github.com/21ar/open-ui",
       "source": "GitHub API"
     },
     {
@@ -2153,13 +2136,65 @@
       "topics": [
         "效率工具"
       ],
-      "title": "fursonek/smooth（★ 4,120）",
+      "title": "fursonek/smooth（★ 5,349）",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "author": "fursonek",
       "pubTime": "12-24 22:29",
       "listed": "12-24",
-      "votes": 165,
+      "votes": 214,
       "url": "https://github.com/fursonek/smooth",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1505220364",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "21ar/open-ui（★ 4,881）",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "author": "21ar",
+      "pubTime": "12-21 06:15",
+      "listed": "12-21",
+      "votes": 195,
+      "url": "https://github.com/21ar/open-ui",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1511861985",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "anomalyco/bloodshot（★ 2,138）",
+      "desc": "A code-first film studio written in Blood",
+      "author": "anomalyco",
+      "pubTime": "12-25 22:13",
+      "listed": "12-25",
+      "votes": 86,
+      "url": "https://github.com/anomalyco/bloodshot",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1509859313",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "视频生成",
+        "效率工具"
+      ],
+      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter（★ 1,597）",
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "author": "arezoumarita2-spec",
+      "pubTime": "12-24 08:52",
+      "listed": "12-24",
+      "votes": 64,
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
       "source": "GitHub API"
     },
     {
@@ -2171,82 +2206,47 @@
         "Agent",
         "AI 模型"
       ],
-      "title": "vunokfertoas/codex-jailbreak（★ 1,585）",
+      "title": "vunokfertoas/codex-jailbreak（★ 1,588）",
       "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
       "author": "vunokfertoas",
       "pubTime": "12-21 22:18",
       "listed": "12-21",
-      "votes": 63,
+      "votes": 64,
       "url": "https://github.com/vunokfertoas/codex-jailbreak",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1505450793",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "whstudio123/ChipCell（★ 1,211）",
-      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-      "author": "whstudio123",
-      "pubTime": "12-21 10:00",
-      "listed": "12-21",
-      "votes": 48,
-      "url": "https://github.com/whstudio123/ChipCell",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1509446859",
-      "group": "今天",
+      "id": "gh-1511877451",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "Agent"
       ],
-      "title": "adaptyteam/paywall-expert（★ 1,207）",
-      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "author": "adaptyteam",
-      "pubTime": "12-24 01:17",
-      "listed": "12-24",
-      "votes": 48,
-      "url": "https://github.com/adaptyteam/paywall-expert",
+      "title": "context-dot-dev/blood-browser（★ 1,499）",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "author": "context-dot-dev",
+      "pubTime": "12-25 22:36",
+      "listed": "12-25",
+      "votes": 60,
+      "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1506359328",
+      "id": "gh-1505450793",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "效率工具"
+        "开源工具"
       ],
-      "title": "khang99kl/ai-pentest（★ 1,193）",
-      "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-      "author": "khang99kl",
-      "pubTime": "12-22 00:14",
-      "listed": "12-22",
-      "votes": 48,
-      "url": "https://github.com/khang99kl/ai-pentest",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1504593201",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "效率工具"
-      ],
-      "title": "qybaihe/skyphone（★ 1,182）",
-      "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "author": "qybaihe",
-      "pubTime": "12-20 16:38",
-      "listed": "12-20",
-      "votes": 47,
-      "url": "https://github.com/qybaihe/skyphone",
+      "title": "whstudio123/ChipCell（★ 1,225）",
+      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "author": "whstudio123",
+      "pubTime": "12-21 10:00",
+      "listed": "12-21",
+      "votes": 49,
+      "url": "https://github.com/whstudio123/ChipCell",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Freenet 1.0",
-      "burst": "爆发 ×16.8",
-      "accountsCount": 366,
-      "views24h": "490万",
-      "postsCount": 512,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1089 分 · 366 条讨论）。点击查看原讨论链接：https://freenet.org/about/news/freenet-1-0/",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 31,
+      "views24h": "29万",
+      "postsCount": 43,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（64 分 · 31 条讨论）。点击查看原讨论链接：https://github.com/CyberTofue/Superintelligence-1",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "burst": "爆发 ×6.2",
-      "accountsCount": 634,
-      "views24h": "181万",
-      "postsCount": 888,
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 31,
+      "views24h": "19万",
+      "postsCount": 43,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（403 分 · 634 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51053147",
-      "url": "https://news.ycombinator.com/item?id=51053147",
+      "summary": "来自 Hacker News 实时热榜（43 分 · 31 条讨论）。点击查看原讨论链接：https://status.gem.com",
+      "url": "https://status.gem.com",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Happy Eyeballs v3 in Firefox",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 13,
-      "views24h": "12万",
-      "postsCount": 18,
+      "title": "Simpler, Faster, Alternative to Nix",
+      "burst": "爆发 ×2.6",
+      "accountsCount": 85,
+      "views24h": "75万",
+      "postsCount": 119,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（25 分 · 13 条讨论）。点击查看原讨论链接：https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "summary": "来自 Hacker News 实时热榜（166 分 · 85 条讨论）。点击查看原讨论链接：https://namios.dev/#",
+      "url": "https://namios.dev/#",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "title": "Everyone is building something and no one is using anything",
       "burst": "爆发 ×1.5",
-      "accountsCount": 15,
-      "views24h": "14万",
-      "postsCount": 21,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（31 分 · 15 条讨论）。点击查看原讨论链接：https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "accountsCount": 44,
+      "views24h": "27万",
+      "postsCount": 62,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（60 分 · 44 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51061881",
+      "url": "https://news.ycombinator.com/item?id=51061881",
       "source": "Hacker News API"
     },
     {
