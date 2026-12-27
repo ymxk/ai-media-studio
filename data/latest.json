@@ -3,7 +3,7 @@
     "date": "2026-12-27",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-27 15:00",
+    "updatedAt": "12-27 22:23",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "fursonek/smooth（★ 6,850）",
+      "title": "fursonek/smooth（★ 7,775）",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "author": "fursonek",
       "pubTime": "12-24 22:29",
       "listed": "12-24",
-      "votes": 274,
+      "votes": 311,
       "url": "https://github.com/fursonek/smooth",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "yetone/alma（★ 6,324）",
+      "title": "yetone/alma（★ 6,593）",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "author": "yetone",
       "pubTime": "12-24 12:09",
       "listed": "12-24",
-      "votes": 253,
+      "votes": 264,
       "url": "https://github.com/yetone/alma",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "21ar/open-ui（★ 5,056）",
+      "title": "21ar/open-ui（★ 5,226）",
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "author": "21ar",
       "pubTime": "12-21 06:15",
       "listed": "12-21",
-      "votes": 202,
+      "votes": 209,
       "url": "https://github.com/21ar/open-ui",
       "source": "GitHub API"
     },
@@ -2170,12 +2170,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anomalyco/bloodshot（★ 3,351）",
+      "title": "anomalyco/bloodshot（★ 3,857）",
       "desc": "A code-first film studio written in Blood",
       "author": "anomalyco",
       "pubTime": "12-25 22:13",
       "listed": "12-25",
-      "votes": 134,
+      "votes": 154,
       "url": "https://github.com/anomalyco/bloodshot",
       "source": "GitHub API"
     },
@@ -2187,12 +2187,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "context-dot-dev/blood-browser（★ 2,397）",
+      "title": "context-dot-dev/blood-browser（★ 2,802）",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "author": "context-dot-dev",
       "pubTime": "12-25 22:36",
       "listed": "12-25",
-      "votes": 96,
+      "votes": 112,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
@@ -2205,12 +2205,12 @@
         "视频生成",
         "效率工具"
       ],
-      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter（★ 2,341）",
+      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter（★ 2,664）",
       "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
       "author": "arezoumarita2-spec",
       "pubTime": "12-24 08:52",
       "listed": "12-24",
-      "votes": 94,
+      "votes": 107,
       "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
       "source": "GitHub API"
     },
@@ -2222,12 +2222,12 @@
       "topics": [
         "视频生成"
       ],
-      "title": "User-fpj/-NSFW-AI-Image-Video-Generator（★ 1,695）",
+      "title": "User-fpj/-NSFW-AI-Image-Video-Generator（★ 2,239）",
       "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
       "author": "User-fpj",
       "pubTime": "12-26 18:25",
       "listed": "12-26",
-      "votes": 68,
+      "votes": 90,
       "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
       "source": "GitHub API"
     },
@@ -2239,12 +2239,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "jualatikah/rob（★ 1,630）",
+      "title": "jualatikah/rob（★ 2,053）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "jualatikah",
       "pubTime": "12-23 14:07",
       "listed": "12-23",
-      "votes": 65,
+      "votes": 82,
       "url": "https://github.com/jualatikah/rob",
       "source": "GitHub API"
     },
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "burst": "爆发 ×14.6",
-      "accountsCount": 383,
-      "views24h": "427万",
-      "postsCount": 536,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（949 分 · 383 条讨论）。点击查看原讨论链接：https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "burst": "爆发 ×3",
+      "accountsCount": 53,
+      "views24h": "86万",
+      "postsCount": 74,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（192 分 · 53 条讨论）。点击查看原讨论链接：https://eprint.iacr.org/2026/3595",
+      "url": "https://eprint.iacr.org/2026/3595",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 10,
-      "views24h": "27万",
-      "postsCount": 14,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（60 分 · 10 条讨论）。点击查看原讨论链接：https://osaidefense.org/",
-      "url": "https://osaidefense.org/",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "burst": "爆发 ×2.6",
+      "accountsCount": 73,
+      "views24h": "77万",
+      "postsCount": 102,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（172 分 · 73 条讨论）。点击查看原讨论链接：https://asahilinux.org/2026/12/progress-report-7-4/",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "title": "Dav1d 1.6.0 Concorde",
       "burst": "爆发 ×2.9",
-      "accountsCount": 11,
+      "accountsCount": 39,
       "views24h": "85万",
-      "postsCount": 15,
+      "postsCount": 55,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（188 分 · 11 条讨论）。点击查看原讨论链接：https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "summary": "来自 Hacker News 实时热榜（188 分 · 39 条讨论）。点击查看原讨论链接：https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Dither is a programming language for creative coding",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 4,
-      "views24h": "23万",
-      "postsCount": 6,
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "burst": "爆发 ×6.6",
+      "accountsCount": 31,
+      "views24h": "192万",
+      "postsCount": 43,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（50 分 · 4 条讨论）。点击查看原讨论链接：https://dither-lang.netlify.app/",
-      "url": "https://dither-lang.netlify.app/",
+      "summary": "来自 Hacker News 实时热榜（426 分 · 31 条讨论）。点击查看原讨论链接：https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "source": "Hacker News API"
     },
     {
