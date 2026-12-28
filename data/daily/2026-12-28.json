@@ -3,7 +3,7 @@
     "date": "2026-12-28",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-28 13:57",
+    "updatedAt": "12-29 00:16",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "fursonek/smooth（★ 9,269）",
+      "title": "fursonek/smooth（★ 10,248）",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "author": "fursonek",
       "pubTime": "12-24 22:29",
       "listed": "12-24",
-      "votes": 371,
+      "votes": 410,
       "url": "https://github.com/fursonek/smooth",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "yetone/alma（★ 7,201）",
+      "title": "yetone/alma（★ 7,605）",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "author": "yetone",
       "pubTime": "12-24 12:09",
       "listed": "12-24",
-      "votes": 288,
+      "votes": 304,
       "url": "https://github.com/yetone/alma",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anomalyco/bloodshot（★ 4,820）",
+      "title": "anomalyco/bloodshot（★ 5,448）",
       "desc": "A code-first film studio written in Blood",
       "author": "anomalyco",
       "pubTime": "12-25 22:13",
       "listed": "12-25",
-      "votes": 193,
+      "votes": 218,
       "url": "https://github.com/anomalyco/bloodshot",
       "source": "GitHub API"
     },
@@ -2170,12 +2170,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "context-dot-dev/blood-browser（★ 3,502）",
+      "title": "context-dot-dev/blood-browser（★ 3,997）",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "author": "context-dot-dev",
       "pubTime": "12-25 22:36",
       "listed": "12-25",
-      "votes": 140,
+      "votes": 160,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
@@ -2188,12 +2188,12 @@
         "视频生成",
         "效率工具"
       ],
-      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter（★ 3,070）",
+      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter（★ 3,310）",
       "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
       "author": "arezoumarita2-spec",
       "pubTime": "12-24 08:52",
       "listed": "12-24",
-      "votes": 123,
+      "votes": 132,
       "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
       "source": "GitHub API"
     },
@@ -2205,7 +2205,7 @@
       "topics": [
         "视频生成"
       ],
-      "title": "User-fpj/-NSFW-AI-Image-Video-Generator（★ 2,615）",
+      "title": "User-fpj/-NSFW-AI-Image-Video-Generator（★ 2,613）",
       "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
       "author": "User-fpj",
       "pubTime": "12-26 18:25",
@@ -2215,37 +2215,37 @@
       "source": "GitHub API"
     },
     {
-      "id": "gh-1508749659",
+      "id": "gh-1508117110",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "开源工具"
+        "Agent"
       ],
-      "title": "jualatikah/rob（★ 2,601）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "jualatikah",
-      "pubTime": "12-23 14:07",
+      "title": "LiteLoaderCC/LiteloaderCC（★ 2,265）",
+      "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "author": "LiteLoaderCC",
+      "pubTime": "12-23 04:35",
       "listed": "12-23",
-      "votes": 104,
-      "url": "https://github.com/jualatikah/rob",
+      "votes": 91,
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1511554330",
+      "id": "gh-1509944576",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "rysana-os/ftlc（★ 1,715）",
-      "desc": "FTLC is a C and C++ compiler",
-      "author": "rysana-os",
-      "pubTime": "12-25 16:00",
-      "listed": "12-25",
-      "votes": 69,
-      "url": "https://github.com/rysana-os/ftlc",
+      "title": "canaone-ca/canada-one（★ 1,959）",
+      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "author": "canaone-ca",
+      "pubTime": "12-24 10:10",
+      "listed": "12-24",
+      "votes": 78,
+      "url": "https://github.com/canaone-ca/canada-one",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "burst": "爆发 ×5.1",
-      "accountsCount": 175,
-      "views24h": "150万",
-      "postsCount": 245,
+      "title": "OpenSSH 10.7 Released",
+      "burst": "爆发 ×3.8",
+      "accountsCount": 44,
+      "views24h": "110万",
+      "postsCount": 62,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（334 分 · 175 条讨论）。点击查看原讨论链接：https://axxzywastaken.github.io/aurora-feed/",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "summary": "来自 Hacker News 实时热榜（244 分 · 44 条讨论）。点击查看原讨论链接：https://www.openssh.org/releasenotes.html",
+      "url": "https://www.openssh.org/releasenotes.html",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Writing Leads to Thinking",
-      "burst": "爆发 ×1.9",
-      "accountsCount": 19,
-      "views24h": "54万",
-      "postsCount": 27,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（121 分 · 19 条讨论）。点击查看原讨论链接：https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "burst": "爆发 ×3.8",
+      "accountsCount": 123,
+      "views24h": "110万",
+      "postsCount": 172,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（244 分 · 123 条讨论）。点击查看原讨论链接：https://somebodygpt.com/",
+      "url": "https://somebodygpt.com/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Pulling up the ladder, locking down the future",
-      "burst": "爆发 ×19.9",
-      "accountsCount": 574,
-      "views24h": "583万",
-      "postsCount": 804,
+      "title": "I'm Exhausted",
+      "burst": "爆发 ×26.8",
+      "accountsCount": 707,
+      "views24h": "784万",
+      "postsCount": 990,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1296 分 · 574 条讨论）。点击查看原讨论链接：https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "summary": "来自 Hacker News 实时热榜（1742 分 · 707 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51083345",
+      "url": "https://news.ycombinator.com/item?id=51083345",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "title": "QBasically",
       "burst": "爆发 ×1.5",
       "accountsCount": 2,
-      "views24h": "16万",
+      "views24h": "12万",
       "postsCount": 5,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（35 分 · 2 条讨论）。点击查看原讨论链接：https://it.arizona.edu/incident",
-      "url": "https://it.arizona.edu/incident",
+      "summary": "来自 Hacker News 实时热榜（16 分 · 2 条讨论）。点击查看原讨论链接：https://www.qbasically.com/",
+      "url": "https://www.qbasically.com/",
       "source": "Hacker News API"
     },
     {
