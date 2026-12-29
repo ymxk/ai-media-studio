@@ -3,7 +3,7 @@
     "date": "2026-12-29",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-29 08:57",
+    "updatedAt": "12-29 16:05",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "fursonek/smooth（★ 10,658）",
+      "title": "fursonek/smooth（★ 11,158）",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "author": "fursonek",
       "pubTime": "12-24 22:29",
       "listed": "12-24",
-      "votes": 426,
+      "votes": 446,
       "url": "https://github.com/fursonek/smooth",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "yetone/alma（★ 7,681）",
+      "title": "yetone/alma（★ 7,873）",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "author": "yetone",
       "pubTime": "12-24 12:09",
       "listed": "12-24",
-      "votes": 307,
+      "votes": 315,
       "url": "https://github.com/yetone/alma",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anomalyco/bloodshot（★ 5,925）",
+      "title": "anomalyco/bloodshot（★ 6,262）",
       "desc": "A code-first film studio written in Blood",
       "author": "anomalyco",
       "pubTime": "12-25 22:13",
       "listed": "12-25",
-      "votes": 237,
+      "votes": 250,
       "url": "https://github.com/anomalyco/bloodshot",
       "source": "GitHub API"
     },
@@ -2170,12 +2170,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "context-dot-dev/blood-browser（★ 4,268）",
+      "title": "context-dot-dev/blood-browser（★ 4,489）",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "author": "context-dot-dev",
       "pubTime": "12-25 22:36",
       "listed": "12-25",
-      "votes": 171,
+      "votes": 180,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
@@ -2187,12 +2187,12 @@
       "topics": [
         "视频生成"
       ],
-      "title": "User-fpj/-NSFW-AI-Image-Video-Generator（★ 2,634）",
+      "title": "User-fpj/-NSFW-AI-Image-Video-Generator（★ 3,003）",
       "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
       "author": "User-fpj",
       "pubTime": "12-26 18:25",
       "listed": "12-26",
-      "votes": 105,
+      "votes": 120,
       "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
       "source": "GitHub API"
     },
@@ -2204,30 +2204,13 @@
       "topics": [
         "Agent"
       ],
-      "title": "LiteLoaderCC/LiteloaderCC（★ 2,481）",
+      "title": "LiteLoaderCC/LiteloaderCC（★ 2,754）",
       "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "author": "LiteLoaderCC",
       "pubTime": "12-23 04:35",
       "listed": "12-23",
-      "votes": 99,
+      "votes": 110,
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1509944576",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "canaone-ca/canada-one（★ 1,960）",
-      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-      "author": "canaone-ca",
-      "pubTime": "12-24 10:10",
-      "listed": "12-24",
-      "votes": 78,
-      "url": "https://github.com/canaone-ca/canada-one",
       "source": "GitHub API"
     },
     {
@@ -2238,13 +2221,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "rysana-os/ftlc（★ 1,920）",
+      "title": "rysana-os/ftlc（★ 1,964）",
       "desc": "FTLC is a C and C++ compiler",
       "author": "rysana-os",
       "pubTime": "12-25 16:00",
       "listed": "12-25",
-      "votes": 77,
+      "votes": 79,
       "url": "https://github.com/rysana-os/ftlc",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1509944576",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "canaone-ca/canada-one（★ 1,958）",
+      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "author": "canaone-ca",
+      "pubTime": "12-24 10:10",
+      "listed": "12-24",
+      "votes": 78,
+      "url": "https://github.com/canaone-ca/canada-one",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Time to DeClaude",
-      "burst": "爆发 ×16.4",
-      "accountsCount": 231,
-      "views24h": "481万",
-      "postsCount": 323,
+      "title": "Removing a fraud prevention test from Claude",
+      "burst": "爆发 ×7.2",
+      "accountsCount": 321,
+      "views24h": "210万",
+      "postsCount": 449,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（1069 分 · 231 条讨论）。点击查看原讨论链接：https://de-claude.net/",
-      "url": "https://de-claude.net/",
+      "summary": "来自 Hacker News 实时热榜（467 分 · 321 条讨论）。点击查看原讨论链接：https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "burst": "爆发 ×8.7",
-      "accountsCount": 274,
-      "views24h": "254万",
-      "postsCount": 384,
+      "title": "OpenRouter for Uncensored Models",
+      "burst": "爆发 ×2.8",
+      "accountsCount": 84,
+      "views24h": "82万",
+      "postsCount": 118,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（564 分 · 274 条讨论）。点击查看原讨论链接：https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "summary": "来自 Hacker News 实时热榜（182 分 · 84 条讨论）。点击查看原讨论链接：https://openuncensored.com",
+      "url": "https://openuncensored.com",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Check if Claude's trojan ran on your device",
-      "burst": "爆发 ×9.4",
-      "accountsCount": 193,
-      "views24h": "276万",
-      "postsCount": 270,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（613 分 · 193 条讨论）。点击查看原讨论链接：https://github.com/LayoutXML/Umber-Finch-check",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title": "Claymation with Three.js",
+      "burst": "爆发 ×12.2",
+      "accountsCount": 136,
+      "views24h": "358万",
+      "postsCount": 190,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（796 分 · 136 条讨论）。点击查看原讨论链接：https://github.com/fournarin/claymation",
+      "url": "https://github.com/fournarin/claymation",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "burst": "爆发 ×1.9",
-      "accountsCount": 48,
-      "views24h": "56万",
-      "postsCount": 67,
-      "cat": "财经",
-      "summary": "来自 Hacker News 实时热榜（124 分 · 48 条讨论）。点击查看原讨论链接：https://www.petervijeh.com/projects/cuba-strike",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "title": "rm -rf /usr (2011)",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 10,
+      "views24h": "25万",
+      "postsCount": 14,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（55 分 · 10 条讨论）。点击查看原讨论链接：https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
       "source": "Hacker News API"
     },
     {
