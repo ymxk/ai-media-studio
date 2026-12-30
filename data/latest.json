@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-30 07:25",
+    "updatedAt": "12-30 13:58",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "fursonek/smooth（★ 11,994）",
+      "title": "fursonek/smooth（★ 12,358）",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "author": "fursonek",
       "pubTime": "12-24 22:29",
       "listed": "12-24",
-      "votes": 480,
+      "votes": 494,
       "url": "https://github.com/fursonek/smooth",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "yetone/alma（★ 8,030）",
+      "title": "yetone/alma（★ 8,113）",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "author": "yetone",
       "pubTime": "12-24 12:09",
       "listed": "12-24",
-      "votes": 321,
+      "votes": 325,
       "url": "https://github.com/yetone/alma",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anomalyco/bloodshot（★ 6,830）",
+      "title": "anomalyco/bloodshot（★ 7,070）",
       "desc": "A code-first film studio written in Blood",
       "author": "anomalyco",
       "pubTime": "12-25 22:13",
       "listed": "12-25",
-      "votes": 273,
+      "votes": 283,
       "url": "https://github.com/anomalyco/bloodshot",
       "source": "GitHub API"
     },
@@ -2170,30 +2170,30 @@
       "topics": [
         "Agent"
       ],
-      "title": "context-dot-dev/blood-browser（★ 4,935）",
+      "title": "context-dot-dev/blood-browser（★ 5,077）",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "author": "context-dot-dev",
       "pubTime": "12-25 22:36",
       "listed": "12-25",
-      "votes": 197,
+      "votes": 203,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1508117110",
+      "id": "gh-1514605974",
       "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "Agent"
+        "效率工具"
       ],
-      "title": "LiteLoaderCC/LiteloaderCC（★ 3,095）",
-      "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "author": "LiteLoaderCC",
-      "pubTime": "12-23 04:35",
-      "listed": "12-23",
-      "votes": 124,
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "title": "zhinea/tinydroid（★ 2,677）",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "author": "zhinea",
+      "pubTime": "12-28 04:20",
+      "listed": "12-28",
+      "votes": 107,
+      "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub API"
     },
     {
@@ -2204,30 +2204,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "everettjf/PocketNT（★ 2,374）",
+      "title": "everettjf/PocketNT（★ 2,637）",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "author": "everettjf",
       "pubTime": "12-26 01:02",
       "listed": "12-26",
-      "votes": 95,
+      "votes": 105,
       "url": "https://github.com/everettjf/PocketNT",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1514605974",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "效率工具"
-      ],
-      "title": "zhinea/tinydroid（★ 2,202）",
-      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "author": "zhinea",
-      "pubTime": "12-28 04:20",
-      "listed": "12-28",
-      "votes": 88,
-      "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub API"
     },
     {
@@ -2239,13 +2222,30 @@
         "Agent",
         "视频生成"
       ],
-      "title": "andrew-babo/gflow4ai（★ 2,062）",
+      "title": "andrew-babo/gflow4ai（★ 2,085）",
       "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "author": "andrew-babo",
       "pubTime": "12-29 09:47",
       "listed": "12-29",
-      "votes": 82,
+      "votes": 83,
       "url": "https://github.com/andrew-babo/gflow4ai",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1511554330",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "rysana-os/ftlc（★ 2,079）",
+      "desc": "FTLC is a C and C++ compiler",
+      "author": "rysana-os",
+      "pubTime": "12-25 16:00",
+      "listed": "12-25",
+      "votes": 83,
+      "url": "https://github.com/rysana-os/ftlc",
       "source": "GitHub API"
     },
     {
@@ -2437,49 +2437,49 @@
     {
       "rank": 1,
       "title": "A 26-year-old glibc bug that gives you root without a password",
-      "burst": "爆发 ×7.8",
-      "accountsCount": 179,
-      "views24h": "229万",
-      "postsCount": 251,
+      "burst": "爆发 ×14.6",
+      "accountsCount": 388,
+      "views24h": "427万",
+      "postsCount": 543,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（509 分 · 179 条讨论）。点击查看原讨论链接：https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "来自 Hacker News 实时热榜（948 分 · 388 条讨论）。点击查看原讨论链接：https://wakefield.co/research/glibc-local-privilege-escalation",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
       "title": "Ask HN: Best short but information dense books?",
-      "burst": "爆发 ×2.6",
-      "accountsCount": 123,
-      "views24h": "77万",
-      "postsCount": 172,
+      "burst": "爆发 ×6.9",
+      "accountsCount": 333,
+      "views24h": "202万",
+      "postsCount": 466,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（171 分 · 123 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51109767",
+      "summary": "来自 Hacker News 实时热榜（449 分 · 333 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51109767",
       "url": "https://news.ycombinator.com/item?id=51109767",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
       "title": "Unauthorized exfiltration from a testing environment",
-      "burst": "爆发 ×22.3",
-      "accountsCount": 737,
-      "views24h": "651万",
-      "postsCount": 1032,
+      "burst": "爆发 ×24.9",
+      "accountsCount": 810,
+      "views24h": "728万",
+      "postsCount": 1134,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1447 分 · 737 条讨论）。点击查看原讨论链接：https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "来自 Hacker News 实时热榜（1617 分 · 810 条讨论）。点击查看原讨论链接：https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Why is everyone making the same game?",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 21,
-      "views24h": "41万",
-      "postsCount": 29,
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "burst": "爆发 ×3.4",
+      "accountsCount": 18,
+      "views24h": "98万",
+      "postsCount": 25,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（90 分 · 21 条讨论）。点击查看原讨论链接：https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "summary": "来自 Hacker News 实时热榜（218 分 · 18 条讨论）。点击查看原讨论链接：https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "Hacker News API"
     },
     {
