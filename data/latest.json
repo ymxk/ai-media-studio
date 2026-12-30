@@ -3,7 +3,7 @@
     "date": "2026-12-30",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-30 13:58",
+    "updatedAt": "12-30 22:01",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "fursonek/smooth（★ 12,358）",
+      "title": "fursonek/smooth（★ 12,844）",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "author": "fursonek",
       "pubTime": "12-24 22:29",
       "listed": "12-24",
-      "votes": 494,
+      "votes": 514,
       "url": "https://github.com/fursonek/smooth",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "yetone/alma（★ 8,113）",
+      "title": "yetone/alma（★ 8,214）",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "author": "yetone",
       "pubTime": "12-24 12:09",
       "listed": "12-24",
-      "votes": 325,
+      "votes": 329,
       "url": "https://github.com/yetone/alma",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anomalyco/bloodshot（★ 7,070）",
+      "title": "anomalyco/bloodshot（★ 7,364）",
       "desc": "A code-first film studio written in Blood",
       "author": "anomalyco",
       "pubTime": "12-25 22:13",
       "listed": "12-25",
-      "votes": 283,
+      "votes": 295,
       "url": "https://github.com/anomalyco/bloodshot",
       "source": "GitHub API"
     },
@@ -2170,12 +2170,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "context-dot-dev/blood-browser（★ 5,077）",
+      "title": "context-dot-dev/blood-browser（★ 5,275）",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "author": "context-dot-dev",
       "pubTime": "12-25 22:36",
       "listed": "12-25",
-      "votes": 203,
+      "votes": 211,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
@@ -2187,12 +2187,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "zhinea/tinydroid（★ 2,677）",
+      "title": "zhinea/tinydroid（★ 3,257）",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "author": "zhinea",
       "pubTime": "12-28 04:20",
       "listed": "12-28",
-      "votes": 107,
+      "votes": 130,
       "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub API"
     },
@@ -2204,13 +2204,30 @@
       "topics": [
         "开源工具"
       ],
-      "title": "everettjf/PocketNT（★ 2,637）",
+      "title": "everettjf/PocketNT（★ 2,994）",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "author": "everettjf",
       "pubTime": "12-26 01:02",
       "listed": "12-26",
-      "votes": 105,
+      "votes": 120,
       "url": "https://github.com/everettjf/PocketNT",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1514814516",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "NarYuki/Droidmony（★ 2,318）",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "author": "NarYuki",
+      "pubTime": "12-28 08:05",
+      "listed": "12-28",
+      "votes": 93,
+      "url": "https://github.com/NarYuki/Droidmony",
       "source": "GitHub API"
     },
     {
@@ -2222,30 +2239,13 @@
         "Agent",
         "视频生成"
       ],
-      "title": "andrew-babo/gflow4ai（★ 2,085）",
+      "title": "andrew-babo/gflow4ai（★ 2,134）",
       "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "author": "andrew-babo",
       "pubTime": "12-29 09:47",
       "listed": "12-29",
-      "votes": 83,
+      "votes": 85,
       "url": "https://github.com/andrew-babo/gflow4ai",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1511554330",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "rysana-os/ftlc（★ 2,079）",
-      "desc": "FTLC is a C and C++ compiler",
-      "author": "rysana-os",
-      "pubTime": "12-25 16:00",
-      "listed": "12-25",
-      "votes": 83,
-      "url": "https://github.com/rysana-os/ftlc",
       "source": "GitHub API"
     },
     {
@@ -2436,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "burst": "爆发 ×14.6",
-      "accountsCount": 388,
-      "views24h": "427万",
-      "postsCount": 543,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "burst": "爆发 ×8.4",
+      "accountsCount": 357,
+      "views24h": "247万",
+      "postsCount": 500,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（948 分 · 388 条讨论）。点击查看原讨论链接：https://wakefield.co/research/glibc-local-privilege-escalation",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "来自 Hacker News 实时热榜（549 分 · 357 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51090202",
+      "url": "https://news.ycombinator.com/item?id=51090202",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Ask HN: Best short but information dense books?",
-      "burst": "爆发 ×6.9",
-      "accountsCount": 333,
-      "views24h": "202万",
-      "postsCount": 466,
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "burst": "爆发 ×1.9",
+      "accountsCount": 76,
+      "views24h": "55万",
+      "postsCount": 106,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（449 分 · 333 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51109767",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "来自 Hacker News 实时热榜（123 分 · 76 条讨论）。点击查看原讨论链接：https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Unauthorized exfiltration from a testing environment",
-      "burst": "爆发 ×24.9",
-      "accountsCount": 810,
-      "views24h": "728万",
-      "postsCount": 1134,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "burst": "爆发 ×18.8",
+      "accountsCount": 539,
+      "views24h": "550万",
+      "postsCount": 755,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（1617 分 · 810 条讨论）。点击查看原讨论链接：https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "来自 Hacker News 实时热榜（1223 分 · 539 条讨论）。点击查看原讨论链接：https://wakefield.co/research/glibc-local-privilege-escalation",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "burst": "爆发 ×3.4",
-      "accountsCount": 18,
-      "views24h": "98万",
-      "postsCount": 25,
+      "title": "Why is it so hard to buy things that work? (2022)",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 49,
+      "views24h": "33万",
+      "postsCount": 69,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（218 分 · 18 条讨论）。点击查看原讨论链接：https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "来自 Hacker News 实时热榜（74 分 · 49 条讨论）。点击查看原讨论链接：https://danluu.com/nothing-works/",
+      "url": "https://danluu.com/nothing-works/",
       "source": "Hacker News API"
     },
     {
