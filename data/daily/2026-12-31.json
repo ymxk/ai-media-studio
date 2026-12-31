@@ -3,7 +3,7 @@
     "date": "2026-12-31",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "01-01 01:48",
+    "updatedAt": "01-01 07:25",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anomalyco/bloodshot（★ 8,307）",
+      "title": "anomalyco/bloodshot（★ 8,471）",
       "desc": "A code-first film studio written in Blood",
       "author": "anomalyco",
       "pubTime": "12-25 22:13",
       "listed": "12-25",
-      "votes": 332,
+      "votes": 339,
       "url": "https://github.com/anomalyco/bloodshot",
       "source": "GitHub API"
     },
@@ -2135,12 +2135,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "context-dot-dev/blood-browser（★ 5,821）",
+      "title": "context-dot-dev/blood-browser（★ 5,902）",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "author": "context-dot-dev",
       "pubTime": "12-25 22:36",
       "listed": "12-25",
-      "votes": 233,
+      "votes": 236,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
@@ -2152,12 +2152,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "zhinea/tinydroid（★ 4,270）",
+      "title": "zhinea/tinydroid（★ 4,356）",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "author": "zhinea",
       "pubTime": "12-28 04:20",
       "listed": "12-28",
-      "votes": 171,
+      "votes": 174,
       "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub API"
     },
@@ -2169,12 +2169,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "everettjf/PocketNT（★ 4,128）",
+      "title": "everettjf/PocketNT（★ 4,282）",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "author": "everettjf",
       "pubTime": "12-26 01:02",
       "listed": "12-26",
-      "votes": 165,
+      "votes": 171,
       "url": "https://github.com/everettjf/PocketNT",
       "source": "GitHub API"
     },
@@ -2187,12 +2187,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "DeadInternetStudios/wet-pixels（★ 3,530）",
+      "title": "DeadInternetStudios/wet-pixels（★ 3,808）",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "author": "DeadInternetStudios",
       "pubTime": "12-30 17:21",
       "listed": "12-30",
-      "votes": 141,
+      "votes": 152,
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "GitHub API"
     },
@@ -2204,12 +2204,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "NarYuki/Droidmony（★ 3,192）",
+      "title": "NarYuki/Droidmony（★ 3,249）",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "author": "NarYuki",
       "pubTime": "12-28 08:05",
       "listed": "12-28",
-      "votes": 128,
+      "votes": 130,
       "url": "https://github.com/NarYuki/Droidmony",
       "source": "GitHub API"
     },
@@ -2221,12 +2221,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "constantterm/gln（★ 2,875）",
+      "title": "constantterm/gln（★ 2,957）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "constantterm",
       "pubTime": "12-29 06:10",
       "listed": "12-29",
-      "votes": 115,
+      "votes": 118,
       "url": "https://github.com/constantterm/gln",
       "source": "GitHub API"
     },
@@ -2238,7 +2238,7 @@
       "topics": [
         "开源工具"
       ],
-      "title": "rysana-os/ftlc（★ 2,246）",
+      "title": "rysana-os/ftlc（★ 2,260）",
       "desc": "FTLC is a C and C++ compiler",
       "author": "rysana-os",
       "pubTime": "12-25 16:00",
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "burst": "爆发 ×10.7",
-      "accountsCount": 279,
-      "views24h": "314万",
-      "postsCount": 391,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "burst": "爆发 ×6.5",
+      "accountsCount": 92,
+      "views24h": "191万",
+      "postsCount": 129,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（697 分 · 279 条讨论）。点击查看原讨论链接：https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "来自 Hacker News 实时热榜（424 分 · 92 条讨论）。点击查看原讨论链接：https://river.ai/river-1-base",
+      "url": "https://river.ai/river-1-base",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "burst": "爆发 ×1.5",
-      "accountsCount": 28,
-      "views24h": "32万",
-      "postsCount": 39,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（72 分 · 28 条讨论）。点击查看原讨论链接：https://awfulaitools.com/blog",
-      "url": "https://awfulaitools.com/blog",
+      "accountsCount": 23,
+      "views24h": "23万",
+      "postsCount": 32,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（52 分 · 23 条讨论）。点击查看原讨论链接：https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
       "title": "Claude Sift Beacon Evidence",
-      "burst": "爆发 ×17.9",
-      "accountsCount": 404,
-      "views24h": "522万",
-      "postsCount": 566,
+      "burst": "爆发 ×8.6",
+      "accountsCount": 521,
+      "views24h": "251万",
+      "postsCount": 729,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（1161 分 · 404 条讨论）。点击查看原讨论链接：https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "来自 Hacker News 实时热榜（557 分 · 521 条讨论）。点击查看原讨论链接：https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 3,
-      "views24h": "20万",
-      "postsCount": 5,
+      "title": "Grok 5",
+      "burst": "爆发 ×7.7",
+      "accountsCount": 354,
+      "views24h": "226万",
+      "postsCount": 496,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（45 分 · 3 条讨论）。点击查看原讨论链接：https://nimony.org/version_6_0_0.html",
-      "url": "https://nimony.org/version_6_0_0.html",
+      "summary": "来自 Hacker News 实时热榜（503 分 · 354 条讨论）。点击查看原讨论链接：https://spacexsi.com/news/grok-5",
+      "url": "https://spacexsi.com/news/grok-5",
       "source": "Hacker News API"
     },
     {
