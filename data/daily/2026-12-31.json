@@ -3,7 +3,7 @@
     "date": "2026-12-31",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-31 09:36",
+    "updatedAt": "12-31 17:14",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anomalyco/bloodshot（★ 7,756）",
+      "title": "anomalyco/bloodshot（★ 7,981）",
       "desc": "A code-first film studio written in Blood",
       "author": "anomalyco",
       "pubTime": "12-25 22:13",
       "listed": "12-25",
-      "votes": 310,
+      "votes": 319,
       "url": "https://github.com/anomalyco/bloodshot",
       "source": "GitHub API"
     },
@@ -2135,12 +2135,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "context-dot-dev/blood-browser（★ 5,542）",
+      "title": "context-dot-dev/blood-browser（★ 5,678）",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "author": "context-dot-dev",
       "pubTime": "12-25 22:36",
       "listed": "12-25",
-      "votes": 222,
+      "votes": 227,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
@@ -2152,12 +2152,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "zhinea/tinydroid（★ 3,688）",
+      "title": "zhinea/tinydroid（★ 4,017）",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "author": "zhinea",
       "pubTime": "12-28 04:20",
       "listed": "12-28",
-      "votes": 148,
+      "votes": 161,
       "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub API"
     },
@@ -2169,13 +2169,31 @@
       "topics": [
         "开源工具"
       ],
-      "title": "everettjf/PocketNT（★ 3,386）",
+      "title": "everettjf/PocketNT（★ 3,715）",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "author": "everettjf",
       "pubTime": "12-26 01:02",
       "listed": "12-26",
-      "votes": 135,
+      "votes": 149,
       "url": "https://github.com/everettjf/PocketNT",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1518415022",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "效率工具"
+      ],
+      "title": "DeadInternetStudios/wet-pixels（★ 2,973）",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "author": "DeadInternetStudios",
+      "pubTime": "12-30 17:21",
+      "listed": "12-30",
+      "votes": 119,
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "GitHub API"
     },
     {
@@ -2186,29 +2204,29 @@
       "topics": [
         "开源工具"
       ],
-      "title": "NarYuki/Droidmony（★ 2,706）",
+      "title": "NarYuki/Droidmony（★ 2,964）",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "author": "NarYuki",
       "pubTime": "12-28 08:05",
       "listed": "12-28",
-      "votes": 108,
+      "votes": 119,
       "url": "https://github.com/NarYuki/Droidmony",
       "source": "GitHub API"
     },
     {
       "id": "gh-1516168762",
-      "group": "今天",
+      "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "constantterm/gln（★ 2,515）",
+      "title": "constantterm/gln（★ 2,687）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "constantterm",
       "pubTime": "12-29 06:10",
       "listed": "12-29",
-      "votes": 101,
+      "votes": 107,
       "url": "https://github.com/constantterm/gln",
       "source": "GitHub API"
     },
@@ -2220,31 +2238,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "rysana-os/ftlc（★ 2,153）",
+      "title": "rysana-os/ftlc（★ 2,201）",
       "desc": "FTLC is a C and C++ compiler",
       "author": "rysana-os",
       "pubTime": "12-25 16:00",
       "listed": "12-25",
-      "votes": 86,
+      "votes": 88,
       "url": "https://github.com/rysana-os/ftlc",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1516403733",
-      "group": "昨天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "视频生成"
-      ],
-      "title": "andrew-babo/gflow4ai（★ 2,126）",
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "author": "andrew-babo",
-      "pubTime": "12-29 09:47",
-      "listed": "12-29",
-      "votes": 85,
-      "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "burst": "爆发 ×4.1",
-      "accountsCount": 106,
-      "views24h": "119万",
-      "postsCount": 148,
+      "title": "Cryptographic Algorithm Transitions",
+      "burst": "爆发 ×8.7",
+      "accountsCount": 350,
+      "views24h": "255万",
+      "postsCount": 490,
       "cat": "财经",
-      "summary": "来自 Hacker News 实时热榜（264 分 · 106 条讨论）。点击查看原讨论链接：https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "来自 Hacker News 实时热榜（567 分 · 350 条讨论）。点击查看原讨论链接：https://csrc.nist.gov/projects/crypto-transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Ladybird is now available for Windows",
-      "burst": "爆发 ×14",
-      "accountsCount": 451,
-      "views24h": "409万",
-      "postsCount": 631,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（908 分 · 451 条讨论）。点击查看原讨论链接：https://ladybird.org/posts/windows-alpha/",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "burst": "爆发 ×2.4",
+      "accountsCount": 40,
+      "views24h": "70万",
+      "postsCount": 56,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（156 分 · 40 条讨论）。点击查看原讨论链接：https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "How LLMs work, an intuitive and visual guide",
-      "burst": "爆发 ×11.3",
-      "accountsCount": 162,
-      "views24h": "330万",
-      "postsCount": 227,
+      "title": "Ladybird is now available for Windows",
+      "burst": "爆发 ×17.5",
+      "accountsCount": 523,
+      "views24h": "511万",
+      "postsCount": 732,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（734 分 · 162 条讨论）。点击查看原讨论链接：https://www.jonathanlhuang.com/llms/",
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "summary": "来自 Hacker News 实时热榜（1135 分 · 523 条讨论）。点击查看原讨论链接：https://ladybird.org/posts/windows-alpha/",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 29,
-      "views24h": "42万",
-      "postsCount": 41,
+      "title": "Computer, Please",
+      "burst": "爆发 ×3",
+      "accountsCount": 59,
+      "views24h": "87万",
+      "postsCount": 83,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（94 分 · 29 条讨论）。点击查看原讨论链接：https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "summary": "来自 Hacker News 实时热榜（193 分 · 59 条讨论）。点击查看原讨论链接：https://computerplease.dev/",
+      "url": "https://computerplease.dev/",
       "source": "Hacker News API"
     },
     {
