@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "12-31 04:39",
+    "updatedAt": "12-31 09:36",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,41 +2111,6 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1510691550",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "效率工具"
-      ],
-      "title": "fursonek/smooth（★ 13,104）",
-      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "author": "fursonek",
-      "pubTime": "12-24 22:29",
-      "listed": "12-24",
-      "votes": 524,
-      "url": "https://github.com/fursonek/smooth",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1510069953",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent",
-        "效率工具"
-      ],
-      "title": "yetone/alma（★ 8,261）",
-      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "author": "yetone",
-      "pubTime": "12-24 12:09",
-      "listed": "12-24",
-      "votes": 330,
-      "url": "https://github.com/yetone/alma",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1511861985",
       "group": "今天",
       "type": "开源",
@@ -2153,12 +2118,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "anomalyco/bloodshot（★ 7,609）",
+      "title": "anomalyco/bloodshot（★ 7,756）",
       "desc": "A code-first film studio written in Blood",
       "author": "anomalyco",
       "pubTime": "12-25 22:13",
       "listed": "12-25",
-      "votes": 304,
+      "votes": 310,
       "url": "https://github.com/anomalyco/bloodshot",
       "source": "GitHub API"
     },
@@ -2170,12 +2135,12 @@
       "topics": [
         "Agent"
       ],
-      "title": "context-dot-dev/blood-browser（★ 5,461）",
+      "title": "context-dot-dev/blood-browser（★ 5,542）",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "author": "context-dot-dev",
       "pubTime": "12-25 22:36",
       "listed": "12-25",
-      "votes": 218,
+      "votes": 222,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "source": "GitHub API"
     },
@@ -2187,12 +2152,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "zhinea/tinydroid（★ 3,545）",
+      "title": "zhinea/tinydroid（★ 3,688）",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "author": "zhinea",
       "pubTime": "12-28 04:20",
       "listed": "12-28",
-      "votes": 142,
+      "votes": 148,
       "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub API"
     },
@@ -2204,47 +2169,82 @@
       "topics": [
         "开源工具"
       ],
-      "title": "everettjf/PocketNT（★ 3,266）",
+      "title": "everettjf/PocketNT（★ 3,386）",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "author": "everettjf",
       "pubTime": "12-26 01:02",
       "listed": "12-26",
-      "votes": 131,
+      "votes": 135,
       "url": "https://github.com/everettjf/PocketNT",
       "source": "GitHub API"
     },
     {
       "id": "gh-1514814516",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "NarYuki/Droidmony（★ 2,618）",
+      "title": "NarYuki/Droidmony（★ 2,706）",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "author": "NarYuki",
       "pubTime": "12-28 08:05",
       "listed": "12-28",
-      "votes": 105,
+      "votes": 108,
       "url": "https://github.com/NarYuki/Droidmony",
       "source": "GitHub API"
     },
     {
       "id": "gh-1516168762",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "开源工具"
+      ],
+      "title": "constantterm/gln（★ 2,515）",
+      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
+      "author": "constantterm",
+      "pubTime": "12-29 06:10",
+      "listed": "12-29",
+      "votes": 101,
+      "url": "https://github.com/constantterm/gln",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1511554330",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "constantterm/gln（★ 2,366）",
-      "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
-      "author": "constantterm",
-      "pubTime": "12-29 06:10",
+      "title": "rysana-os/ftlc（★ 2,153）",
+      "desc": "FTLC is a C and C++ compiler",
+      "author": "rysana-os",
+      "pubTime": "12-25 16:00",
+      "listed": "12-25",
+      "votes": 86,
+      "url": "https://github.com/rysana-os/ftlc",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1516403733",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "视频生成"
+      ],
+      "title": "andrew-babo/gflow4ai（★ 2,126）",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "author": "andrew-babo",
+      "pubTime": "12-29 09:47",
       "listed": "12-29",
-      "votes": 95,
-      "url": "https://github.com/constantterm/gln",
+      "votes": 85,
+      "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2435,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Ladybird is now available for Windows",
-      "burst": "爆发 ×9.3",
-      "accountsCount": 279,
-      "views24h": "273万",
-      "postsCount": 391,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（607 分 · 279 条讨论）。点击查看原讨论链接：https://ladybird.org/posts/windows-alpha/",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "burst": "爆发 ×4.1",
+      "accountsCount": 106,
+      "views24h": "119万",
+      "postsCount": 148,
+      "cat": "财经",
+      "summary": "来自 Hacker News 实时热榜（264 分 · 106 条讨论）。点击查看原讨论链接：https://csrc.nist.gov/projects/crypto-transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "How LLMs work, an intuitive and visual guide",
-      "burst": "爆发 ×6.4",
-      "accountsCount": 73,
-      "views24h": "187万",
-      "postsCount": 102,
+      "title": "Ladybird is now available for Windows",
+      "burst": "爆发 ×14",
+      "accountsCount": 451,
+      "views24h": "409万",
+      "postsCount": 631,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（415 分 · 73 条讨论）。点击查看原讨论链接：https://www.jonathanlhuang.com/llms/",
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "summary": "来自 Hacker News 实时热榜（908 分 · 451 条讨论）。点击查看原讨论链接：https://ladybird.org/posts/windows-alpha/",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 11,
-      "views24h": "18万",
-      "postsCount": 15,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（40 分 · 11 条讨论）。点击查看原讨论链接：https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "burst": "爆发 ×11.3",
+      "accountsCount": 162,
+      "views24h": "330万",
+      "postsCount": 227,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（734 分 · 162 条讨论）。点击查看原讨论链接：https://www.jonathanlhuang.com/llms/",
+      "url": "https://www.jonathanlhuang.com/llms/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Down the USB-C rabbit hole",
-      "burst": "爆发 ×3.2",
-      "accountsCount": 109,
-      "views24h": "93万",
-      "postsCount": 153,
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 29,
+      "views24h": "42万",
+      "postsCount": 41,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（207 分 · 109 条讨论）。点击查看原讨论链接：https://chuck.is/usb-c/",
-      "url": "https://chuck.is/usb-c/",
+      "summary": "来自 Hacker News 实时热榜（94 分 · 29 条讨论）。点击查看原讨论链接：https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
       "source": "Hacker News API"
     },
     {
