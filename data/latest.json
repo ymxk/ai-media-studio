@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "01-01 07:25",
+    "updatedAt": "01-01 14:31",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2111,40 +2111,6 @@
   ],
   "intelItems": [
     {
-      "id": "gh-1511861985",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "anomalyco/bloodshot（★ 8,471）",
-      "desc": "A code-first film studio written in Blood",
-      "author": "anomalyco",
-      "pubTime": "12-25 22:13",
-      "listed": "12-25",
-      "votes": 339,
-      "url": "https://github.com/anomalyco/bloodshot",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1511877451",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "Agent"
-      ],
-      "title": "context-dot-dev/blood-browser（★ 5,902）",
-      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "author": "context-dot-dev",
-      "pubTime": "12-25 22:36",
-      "listed": "12-25",
-      "votes": 236,
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "source": "GitHub API"
-    },
-    {
       "id": "gh-1514605974",
       "group": "今天",
       "type": "开源",
@@ -2152,12 +2118,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "zhinea/tinydroid（★ 4,356）",
+      "title": "zhinea/tinydroid（★ 4,608）",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "author": "zhinea",
       "pubTime": "12-28 04:20",
       "listed": "12-28",
-      "votes": 174,
+      "votes": 184,
       "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub API"
     },
@@ -2169,12 +2135,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "everettjf/PocketNT（★ 4,282）",
+      "title": "everettjf/PocketNT（★ 4,568）",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "author": "everettjf",
       "pubTime": "12-26 01:02",
       "listed": "12-26",
-      "votes": 171,
+      "votes": 183,
       "url": "https://github.com/everettjf/PocketNT",
       "source": "GitHub API"
     },
@@ -2187,12 +2153,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "DeadInternetStudios/wet-pixels（★ 3,808）",
+      "title": "DeadInternetStudios/wet-pixels（★ 4,222）",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "author": "DeadInternetStudios",
       "pubTime": "12-30 17:21",
       "listed": "12-30",
-      "votes": 152,
+      "votes": 169,
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "GitHub API"
     },
@@ -2204,47 +2170,82 @@
       "topics": [
         "开源工具"
       ],
-      "title": "NarYuki/Droidmony（★ 3,249）",
+      "title": "NarYuki/Droidmony（★ 3,394）",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "author": "NarYuki",
       "pubTime": "12-28 08:05",
       "listed": "12-28",
-      "votes": 130,
+      "votes": 136,
       "url": "https://github.com/NarYuki/Droidmony",
       "source": "GitHub API"
     },
     {
       "id": "gh-1516168762",
-      "group": "昨天",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "constantterm/gln（★ 2,957）",
+      "title": "constantterm/gln（★ 3,030）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "constantterm",
       "pubTime": "12-29 06:10",
       "listed": "12-29",
-      "votes": 118,
+      "votes": 121,
       "url": "https://github.com/constantterm/gln",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1511554330",
+      "id": "gh-1516403733",
+      "group": "今天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "视频生成"
+      ],
+      "title": "andrew-babo/gflow4ai（★ 2,161）",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "author": "andrew-babo",
+      "pubTime": "12-29 09:47",
+      "listed": "12-29",
+      "votes": 86,
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1516241454",
       "group": "昨天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
         "开源工具"
       ],
-      "title": "rysana-os/ftlc（★ 2,260）",
-      "desc": "FTLC is a C and C++ compiler",
-      "author": "rysana-os",
-      "pubTime": "12-25 16:00",
-      "listed": "12-25",
-      "votes": 90,
-      "url": "https://github.com/rysana-os/ftlc",
+      "title": "mino-minomushi/NatuPy（★ 1,743）",
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "author": "mino-minomushi",
+      "pubTime": "12-29 07:20",
+      "listed": "12-29",
+      "votes": 70,
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1515697284",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent"
+      ],
+      "title": "colombo-77/Trapman（★ 1,510）",
+      "desc": "Endless honeypot maze for AI attack agents",
+      "author": "colombo-77",
+      "pubTime": "12-28 20:59",
+      "listed": "12-28",
+      "votes": 60,
+      "url": "https://github.com/colombo-77/Trapman",
       "source": "GitHub API"
     },
     {
@@ -2435,50 +2436,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "burst": "爆发 ×6.5",
-      "accountsCount": 92,
-      "views24h": "191万",
-      "postsCount": 129,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（424 分 · 92 条讨论）。点击查看原讨论链接：https://river.ai/river-1-base",
-      "url": "https://river.ai/river-1-base",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "burst": "爆发 ×3.1",
+      "accountsCount": 31,
+      "views24h": "91万",
+      "postsCount": 43,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（203 分 · 31 条讨论）。点击查看原讨论链接：https://thelastshelf.org/",
+      "url": "https://thelastshelf.org/",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "burst": "爆发 ×1.5",
-      "accountsCount": 23,
-      "views24h": "23万",
-      "postsCount": 32,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "burst": "爆发 ×11.6",
+      "accountsCount": 183,
+      "views24h": "339万",
+      "postsCount": 256,
       "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（52 分 · 23 条讨论）。点击查看原讨论链接：https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "来自 Hacker News 实时热榜（754 分 · 183 条讨论）。点击查看原讨论链接：https://river.ai/river-1-base",
+      "url": "https://river.ai/river-1-base",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "Claude Sift Beacon Evidence",
-      "burst": "爆发 ×8.6",
-      "accountsCount": 521,
-      "views24h": "251万",
-      "postsCount": 729,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（557 分 · 521 条讨论）。点击查看原讨论链接：https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 20,
+      "views24h": "23万",
+      "postsCount": 28,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（50 分 · 20 条讨论）。点击查看原讨论链接：https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Grok 5",
-      "burst": "爆发 ×7.7",
-      "accountsCount": 354,
-      "views24h": "226万",
-      "postsCount": 496,
+      "title": "The Joy of Kintsugi",
+      "burst": "爆发 ×1.5",
+      "accountsCount": 4,
+      "views24h": "15万",
+      "postsCount": 6,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（503 分 · 354 条讨论）。点击查看原讨论链接：https://spacexsi.com/news/grok-5",
-      "url": "https://spacexsi.com/news/grok-5",
+      "summary": "来自 Hacker News 实时热榜（33 分 · 4 条讨论）。点击查看原讨论链接：https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
       "source": "Hacker News API"
     },
     {
