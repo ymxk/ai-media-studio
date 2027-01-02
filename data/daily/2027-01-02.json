@@ -3,7 +3,7 @@
     "date": "2027-01-02",
     "yesterdayDate": "2026-11-24",
     "weekday": "星期三",
-    "updatedAt": "01-02 11:17",
+    "updatedAt": "01-02 19:16",
     "todayOriginalPosts": 27566,
     "todayTotalViews": "2.6亿",
     "trackedAccounts": 2984,
@@ -2118,12 +2118,12 @@
       "topics": [
         "效率工具"
       ],
-      "title": "zhinea/tinydroid（★ 5,502）",
+      "title": "zhinea/tinydroid（★ 5,863）",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "author": "zhinea",
       "pubTime": "12-28 04:20",
       "listed": "12-28",
-      "votes": 220,
+      "votes": 235,
       "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub API"
     },
@@ -2136,12 +2136,12 @@
         "Agent",
         "效率工具"
       ],
-      "title": "DeadInternetStudios/wet-pixels（★ 5,364）",
+      "title": "DeadInternetStudios/wet-pixels（★ 5,770）",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "author": "DeadInternetStudios",
       "pubTime": "12-30 17:21",
       "listed": "12-30",
-      "votes": 215,
+      "votes": 231,
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "GitHub API"
     },
@@ -2153,12 +2153,12 @@
       "topics": [
         "开源工具"
       ],
-      "title": "NarYuki/Droidmony（★ 3,663）",
+      "title": "NarYuki/Droidmony（★ 3,772）",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "author": "NarYuki",
       "pubTime": "12-28 08:05",
       "listed": "12-28",
-      "votes": 147,
+      "votes": 151,
       "url": "https://github.com/NarYuki/Droidmony",
       "source": "GitHub API"
     },
@@ -2170,30 +2170,13 @@
       "topics": [
         "开源工具"
       ],
-      "title": "constantterm/gln（★ 3,154）",
+      "title": "constantterm/gln（★ 3,170）",
       "desc": "GitHub 近期高星开源项目，点击直达仓库查看源码与文档。",
       "author": "constantterm",
       "pubTime": "12-29 06:10",
       "listed": "12-29",
-      "votes": 126,
+      "votes": 127,
       "url": "https://github.com/constantterm/gln",
-      "source": "GitHub API"
-    },
-    {
-      "id": "gh-1516241454",
-      "group": "今天",
-      "type": "开源",
-      "typeClass": "opensource",
-      "topics": [
-        "开源工具"
-      ],
-      "title": "mino-minomushi/NatuPy（★ 2,579）",
-      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "author": "mino-minomushi",
-      "pubTime": "12-29 07:20",
-      "listed": "12-29",
-      "votes": 103,
-      "url": "https://github.com/mino-minomushi/NatuPy",
       "source": "GitHub API"
     },
     {
@@ -2204,31 +2187,30 @@
       "topics": [
         "Agent"
       ],
-      "title": "colombo-77/Trapman（★ 2,538）",
+      "title": "colombo-77/Trapman（★ 2,861）",
       "desc": "Endless honeypot maze for AI attack agents",
       "author": "colombo-77",
       "pubTime": "12-28 20:59",
       "listed": "12-28",
-      "votes": 102,
+      "votes": 114,
       "url": "https://github.com/colombo-77/Trapman",
       "source": "GitHub API"
     },
     {
-      "id": "gh-1516403733",
-      "group": "昨天",
+      "id": "gh-1516241454",
+      "group": "今天",
       "type": "开源",
       "typeClass": "opensource",
       "topics": [
-        "Agent",
-        "视频生成"
+        "开源工具"
       ],
-      "title": "andrew-babo/gflow4ai（★ 2,177）",
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "author": "andrew-babo",
-      "pubTime": "12-29 09:47",
+      "title": "mino-minomushi/NatuPy（★ 2,846）",
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "author": "mino-minomushi",
+      "pubTime": "12-29 07:20",
       "listed": "12-29",
-      "votes": 87,
-      "url": "https://github.com/andrew-babo/gflow4ai",
+      "votes": 114,
+      "url": "https://github.com/mino-minomushi/NatuPy",
       "source": "GitHub API"
     },
     {
@@ -2240,13 +2222,31 @@
         "Agent",
         "效率工具"
       ],
-      "title": "anomalyco/bleed（★ 2,148）",
+      "title": "anomalyco/bleed（★ 2,410）",
       "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "author": "anomalyco",
       "pubTime": "12-29 14:47",
       "listed": "12-29",
-      "votes": 86,
+      "votes": 96,
       "url": "https://github.com/anomalyco/bleed",
+      "source": "GitHub API"
+    },
+    {
+      "id": "gh-1516403733",
+      "group": "昨天",
+      "type": "开源",
+      "typeClass": "opensource",
+      "topics": [
+        "Agent",
+        "视频生成"
+      ],
+      "title": "andrew-babo/gflow4ai（★ 2,183）",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "author": "andrew-babo",
+      "pubTime": "12-29 09:47",
+      "listed": "12-29",
+      "votes": 87,
+      "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "GitHub API"
     },
     {
@@ -2437,50 +2437,50 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "burst": "爆发 ×5.1",
-      "accountsCount": 309,
-      "views24h": "149万",
-      "postsCount": 433,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（332 分 · 309 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51147014",
-      "url": "https://news.ycombinator.com/item?id=51147014",
+      "title": "Stewart Brand has died",
+      "burst": "爆发 ×8.6",
+      "accountsCount": 100,
+      "views24h": "252万",
+      "postsCount": 140,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（561 分 · 100 条讨论）。点击查看原讨论链接：https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "source": "Hacker News API"
     },
     {
       "rank": 2,
-      "title": "TRELLIS.3",
-      "burst": "爆发 ×11",
-      "accountsCount": 237,
-      "views24h": "320万",
-      "postsCount": 332,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "burst": "爆发 ×4.3",
+      "accountsCount": 121,
+      "views24h": "126万",
+      "postsCount": 169,
       "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（712 分 · 237 条讨论）。点击查看原讨论链接：https://microsoft.github.io/TRELLIS.3/",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "summary": "来自 Hacker News 实时热榜（280 分 · 121 条讨论）。点击查看原讨论链接：https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
       "source": "Hacker News API"
     },
     {
       "rank": 3,
-      "title": "2026 in LLMs: The year of tools in a loop",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "burst": "爆发 ×1.5",
-      "accountsCount": 15,
-      "views24h": "17万",
-      "postsCount": 21,
-      "cat": "AI",
-      "summary": "来自 Hacker News 实时热榜（38 分 · 15 条讨论）。点击查看原讨论链接：https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "accountsCount": 29,
+      "views24h": "36万",
+      "postsCount": 41,
+      "cat": "效率",
+      "summary": "来自 Hacker News 实时热榜（81 分 · 29 条讨论）。点击查看原讨论链接：https://font.subf.dev/?v=8",
+      "url": "https://font.subf.dev/?v=8",
       "source": "Hacker News API"
     },
     {
       "rank": 4,
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "burst": "爆发 ×2.8",
-      "accountsCount": 99,
-      "views24h": "81万",
-      "postsCount": 139,
-      "cat": "效率",
-      "summary": "来自 Hacker News 实时热榜（180 分 · 99 条讨论）。点击查看原讨论链接：https://ooopsie.dev/",
-      "url": "https://ooopsie.dev/",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "burst": "爆发 ×8.9",
+      "accountsCount": 505,
+      "views24h": "259万",
+      "postsCount": 707,
+      "cat": "AI",
+      "summary": "来自 Hacker News 实时热榜（576 分 · 505 条讨论）。点击查看原讨论链接：https://news.ycombinator.com/item?id=51147014",
+      "url": "https://news.ycombinator.com/item?id=51147014",
       "source": "Hacker News API"
     },
     {
